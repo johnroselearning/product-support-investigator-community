@@ -11,7 +11,7 @@ from .contracts import RESULT
 from .registry import Binding, input_contract
 
 
-def bind_grafana(registry, *, url, token, datasources, metrics=(), label_names=None):
+def bind_grafana(registry, *, url, token, datasources, metrics=(), label_names=None, allow_local_http=False):
     """Trusted host configuration. Never call using model/tool-supplied configuration.
 
     datasources maps exact authorized UIDs to 'loki' or 'prometheus'. label_names
@@ -19,9 +19,11 @@ def bind_grafana(registry, *, url, token, datasources, metrics=(), label_names=N
     Policy must separately authorize the destination, user and scope.
     """
     parsed = urlsplit(url)
-    if (parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password
+    local_http = (allow_local_http and parsed.scheme == "http" and
+                  parsed.hostname in {"localhost", "127.0.0.1", "::1"})
+    if ((parsed.scheme != "https" and not local_http) or not parsed.hostname or parsed.username or parsed.password
             or parsed.query or parsed.fragment):
-        raise ValueError("A trusted HTTPS Grafana URL is required")
+        raise ValueError("Use trusted HTTPS Grafana, or explicitly allow HTTP on loopback only")
     labels = dict(label_names or {})
     if set(labels) != {"tenant", "environment", "service"} or any(
             not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", v) for v in labels.values()) or len(set(labels.values())) != 3:
@@ -53,7 +55,8 @@ def bind_grafana(registry, *, url, token, datasources, metrics=(), label_names=N
             # The existing synchronous urllib adapter runs in a cancellable child.
             # Minimal environment excludes unrelated credentials and observability egress.
             env = {"PATH": os.defpath, "GRAFANA_URL": url, "GRAFANA_TOKEN": token,
-                   "PSI_LOG_LEVEL": "CRITICAL", "PSI_ENABLE_AUDIT_LOG": "false"}
+                   "PSI_LOG_LEVEL": "CRITICAL", "PSI_ENABLE_AUDIT_LOG": "false",
+                   "GRAFANA_ALLOW_INSECURE_LOCAL_HTTP": "true" if allow_local_http else "false"}
             proc = await asyncio.create_subprocess_exec(sys.executable, "-m", "investigation_harness.grafana_worker",
                                                        stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE,
                                                        stderr=asyncio.subprocess.DEVNULL, env=env,
