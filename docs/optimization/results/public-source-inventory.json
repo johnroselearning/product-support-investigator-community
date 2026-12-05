@@ -1,0 +1,1497 @@
+{
+  "schema_version": "1",
+  "measurement": "offline_payload_profile",
+  "methods": {
+    "character_estimate": "ceil(unicode_characters/4); canonical compact JSON, or labelled section contents",
+    "tokenizer": "disabled",
+    "tokenizer_counts": "section content estimates and serialized-request estimates; exclude provider framing and non-text modality costs",
+    "duplicates": "normalized blocks >=32 chars and lines >=16 chars; percentage is max of the two within each payload, not their sum",
+    "near_duplicates": "same-component weighted 5-token shingle Jaccard >=0.85; length ratio >=0.8; bounded unique candidates",
+    "prefix": "literal local serialization prefix among same group/stage/boundary/provider/model; singleton unknown",
+    "privacy": "no raw payloads/customer keys/paths/errors; per-process keyed HMACs; safe internal IDs only",
+    "usage": "provider response or adapter-reported fields only; never inferred from estimates/reservations",
+    "caching": "shared prefix does not establish cache eligibility, hits, pricing, or discounts"
+  },
+  "limits": {
+    "max_payload_characters": 524288,
+    "max_total_characters": 16777216,
+    "max_records": 2000,
+    "max_sections": 2048,
+    "max_near_pairs": 10000,
+    "max_near_characters": 16000
+  },
+  "skipped": {},
+  "totals": {
+    "payloads": 12,
+    "observed_model_calls": 0,
+    "boundary_counts": {
+      "source_artifact": 12
+    },
+    "characters": 53910,
+    "total_input_tokens_estimate": 13482,
+    "mean_input_tokens_estimate": 1123.5,
+    "maximum_input_tokens_estimate": 2025,
+    "components": {
+      "reference_guidance": {
+        "characters": 25828,
+        "tokens_estimate": 6459,
+        "percentage": 47.909
+      },
+      "provider_guidance": {
+        "characters": 22099,
+        "tokens_estimate": 5527,
+        "percentage": 40.992
+      },
+      "core_skill": {
+        "characters": 5983,
+        "tokens_estimate": 1496,
+        "percentage": 11.098
+      }
+    },
+    "duplicate_percentage": 0.0,
+    "stable_prefix_percentage": 0.0,
+    "prefix_comparable_payloads": 12,
+    "unknown_percentage": 0.0,
+    "usage_available_records": 0,
+    "observed_usage_by_provider": []
+  },
+  "stages": {
+    "understand": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "skill_selection": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "choose": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "propose": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "evidence_acquisition": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "investigation": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "critic": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "report": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "revise": {
+      "payloads": 0,
+      "observed_model_calls": 0,
+      "boundary_counts": {},
+      "characters": 0,
+      "total_input_tokens_estimate": 0,
+      "mean_input_tokens_estimate": 0,
+      "maximum_input_tokens_estimate": 0,
+      "components": {},
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": null,
+      "prefix_comparable_payloads": 0,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    "other": {
+      "payloads": 12,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 12
+      },
+      "characters": 53910,
+      "total_input_tokens_estimate": 13482,
+      "mean_input_tokens_estimate": 1123.5,
+      "maximum_input_tokens_estimate": 2025,
+      "components": {
+        "reference_guidance": {
+          "characters": 25828,
+          "tokens_estimate": 6459,
+          "percentage": 47.909
+        },
+        "provider_guidance": {
+          "characters": 22099,
+          "tokens_estimate": 5527,
+          "percentage": 40.992
+        },
+        "core_skill": {
+          "characters": 5983,
+          "tokens_estimate": 1496,
+          "percentage": 11.098
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 12,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "public_forge_prompt",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 8099,
+      "total_input_tokens_estimate": 2025,
+      "mean_input_tokens_estimate": 2025.0,
+      "maximum_input_tokens_estimate": 2025,
+      "components": {
+        "provider_guidance": {
+          "characters": 8099,
+          "tokens_estimate": 2025,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_investigation_methodology",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 7860,
+      "total_input_tokens_estimate": 1965,
+      "mean_input_tokens_estimate": 1965.0,
+      "maximum_input_tokens_estimate": 1965,
+      "components": {
+        "reference_guidance": {
+          "characters": 7860,
+          "tokens_estimate": 1965,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_core_skill",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 5983,
+      "total_input_tokens_estimate": 1496,
+      "mean_input_tokens_estimate": 1496.0,
+      "maximum_input_tokens_estimate": 1496,
+      "components": {
+        "core_skill": {
+          "characters": 5983,
+          "tokens_estimate": 1496,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_evidence_providers",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 5946,
+      "total_input_tokens_estimate": 1487,
+      "mean_input_tokens_estimate": 1487.0,
+      "maximum_input_tokens_estimate": 1487,
+      "components": {
+        "provider_guidance": {
+          "characters": 5946,
+          "tokens_estimate": 1487,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_api_error_investigation",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 5740,
+      "total_input_tokens_estimate": 1435,
+      "mean_input_tokens_estimate": 1435.0,
+      "maximum_input_tokens_estimate": 1435,
+      "components": {
+        "reference_guidance": {
+          "characters": 5740,
+          "tokens_estimate": 1435,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_workflows",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 4760,
+      "total_input_tokens_estimate": 1190,
+      "mean_input_tokens_estimate": 1190.0,
+      "maximum_input_tokens_estimate": 1190,
+      "components": {
+        "reference_guidance": {
+          "characters": 4760,
+          "tokens_estimate": 1190,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_grafana",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 4229,
+      "total_input_tokens_estimate": 1058,
+      "mean_input_tokens_estimate": 1058.0,
+      "maximum_input_tokens_estimate": 1058,
+      "components": {
+        "provider_guidance": {
+          "characters": 4229,
+          "tokens_estimate": 1058,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_github",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 3825,
+      "total_input_tokens_estimate": 957,
+      "mean_input_tokens_estimate": 957.0,
+      "maximum_input_tokens_estimate": 957,
+      "components": {
+        "provider_guidance": {
+          "characters": 3825,
+          "tokens_estimate": 957,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_reporting",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 2391,
+      "total_input_tokens_estimate": 598,
+      "mean_input_tokens_estimate": 598.0,
+      "maximum_input_tokens_estimate": 598,
+      "components": {
+        "reference_guidance": {
+          "characters": 2391,
+          "tokens_estimate": 598,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_webhook_investigation",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 1755,
+      "total_input_tokens_estimate": 439,
+      "mean_input_tokens_estimate": 439.0,
+      "maximum_input_tokens_estimate": 439,
+      "components": {
+        "reference_guidance": {
+          "characters": 1755,
+          "tokens_estimate": 439,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_authentication_investigation",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 1749,
+      "total_input_tokens_estimate": 438,
+      "mean_input_tokens_estimate": 438.0,
+      "maximum_input_tokens_estimate": 438,
+      "components": {
+        "reference_guidance": {
+          "characters": 1749,
+          "tokens_estimate": 438,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    },
+    {
+      "scenario": "public_escalation_framework",
+      "payloads": 1,
+      "observed_model_calls": 0,
+      "boundary_counts": {
+        "source_artifact": 1
+      },
+      "characters": 1573,
+      "total_input_tokens_estimate": 394,
+      "mean_input_tokens_estimate": 394.0,
+      "maximum_input_tokens_estimate": 394,
+      "components": {
+        "reference_guidance": {
+          "characters": 1573,
+          "tokens_estimate": 394,
+          "percentage": 100.0
+        }
+      },
+      "duplicate_percentage": 0.0,
+      "stable_prefix_percentage": 0.0,
+      "prefix_comparable_payloads": 1,
+      "unknown_percentage": 0.0,
+      "usage_available_records": 0,
+      "observed_usage_by_provider": []
+    }
+  ],
+  "largest_payloads": [
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_forge_prompt",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 1,
+      "characters": 8099,
+      "content_hmac": "79ec423ba19edeb48c2aefecb30270c463bba1d368dc4b2747243e4394284b62",
+      "input_tokens_estimate": 2025,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 8099,
+          "tokens_estimate": 2025,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 8099
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 8099,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_investigation_methodology",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 8,
+      "characters": 7860,
+      "content_hmac": "9a21ff16a8e6416de0eb5d58bd955d0d5530c5f37e57ccb0dfeb00a25648e07e",
+      "input_tokens_estimate": 1965,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 7860,
+          "tokens_estimate": 1965,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 7860
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 7860,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_core_skill",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 0,
+      "characters": 5983,
+      "content_hmac": "b8e9a7668ae399d59b27aef03e458b535c7f71360730a8fe9b3dfe3deee14c63",
+      "input_tokens_estimate": 1496,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "core_skill": {
+          "characters": 5983,
+          "tokens_estimate": 1496,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 5983
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 5983,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_evidence_providers",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 5,
+      "characters": 5946,
+      "content_hmac": "5653e699f9e1801d58534db3947852345e1208270fa91af9d9be85e6e6bde8e6",
+      "input_tokens_estimate": 1487,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 5946,
+          "tokens_estimate": 1487,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 5946
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 5946,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_api_error_investigation",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 2,
+      "characters": 5740,
+      "content_hmac": "451929825ac819bbc27ab8f9f6248fab96942aebcf50dc23b86b4286ccbf9d56",
+      "input_tokens_estimate": 1435,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 5740,
+          "tokens_estimate": 1435,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 5740
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 5740,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_workflows",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 11,
+      "characters": 4760,
+      "content_hmac": "0cd34e7e29487a251d370521f1a04c298aae35066cb1b33cd4f3887b3c75836b",
+      "input_tokens_estimate": 1190,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 4760,
+          "tokens_estimate": 1190,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 4760
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 4760,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_grafana",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 7,
+      "characters": 4229,
+      "content_hmac": "24cd35fa1e09a00401b859e07d2ab2aae8288d3adff478de9ee658c94489321d",
+      "input_tokens_estimate": 1058,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 4229,
+          "tokens_estimate": 1058,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 4229
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 4229,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_github",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 6,
+      "characters": 3825,
+      "content_hmac": "3b119bd6e069a57d211c06084c531878ed3c273190d967b637db9c62b691408b",
+      "input_tokens_estimate": 957,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 3825,
+          "tokens_estimate": 957,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 3825
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 3825,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_reporting",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 9,
+      "characters": 2391,
+      "content_hmac": "8a8f48efe61d1a6049bead95d0bdbf9acd7890e55e4f19934d8f1a04f04c4a9e",
+      "input_tokens_estimate": 598,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 2391,
+          "tokens_estimate": 598,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 2391
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 2391,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_webhook_investigation",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 10,
+      "characters": 1755,
+      "content_hmac": "590db2115338a5e9d71954025a67c288e38a90f85a412e6570235b79bc42be28",
+      "input_tokens_estimate": 439,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 1755,
+          "tokens_estimate": 439,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 1755
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 1755,
+      "stable_prefix_percentage": 0.0
+    }
+  ],
+  "prefix_groups": [
+    {
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "stage": "other",
+      "kind": "source_artifact",
+      "payloads": 12,
+      "comparable": true,
+      "stable_prefix_characters": 0,
+      "stable_prefix_tokens_estimate": 0,
+      "dynamic_characters_total": 53910,
+      "shared_prefix_percentage": 0.0
+    }
+  ],
+  "repetition": {
+    "repeated_instruction_characters": 0,
+    "repeated_instruction_tokens_estimate": 0,
+    "repeated_evidence_characters": 0,
+    "repeated_evidence_tokens_estimate": 0,
+    "largest_identical_blocks": [],
+    "largest_normalized_lines": [
+      {
+        "content_hmac": "b0cf798e3758e7341efa38f0352ec70dc3d25d6f53758750b95d2516c9881662",
+        "characters": 25,
+        "occurrences": 4,
+        "payloads": 4,
+        "components": [
+          "reference_guidance"
+        ],
+        "repeated_characters": 75
+      },
+      {
+        "content_hmac": "1e67a438ff4070d9f02f7d92d1b5c55e5bd8b588e2fe91be03d437b9865ba3e3",
+        "characters": 17,
+        "occurrences": 2,
+        "payloads": 2,
+        "components": [
+          "reference_guidance"
+        ],
+        "repeated_characters": 17
+      }
+    ],
+    "repeated_line_characters": 92,
+    "near_duplicate_sections": [],
+    "near_matches_found": 0,
+    "near_comparisons": 5,
+    "near_comparison_limit_reached": false,
+    "near_candidates_considered": 12,
+    "near_candidate_limit_reached": false,
+    "near_oversize_unique_sections": 0,
+    "near_candidate_limit": 512
+  },
+  "payloads": [
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_core_skill",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 0,
+      "characters": 5983,
+      "content_hmac": "b8e9a7668ae399d59b27aef03e458b535c7f71360730a8fe9b3dfe3deee14c63",
+      "input_tokens_estimate": 1496,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "core_skill": {
+          "characters": 5983,
+          "tokens_estimate": 1496,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 5983
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 5983,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_forge_prompt",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 1,
+      "characters": 8099,
+      "content_hmac": "79ec423ba19edeb48c2aefecb30270c463bba1d368dc4b2747243e4394284b62",
+      "input_tokens_estimate": 2025,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 8099,
+          "tokens_estimate": 2025,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 8099
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 8099,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_api_error_investigation",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 2,
+      "characters": 5740,
+      "content_hmac": "451929825ac819bbc27ab8f9f6248fab96942aebcf50dc23b86b4286ccbf9d56",
+      "input_tokens_estimate": 1435,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 5740,
+          "tokens_estimate": 1435,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 5740
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 5740,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_authentication_investigation",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 3,
+      "characters": 1749,
+      "content_hmac": "fd2278064025fd2033cea228db9aec786b113388f078d4d9bb6d819614ce2e49",
+      "input_tokens_estimate": 438,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 1749,
+          "tokens_estimate": 438,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 1749
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 1749,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_escalation_framework",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 4,
+      "characters": 1573,
+      "content_hmac": "56ed5497979a8dbea01e908c8db6089cf137e2e0cc564de17964bea8df0f4102",
+      "input_tokens_estimate": 394,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 1573,
+          "tokens_estimate": 394,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 1573
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 1573,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_evidence_providers",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 5,
+      "characters": 5946,
+      "content_hmac": "5653e699f9e1801d58534db3947852345e1208270fa91af9d9be85e6e6bde8e6",
+      "input_tokens_estimate": 1487,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 5946,
+          "tokens_estimate": 1487,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 5946
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 5946,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_github",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 6,
+      "characters": 3825,
+      "content_hmac": "3b119bd6e069a57d211c06084c531878ed3c273190d967b637db9c62b691408b",
+      "input_tokens_estimate": 957,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 3825,
+          "tokens_estimate": 957,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 3825
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 3825,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_grafana",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 7,
+      "characters": 4229,
+      "content_hmac": "24cd35fa1e09a00401b859e07d2ab2aae8288d3adff478de9ee658c94489321d",
+      "input_tokens_estimate": 1058,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "provider_guidance": {
+          "characters": 4229,
+          "tokens_estimate": 1058,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 4229
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 4229,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_investigation_methodology",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 8,
+      "characters": 7860,
+      "content_hmac": "9a21ff16a8e6416de0eb5d58bd955d0d5530c5f37e57ccb0dfeb00a25648e07e",
+      "input_tokens_estimate": 1965,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 7860,
+          "tokens_estimate": 1965,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 7860
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 7860,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_reporting",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 9,
+      "characters": 2391,
+      "content_hmac": "8a8f48efe61d1a6049bead95d0bdbf9acd7890e55e4f19934d8f1a04f04c4a9e",
+      "input_tokens_estimate": 598,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 2391,
+          "tokens_estimate": 598,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 2391
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 2391,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_webhook_investigation",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 10,
+      "characters": 1755,
+      "content_hmac": "590db2115338a5e9d71954025a67c288e38a90f85a412e6570235b79bc42be28",
+      "input_tokens_estimate": 439,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 1755,
+          "tokens_estimate": 439,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 1755
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 1755,
+      "stable_prefix_percentage": 0.0
+    },
+    {
+      "stage": "other",
+      "kind": "source_artifact",
+      "scenario": "public_workflows",
+      "comparison_group_hash": "3a2f7d78ef5495153fd35bf286610dc5ef7c39f41fa4ee853f91951808ebe6d1",
+      "provider": "unknown",
+      "model_hash": null,
+      "synthetic": true,
+      "observed_model_calls": 0,
+      "metadata": {},
+      "usage": null,
+      "id": 11,
+      "characters": 4760,
+      "content_hmac": "0cd34e7e29487a251d370521f1a04c298aae35066cb1b33cd4f3887b3c75836b",
+      "input_tokens_estimate": 1190,
+      "serialized_request_token_estimate": null,
+      "components": {
+        "reference_guidance": {
+          "characters": 4760,
+          "tokens_estimate": 1190,
+          "percentage": 100.0
+        }
+      },
+      "classification": {
+        "characters_by_method": {
+          "explicit": 4760
+        },
+        "weighted_confidence": 1.0,
+        "unknown_characters": 0,
+        "unknown_percentage": 0.0
+      },
+      "section_content_token_estimates": null,
+      "duplicates": {
+        "identical_blocks_characters": 0,
+        "normalized_lines_characters": 0,
+        "duplicate_percentage": 0.0
+      },
+      "stable_prefix_characters": 0,
+      "dynamic_characters": 4760,
+      "stable_prefix_percentage": 0.0
+    }
+  ]
+}

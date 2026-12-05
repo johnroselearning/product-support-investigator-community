@@ -1,3 +1,4 @@
+# Default: self-contained agent prompt; native skill is prepared but not registered.
 app:
   id: ari:cloud:ecosystem::app/REPLACE_WITH_FORGE_APP_ID
   runtime:
@@ -28,6 +29,11 @@ modules:
           type: string
           required: true
           description: The Jira issue key to investigate, for example SUP-1428.
+        support_reference:
+          title: Previous support reference
+          type: string
+          required: false
+          description: Previous reference for a follow-up; continuity may not be available.
 
   function:
     - key: investigateJiraIssue

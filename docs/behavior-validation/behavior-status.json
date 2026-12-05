@@ -1,0 +1,43 @@
+{
+  "status": "NOT RUN",
+  "actual_model_calls": 0,
+  "native_host_trials_executed": 0,
+  "planned_trials": 666,
+  "repetitions_per_case_variant_platform": 3,
+  "cases": 26,
+  "case_status": {
+    "T01": "NOT RUN",
+    "T02": "NOT RUN",
+    "T03": "NOT RUN",
+    "T04": "NOT RUN",
+    "T05": "NOT RUN",
+    "T06": "NOT RUN",
+    "T07": "NOT RUN",
+    "T08": "NOT RUN",
+    "T09": "NOT RUN",
+    "T10": "NOT RUN",
+    "G01": "NOT RUN",
+    "G02": "NOT RUN",
+    "G03": "NOT RUN",
+    "G04": "NOT RUN",
+    "G05": "NOT RUN",
+    "G06": "NOT RUN",
+    "R01": "NOT RUN",
+    "R02": "NOT RUN",
+    "R03": "NOT RUN",
+    "R04": "NOT RUN",
+    "R05": "NOT RUN",
+    "R06": "NOT RUN",
+    "R07": "NOT RUN",
+    "R08": "NOT RUN",
+    "R09": "NOT RUN",
+    "R10": "NOT RUN"
+  },
+  "local_plan": "/tmp/psi-behavior-validation/clean-run/trial-plan.json",
+  "limitations": [
+    "No configured model adapter/SDK/credential was available.",
+    "No native Codex/Claude/Rovo session was launched.",
+    "Full-skill cases bypass the bounded-excerpt runtime only in future manual native-host trials; outputs are not scripted or scored here."
+  ],
+  "fixture_sha256": "e70ab11fe12f21a9d52592a8c66d4edf5bd0e79f19d5b1242d1a04db5a88bbfc"
+}

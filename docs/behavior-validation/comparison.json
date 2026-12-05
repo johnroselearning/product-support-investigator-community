@@ -1,0 +1,601 @@
+{
+  "tokenizer": {
+    "library": null,
+    "encoding": null,
+    "estimate_method": "ceil(Unicode characters / 4) per file/boundary"
+  },
+  "source_snapshot_manifest_sha256": "b9f617c5f1ec6a8e5114f42f925d42a9a6f8bb075c2ebf863cbb3496c75ec955",
+  "actual_model_execution": "NOT RUN",
+  "native_host_execution": "NOT RUN",
+  "limits": [
+    "Packaged bytes, potentially loadable text and actual model input are distinct.",
+    "Load profiles are hypothetical selections, not observed reference reads.",
+    "No provider input/output usage, complete native tool registry, host prompts, cache or live latency is available.",
+    "Rovo prepared resource bytes are not a measured Forge deployment archive.",
+    "A/B retain the baseline native skill; C generates a canonical native body. Do not attribute that coverage expansion to deduplication."
+  ],
+  "variants": {
+    "A": {
+      "generator_sha256": "b1d97efe398557565d261cdaedc894eddf4bdaa94dd967df60fa06ce7f85b6a6",
+      "codex": {
+        "repository_adapter": {
+          "bytes": 587,
+          "characters": 587,
+          "lines": 10,
+          "estimated_tokens": 147,
+          "tokenizer_tokens": null,
+          "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+        },
+        "core": {
+          "bytes": 18243,
+          "characters": 18197,
+          "lines": 314,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null,
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 98630,
+          "uncompressed_bytes": 189197,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "hypothetical_sparse_read": {
+          "file_count": 1,
+          "bytes": 18243,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null
+        },
+        "hypothetical_full_report_read": {
+          "file_count": 1,
+          "bytes": 18243,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null
+        },
+        "actual_model_input": null
+      },
+      "claude": {
+        "repository_adapter": {
+          "bytes": 409,
+          "characters": 409,
+          "lines": 5,
+          "estimated_tokens": 103,
+          "tokenizer_tokens": null,
+          "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+        },
+        "same_portable_bytes_as_codex": true,
+        "core": {
+          "bytes": 18243,
+          "characters": 18197,
+          "lines": 314,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null,
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 98630,
+          "uncompressed_bytes": 189197,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "actual_model_input": null
+      },
+      "mcp": {
+        "explicit_inert_file_text": {
+          "file_count": 13,
+          "bytes": 63029,
+          "estimated_tokens": 15750,
+          "tokenizer_tokens": null
+        },
+        "legacy_get_skill": "Returns entire explicit bundle plus metadata; no conditional fallback mode.",
+        "actual_model_input": null
+      },
+      "rovo": {
+        "agent_prompt": {
+          "bytes": 51593,
+          "characters": 51534,
+          "lines": 932,
+          "estimated_tokens": 12884,
+          "tokenizer_tokens": null,
+          "sha256": "ad64f97f952fb26f18885b074a5e26ed4b890071b1a183721937a4c9a18b217a"
+        },
+        "declared_prompt_resources": {
+          "file_count": 1,
+          "bytes": 51593,
+          "estimated_tokens": 12884,
+          "tokenizer_tokens": null
+        },
+        "prepared_native_skill_body": {
+          "bytes": 5979,
+          "characters": 5979,
+          "lines": 78,
+          "estimated_tokens": 1495,
+          "tokenizer_tokens": null,
+          "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f"
+        },
+        "prepared_native_skill_resources": {
+          "file_count": 12,
+          "bytes": 47631,
+          "estimated_tokens": 11908,
+          "tokenizer_tokens": null
+        },
+        "default_template_registers_native_skill": false,
+        "forge_deployment_archive_bytes": null,
+        "actual_model_input": null
+      }
+    },
+    "B": {
+      "generator_sha256": "9041aea668d9519b6f9b74ef7f1acbe245dd4ca3685ca07866e408a8640fd809",
+      "codex": {
+        "repository_adapter": {
+          "bytes": 587,
+          "characters": 587,
+          "lines": 10,
+          "estimated_tokens": 147,
+          "tokenizer_tokens": null,
+          "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+        },
+        "core": {
+          "bytes": 15755,
+          "characters": 15715,
+          "lines": 220,
+          "estimated_tokens": 3929,
+          "tokenizer_tokens": null,
+          "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 96158,
+          "uncompressed_bytes": 182703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "hypothetical_sparse_read": {
+          "file_count": 1,
+          "bytes": 15755,
+          "estimated_tokens": 3929,
+          "tokenizer_tokens": null
+        },
+        "hypothetical_full_report_read": {
+          "file_count": 2,
+          "bytes": 17387,
+          "estimated_tokens": 4337,
+          "tokenizer_tokens": null
+        },
+        "actual_model_input": null
+      },
+      "claude": {
+        "repository_adapter": {
+          "bytes": 409,
+          "characters": 409,
+          "lines": 5,
+          "estimated_tokens": 103,
+          "tokenizer_tokens": null,
+          "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+        },
+        "same_portable_bytes_as_codex": true,
+        "core": {
+          "bytes": 15755,
+          "characters": 15715,
+          "lines": 220,
+          "estimated_tokens": 3929,
+          "tokenizer_tokens": null,
+          "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 96158,
+          "uncompressed_bytes": 182703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "actual_model_input": null
+      },
+      "mcp": {
+        "explicit_inert_file_text": {
+          "file_count": 14,
+          "bytes": 62173,
+          "estimated_tokens": 15537,
+          "tokenizer_tokens": null
+        },
+        "legacy_get_skill": "Returns entire explicit bundle plus metadata; no conditional fallback mode.",
+        "actual_model_input": null
+      },
+      "rovo": {
+        "agent_prompt": {
+          "bytes": 50780,
+          "characters": 50727,
+          "lines": 881,
+          "estimated_tokens": 12682,
+          "tokenizer_tokens": null,
+          "sha256": "f6f1f6e9f6ed5ffef11dc89d87c16bf9a98c0aa6277faebb9034954c7693981d"
+        },
+        "declared_prompt_resources": {
+          "file_count": 1,
+          "bytes": 50780,
+          "estimated_tokens": 12682,
+          "tokenizer_tokens": null
+        },
+        "prepared_native_skill_body": {
+          "bytes": 5979,
+          "characters": 5979,
+          "lines": 78,
+          "estimated_tokens": 1495,
+          "tokenizer_tokens": null,
+          "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f"
+        },
+        "prepared_native_skill_resources": {
+          "file_count": 12,
+          "bytes": 47631,
+          "estimated_tokens": 11908,
+          "tokenizer_tokens": null
+        },
+        "default_template_registers_native_skill": false,
+        "forge_deployment_archive_bytes": null,
+        "actual_model_input": null
+      }
+    },
+    "C": {
+      "generator_sha256": "94d7bc5481ffec31d637a91dcdc949d50cc2d08c66677862d4b6d225a69b41bc",
+      "codex": {
+        "repository_adapter": {
+          "bytes": 587,
+          "characters": 587,
+          "lines": 10,
+          "estimated_tokens": 147,
+          "tokenizer_tokens": null,
+          "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+        },
+        "core": {
+          "bytes": 16582,
+          "characters": 16538,
+          "lines": 228,
+          "estimated_tokens": 4135,
+          "tokenizer_tokens": null,
+          "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 97270,
+          "uncompressed_bytes": 185703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "hypothetical_sparse_read": {
+          "file_count": 1,
+          "bytes": 16582,
+          "estimated_tokens": 4135,
+          "tokenizer_tokens": null
+        },
+        "hypothetical_full_report_read": {
+          "file_count": 2,
+          "bytes": 18214,
+          "estimated_tokens": 4543,
+          "tokenizer_tokens": null
+        },
+        "actual_model_input": null
+      },
+      "claude": {
+        "repository_adapter": {
+          "bytes": 409,
+          "characters": 409,
+          "lines": 5,
+          "estimated_tokens": 103,
+          "tokenizer_tokens": null,
+          "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+        },
+        "same_portable_bytes_as_codex": true,
+        "core": {
+          "bytes": 16582,
+          "characters": 16538,
+          "lines": 228,
+          "estimated_tokens": 4135,
+          "tokenizer_tokens": null,
+          "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 97270,
+          "uncompressed_bytes": 185703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "actual_model_input": null
+      },
+      "mcp": {
+        "explicit_inert_file_text": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null
+        },
+        "legacy_get_skill": "Returns entire explicit bundle plus metadata; no conditional fallback mode.",
+        "actual_model_input": null
+      },
+      "rovo": {
+        "agent_prompt": {
+          "bytes": 61643,
+          "characters": 61582,
+          "lines": 1018,
+          "estimated_tokens": 15396,
+          "tokenizer_tokens": null,
+          "sha256": "1f3a071b155885dd3444104258b2b17d517743b0d606238479c7abe377a1658f"
+        },
+        "declared_prompt_resources": {
+          "file_count": 1,
+          "bytes": 61643,
+          "estimated_tokens": 15396,
+          "tokenizer_tokens": null
+        },
+        "prepared_native_skill_body": {
+          "bytes": 18319,
+          "characters": 18275,
+          "lines": 246,
+          "estimated_tokens": 4569,
+          "tokenizer_tokens": null,
+          "sha256": "9fe43f854cadf99a86efbaa2b27d234a990983221ef5ea7e378ffe4d5fc97859"
+        },
+        "prepared_native_skill_resources": {
+          "file_count": 12,
+          "bytes": 56655,
+          "estimated_tokens": 14155,
+          "tokenizer_tokens": null
+        },
+        "default_template_registers_native_skill": false,
+        "forge_deployment_archive_bytes": null,
+        "actual_model_input": null
+      }
+    }
+  },
+  "scripted_excerpts": [
+    {
+      "variant": "A",
+      "repeat": 1,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1324034,
+        "input_bytes": 1326146,
+        "input_estimated_tokens": 331095,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 1.25966
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "B",
+      "repeat": 1,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1275017,
+        "input_bytes": 1277129,
+        "input_estimated_tokens": 318834,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.702036
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "C",
+      "repeat": 1,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1276249,
+        "input_bytes": 1278361,
+        "input_estimated_tokens": 319143,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.646479
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "B",
+      "repeat": 2,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1275017,
+        "input_bytes": 1277129,
+        "input_estimated_tokens": 318834,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.638771
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "C",
+      "repeat": 2,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1276249,
+        "input_bytes": 1278361,
+        "input_estimated_tokens": 319143,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.644155
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "A",
+      "repeat": 2,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1324034,
+        "input_bytes": 1326146,
+        "input_estimated_tokens": 331095,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.666178
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "C",
+      "repeat": 3,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1276249,
+        "input_bytes": 1278361,
+        "input_estimated_tokens": 319143,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.660279
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "A",
+      "repeat": 3,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1324034,
+        "input_bytes": 1326146,
+        "input_estimated_tokens": 331095,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.663345
+      },
+      "all_structural_checks_pass": true
+    },
+    {
+      "variant": "B",
+      "repeat": 3,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1275017,
+        "input_bytes": 1277129,
+        "input_estimated_tokens": 318834,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.649475
+      },
+      "all_structural_checks_pass": true
+    }
+  ],
+  "detailed_local_measurements": "/tmp/psi-behavior-validation/clean-run/comparison.json"
+}

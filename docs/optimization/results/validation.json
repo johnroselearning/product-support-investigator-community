@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-05",
+  "profiler_tests_passed": 28,
+  "python_suite": {
+    "tests": 133,
+    "passed": 133,
+    "environment": "existing runtime; unsandboxed local subprocess tests"
+  },
+  "sandbox_initial": {
+    "passed": 129,
+    "errors": 3,
+    "reason": "MCP stdio initialization timeout; targeted and full unsandboxed reruns passed"
+  },
+  "evaluation": {
+    "cases": 36,
+    "all_dimensions_passed": 36
+  },
+  "benchmarks": {
+    "A": {
+      "cases": 41,
+      "passed": 41,
+      "observed_model_calls": 0
+    },
+    "B": {
+      "cases": 41,
+      "passed": 41,
+      "observed_model_calls": 0
+    },
+    "C": {
+      "cases": 41,
+      "passed": 41,
+      "observed_model_calls": 0
+    }
+  },
+  "node_test_files": {
+    "passed": 3,
+    "failed": 0
+  },
+  "skill_validation": "passed",
+  "packaging": "passed; local ignored archive only",
+  "dependencies_installed": 0,
+  "live_integrations": false
+}

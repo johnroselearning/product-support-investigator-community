@@ -1,0 +1,89 @@
+{
+  "user_date": "2026-11-06",
+  "baseline_revision": "fd988a88a8125117842dc62a1cb8f9911ea81321",
+  "skill_validation": "pass",
+  "generation_check": "pass",
+  "quick_skill_validation": {
+    "portable": "pass",
+    "rovo": "pass"
+  },
+  "tracked_python_suite": {
+    "tests": 75,
+    "passed": 75,
+    "environment": "outside sandbox isolation",
+    "modules": [
+      "test_grafana",
+      "test_harness_contracts",
+      "test_harness_grafana",
+      "test_harness_integration",
+      "test_harness_milestone",
+      "test_mcp_skills",
+      "test_observability",
+      "test_trace"
+    ]
+  },
+  "local_discovery": {
+    "passed_tests": 75,
+    "ignored_module_import_errors": {
+      "tests/test_workflows.py": "GITHUB_OPERATIONS missing from investigation_harness.registry"
+    }
+  },
+  "bundle_tests": {
+    "tests": 6,
+    "passed": 6
+  },
+  "node_tests": {
+    "files": 2,
+    "passed": 2
+  },
+  "forge_lint": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 0,
+    "environment": "outside sandbox isolation",
+    "deployed": false
+  },
+  "fixture_simulation": {
+    "baseline_cases": 36,
+    "candidate_cases": 36,
+    "all_structural_dimensions_pass": true,
+    "model_quality_proven": false
+  },
+  "behavioral_corpus": {
+    "cases": 24,
+    "new_cases": 8,
+    "model_evaluated": false
+  },
+  "model_evaluation": {
+    "performed": false,
+    "limitation": "No configured host model adapter. Native reference selection and semantic quality unverified."
+  },
+  "archive": {
+    "path": "dist/product-support-investigator-0.1.0.zip",
+    "entries": 44,
+    "sha256": "2b7512b76afdd4e2cff422936e15baee73b1efaa34d0e459d3a53058e602ee14",
+    "root_and_portable_closure": "pass"
+  },
+  "preexisting_untracked_files_unchanged": {
+    "docs/optimization/baseline-inventory.json": true,
+    "docs/optimization/benchmark-A.json": true,
+    "docs/optimization/benchmark-B.json": true,
+    "docs/optimization/benchmark-C.json": true,
+    "docs/optimization/benchmark-jira.json": true,
+    "docs/optimization/results/payload-profile-A.json": true,
+    "docs/optimization/results/payload-profile-B.json": true,
+    "docs/optimization/results/payload-profile-C.json": true,
+    "docs/optimization/results/public-source-inventory.json": true,
+    "docs/optimization/results/synthetic-provider-shapes.json": true,
+    "docs/optimization/results/validation.json": true,
+    "forge-app/forge-to-loki.sh": true,
+    "forge-app/manifest.yml.backup": true,
+    "gepa_demo.py": true,
+    "investigation_harness/evaluation_cases.v1.json": true,
+    "package-lock.json": true
+  },
+  "local_manifest_unchanged": true,
+  "ignored_workflow_test_unchanged": true,
+  "existing_harness_dataset_untracked_and_unchanged": true,
+  "no_deployment_or_publication": true
+}

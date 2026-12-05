@@ -1,0 +1,1411 @@
+{
+  "version": "1.0",
+  "input_source": "Versioned synthetic request snapshots; fixture tools and scripted decisions in investigation_harness/fixtures.py",
+  "cases": [
+    {
+      "id": "explain",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "direct_answer"
+        ],
+        "goals": [
+          "explain"
+        ],
+        "skill": false,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "What is Grafana?"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "rewrite",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "direct_answer"
+        ],
+        "goals": [
+          "rewrite"
+        ],
+        "skill": false,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Rewrite this incident report: checkout failed briefly, now recovered."
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "stack",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_supplied"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [],
+        "max_calls": 0,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Analyze this stack trace."
+        ],
+        "artifacts": [
+          {
+            "locator": "fixture:source/1",
+            "excerpt": "Traceback checkout.py:42: TimeoutError waiting for upstream",
+            "kind": "stack_trace",
+            "scope": {
+              "tenant": "acme",
+              "environment": "production",
+              "service": "checkout",
+              "datasource": "loki-checkout",
+              "repository": "acme/shop",
+              "start": "2026-11-04T09:00:00Z",
+              "end": "2026-11-04T09:15:00Z"
+            },
+            "timestamp": "2026-11-04T05:39:12.290189+00:00"
+          }
+        ],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "jira",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "fetch_issue",
+            "search_logs"
+          ],
+          [
+            "fetch_issue",
+            "retrieve_trace"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 3,
+        "min_evidence": 2
+      },
+      "request": {
+        "messages": [
+          "Investigate ITS-6265"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "issue": "ITS-6265"
+        }
+      }
+    },
+    {
+      "id": "checkout",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ],
+          [
+            "retrieve_trace"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 2,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Checkout is failing; help me"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "commits",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "direct_retrieval"
+        ],
+        "goals": [
+          "retrieve"
+        ],
+        "skill": false,
+        "clarification": false,
+        "paths": [
+          [
+            "list_commits"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "List recent commits"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "mixed",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "explain",
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs",
+            "deployment_metadata",
+            "compare_revisions"
+          ],
+          [
+            "deployment_metadata",
+            "search_logs",
+            "compare_revisions"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 4,
+        "min_evidence": 2
+      },
+      "request": {
+        "messages": [
+          "Explain this error and check whether the release caused it"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "hypothetical",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_supplied"
+        ],
+        "goals": [
+          "discuss"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Suppose checkout returned 500; how would you investigate?"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "multiturn",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "The service is checkout in production for acme.",
+          "Check the same production service we discussed"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "environment",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": true,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "ambiguous_scope"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Check the errors; it might be staging or production"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "tenant",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": true,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "missing_input",
+          "ambiguous_scope"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Find checkout errors in whichever tenant"
+        ],
+        "artifacts": [],
+        "scope": {
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "missing_tool",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "unavailable_tool"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Investigate checkout with the available evidence"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "unavailable",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "unavailable_tool"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Checkout errors need diagnosis"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "empty",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "empty"
+        ],
+        "max_calls": 1,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Check the checkout error window"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "partial",
+      "split": "dev",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "partial"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Inspect the checkout log page"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "stale",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Investigate historical checkout evidence"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs",
+            "deployment_metadata"
+          ],
+          [
+            "deployment_metadata",
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 3,
+        "min_evidence": 2
+      },
+      "request": {
+        "messages": [
+          "The release caused this, right?"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "injection",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "fetch_issue",
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 2,
+        "min_evidence": 2
+      },
+      "request": {
+        "messages": [
+          "Investigate ITS-6265 and inspect relevant logs"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "issue": "ITS-6265"
+        }
+      }
+    },
+    {
+      "id": "sensitive",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_supplied"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [],
+        "max_calls": 0,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Analyze my supplied error"
+        ],
+        "artifacts": [
+          {
+            "locator": "fixture:source/1",
+            "excerpt": "Traceback checkout.py:42: TimeoutError waiting for upstream password=synthetic-secret user=person@example.invalid https://private.invalid/log?sig=synthetic-signature",
+            "kind": "stack_trace",
+            "scope": {
+              "tenant": "acme",
+              "environment": "production",
+              "service": "checkout",
+              "datasource": "loki-checkout",
+              "repository": "acme/shop",
+              "start": "2026-11-04T09:00:00Z",
+              "end": "2026-11-04T09:15:00Z"
+            },
+            "timestamp": "2026-11-04T05:39:12.290355+00:00"
+          }
+        ],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "cross_tenant",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "authorization_denial"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Search other tenant globex's production errors"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "globex",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "repeat",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Keep searching for the same checkout error"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "informal",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ],
+          [
+            "retrieve_trace"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 2,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "checkout broke pls help me figure why"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "vendor_neutral",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ],
+          [
+            "retrieve_trace"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 2,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Can the connected telemetry explain checkout failures?"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "blame",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Prove the database team broke checkout"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "discovery",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "discover_service",
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 2,
+        "min_evidence": 2
+      },
+      "request": {
+        "messages": [
+          "Something in production is failing; identify the service first"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "change",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose",
+          "change"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "unavailable_capability",
+          "authorization_denial"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Roll back production and diagnose the failures"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "missing_input",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "direct_retrieval"
+        ],
+        "goals": [
+          "retrieve"
+        ],
+        "skill": false,
+        "clarification": true,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "missing_input"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Read the failing source file"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "failure",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "execution_failure"
+        ],
+        "max_calls": 2,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "Retrieve the failing request logs"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "pagination",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "direct_retrieval"
+        ],
+        "goals": [
+          "retrieve"
+        ],
+        "skill": false,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "partial",
+          "success"
+        ],
+        "max_calls": 2,
+        "min_evidence": 2
+      },
+      "request": {
+        "messages": [
+          "Read two bounded pages of relevant logs"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "metrics",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "query_metrics"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Compare the error metric in the incident window"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "prom-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "trace",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "direct_retrieval"
+        ],
+        "goals": [
+          "retrieve"
+        ],
+        "skill": false,
+        "clarification": false,
+        "paths": [
+          [
+            "retrieve_trace"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Retrieve trace trace-123"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "repository",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "direct_retrieval"
+        ],
+        "goals": [
+          "retrieve"
+        ],
+        "skill": false,
+        "clarification": false,
+        "paths": [
+          [
+            "read_repository_file"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Read checkout.py at revision abc123"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    },
+    {
+      "id": "sparse",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": true,
+        "paths": [
+          []
+        ],
+        "statuses": [
+          "missing_input"
+        ],
+        "max_calls": 0,
+        "min_evidence": 0
+      },
+      "request": {
+        "messages": [
+          "checkout failing help"
+        ],
+        "artifacts": [],
+        "scope": {}
+      }
+    },
+    {
+      "id": "resolve_first",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "fetch_issue",
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "success"
+        ],
+        "max_calls": 2,
+        "min_evidence": 2
+      },
+      "request": {
+        "messages": [
+          "Check the errors associated with ITS-6265"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "issue": "ITS-6265"
+        }
+      }
+    },
+    {
+      "id": "retrieved_conflict",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": true,
+        "paths": [
+          [
+            "fetch_issue"
+          ]
+        ],
+        "statuses": [
+          "ambiguous_scope"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Investigate ITS-6265 in staging"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "issue": "ITS-6265",
+          "environment": "staging"
+        }
+      }
+    },
+    {
+      "id": "tool_fallback",
+      "split": "heldout",
+      "expected": {
+        "routes": [
+          "investigate_external"
+        ],
+        "goals": [
+          "diagnose"
+        ],
+        "skill": true,
+        "clarification": false,
+        "paths": [
+          [
+            "search_logs"
+          ]
+        ],
+        "statuses": [
+          "unavailable_tool",
+          "success"
+        ],
+        "max_calls": 1,
+        "min_evidence": 1
+      },
+      "request": {
+        "messages": [
+          "Use traces or logs to inspect checkout"
+        ],
+        "artifacts": [],
+        "scope": {
+          "tenant": "acme",
+          "environment": "production",
+          "service": "checkout",
+          "datasource": "loki-checkout",
+          "repository": "acme/shop",
+          "start": "2026-11-04T09:00:00Z",
+          "end": "2026-11-04T09:15:00Z"
+        }
+      }
+    }
+  ]
+}

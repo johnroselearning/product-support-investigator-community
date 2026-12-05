@@ -1,0 +1,40 @@
+{
+  "profiles": {
+    "forge-app/manifest.yml": {
+      "sha256": "8ded624325e8c0b678198c71c09cb59679c8c3e26109cc21fe6d3d42f41d24a7",
+      "prompt": "resource:agent-prompts;investigator.md",
+      "native_skill_registered": false,
+      "scopes": [
+        "read:jira-work",
+        "read:chat:rovo",
+        "read:jira-user"
+      ],
+      "optional_support_reference": true
+    },
+    "forge-app/manifest.example.yml": {
+      "sha256": "e8ef989ba768c4c4586cb6e8dd6c1f4ad66ad7cab6c308ad286dc7a669e3a41f",
+      "prompt": "resource:agent-prompts;investigator.md",
+      "native_skill_registered": false,
+      "scopes": [
+        "read:jira-work",
+        "read:chat:rovo"
+      ],
+      "optional_support_reference": true
+    },
+    "forge-app/manifest.yml.example": {
+      "sha256": "05d79022e8ffb2bc1184398e6c165d79ef7ac7ca639fa53c9797cb260eaf0086",
+      "prompt": "resource:agent-prompts;investigator.md",
+      "native_skill_registered": false,
+      "scopes": [
+        "read:jira-work",
+        "read:chat:rovo"
+      ],
+      "optional_support_reference": true
+    }
+  },
+  "native_files_prepared_not_registered": true,
+  "embedded_guidance_removed": false,
+  "production_or_permission_changes": false,
+  "runtime_loading_observed": false,
+  "gate_sha256": "ed08048512b2d6bc8d92e0f122d32845268d303e960bc29b7d58de0a89e82037"
+}

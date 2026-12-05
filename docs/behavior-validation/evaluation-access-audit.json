@@ -1,0 +1,18 @@
+{
+  "configured_host_adapter": false,
+  "provider_sdk_added": false,
+  "credential_values_inspected_or_changed": false,
+  "installed_codex_cli": {
+    "version": "0.114.0",
+    "login_status_exit_code": 1,
+    "diagnosis": "Existing configuration rejected an unknown enum variant before checking login.",
+    "authentication_state": "UNVERIFIED"
+  },
+  "actual_model_behavior": "NOT RUN",
+  "native_host_behavior": "NOT RUN",
+  "tokenizer": {
+    "library": null,
+    "encoding": null,
+    "estimate_method": "ceil(Unicode characters / 4) per file/boundary"
+  }
+}

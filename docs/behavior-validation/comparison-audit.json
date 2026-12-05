@@ -1,0 +1,2921 @@
+{
+  "tokenizer": {
+    "library": null,
+    "encoding": null,
+    "estimate_method": "ceil(Unicode characters / 4) per file/boundary"
+  },
+  "source_snapshot_manifest_sha256": "1c1fc914d092e4f4817825f8854c2a4e43d1d4e7b70438465edb10c665627dc0",
+  "actual_model_execution": "NOT RUN",
+  "native_host_execution": "NOT RUN",
+  "variants": {
+    "A": {
+      "generator_sha256": "b1d97efe398557565d261cdaedc894eddf4bdaa94dd967df60fa06ce7f85b6a6",
+      "codex": {
+        "repository_adapter": {
+          "bytes": 587,
+          "characters": 587,
+          "lines": 10,
+          "estimated_tokens": 147,
+          "tokenizer_tokens": null,
+          "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+        },
+        "core": {
+          "bytes": 18243,
+          "characters": 18197,
+          "lines": 314,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null,
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 18243,
+              "characters": 18197,
+              "lines": 314,
+              "estimated_tokens": 4550,
+              "tokenizer_tokens": null,
+              "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 2391,
+              "characters": 2391,
+              "lines": 56,
+              "estimated_tokens": 598,
+              "tokenizer_tokens": null,
+              "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 18243,
+              "characters": 18197,
+              "lines": 314,
+              "estimated_tokens": 4550,
+              "tokenizer_tokens": null,
+              "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 2391,
+              "characters": 2391,
+              "lines": 56,
+              "estimated_tokens": 598,
+              "tokenizer_tokens": null,
+              "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 98630,
+          "uncompressed_bytes": 189197,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "hypothetical_sparse_read": {
+          "file_count": 1,
+          "bytes": 18243,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 18243,
+              "characters": 18197,
+              "lines": 314,
+              "estimated_tokens": 4550,
+              "tokenizer_tokens": null,
+              "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+            }
+          }
+        },
+        "hypothetical_full_report_read": {
+          "file_count": 1,
+          "bytes": 18243,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 18243,
+              "characters": 18197,
+              "lines": 314,
+              "estimated_tokens": 4550,
+              "tokenizer_tokens": null,
+              "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+            }
+          }
+        },
+        "actual_model_input": null
+      },
+      "claude": {
+        "repository_adapter": {
+          "bytes": 409,
+          "characters": 409,
+          "lines": 5,
+          "estimated_tokens": 103,
+          "tokenizer_tokens": null,
+          "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+        },
+        "same_portable_bytes_as_codex": true,
+        "core": {
+          "bytes": 18243,
+          "characters": 18197,
+          "lines": 314,
+          "estimated_tokens": 4550,
+          "tokenizer_tokens": null,
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 18243,
+              "characters": 18197,
+              "lines": 314,
+              "estimated_tokens": 4550,
+              "tokenizer_tokens": null,
+              "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 2391,
+              "characters": 2391,
+              "lines": 56,
+              "estimated_tokens": 598,
+              "tokenizer_tokens": null,
+              "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 74009,
+          "estimated_tokens": 18495,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 18243,
+              "characters": 18197,
+              "lines": 314,
+              "estimated_tokens": 4550,
+              "tokenizer_tokens": null,
+              "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 2391,
+              "characters": 2391,
+              "lines": 56,
+              "estimated_tokens": 598,
+              "tokenizer_tokens": null,
+              "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 98630,
+          "uncompressed_bytes": 189197,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "actual_model_input": null
+      },
+      "mcp": {
+        "explicit_inert_file_text": {
+          "file_count": 13,
+          "bytes": 63029,
+          "estimated_tokens": 15750,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 18243,
+              "characters": 18197,
+              "lines": 314,
+              "estimated_tokens": 4550,
+              "tokenizer_tokens": null,
+              "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5"
+            },
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            }
+          }
+        },
+        "legacy_get_skill": "Returns entire explicit bundle plus metadata; no conditional fallback mode.",
+        "actual_model_input": null
+      },
+      "rovo": {
+        "agent_prompt": {
+          "bytes": 51593,
+          "characters": 51534,
+          "lines": 932,
+          "estimated_tokens": 12884,
+          "tokenizer_tokens": null,
+          "sha256": "ad64f97f952fb26f18885b074a5e26ed4b890071b1a183721937a4c9a18b217a"
+        },
+        "declared_prompt_resources": {
+          "file_count": 1,
+          "bytes": 51593,
+          "estimated_tokens": 12884,
+          "tokenizer_tokens": null,
+          "files": {
+            "investigator.md": {
+              "bytes": 51593,
+              "characters": 51534,
+              "lines": 932,
+              "estimated_tokens": 12884,
+              "tokenizer_tokens": null,
+              "sha256": "ad64f97f952fb26f18885b074a5e26ed4b890071b1a183721937a4c9a18b217a"
+            }
+          }
+        },
+        "prepared_native_skill_body": {
+          "bytes": 5979,
+          "characters": 5979,
+          "lines": 78,
+          "estimated_tokens": 1495,
+          "tokenizer_tokens": null,
+          "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f"
+        },
+        "prepared_native_skill_resources": {
+          "file_count": 12,
+          "bytes": 47631,
+          "estimated_tokens": 11908,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 5979,
+              "characters": 5979,
+              "lines": 78,
+              "estimated_tokens": 1495,
+              "tokenizer_tokens": null,
+              "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5950,
+              "characters": 5946,
+              "lines": 53,
+              "estimated_tokens": 1487,
+              "tokenizer_tokens": null,
+              "sha256": "9a2f0e77b444a6a1ba43d887525ae8676c2f6ee68d83386e159d2d4b38fc4c21"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "256881bcc3743bc6480d74511d9941481034c3acd517de30e6f7d5229a692679"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 7869,
+              "characters": 7860,
+              "lines": 178,
+              "estimated_tokens": 1965,
+              "tokenizer_tokens": null,
+              "sha256": "d05aba1b94328b675c5f688aa68a898052e582753b7c848db11457bb4b1254c0"
+            },
+            "references/reporting.md": {
+              "bytes": 2391,
+              "characters": 2391,
+              "lines": 56,
+              "estimated_tokens": 598,
+              "tokenizer_tokens": null,
+              "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            }
+          }
+        },
+        "default_template_registers_native_skill": false,
+        "forge_deployment_archive_bytes": null,
+        "actual_model_input": null
+      }
+    },
+    "B": {
+      "generator_sha256": "9041aea668d9519b6f9b74ef7f1acbe245dd4ca3685ca07866e408a8640fd809",
+      "codex": {
+        "repository_adapter": {
+          "bytes": 587,
+          "characters": 587,
+          "lines": 10,
+          "estimated_tokens": 147,
+          "tokenizer_tokens": null,
+          "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+        },
+        "core": {
+          "bytes": 15755,
+          "characters": 15715,
+          "lines": 220,
+          "estimated_tokens": 3929,
+          "tokenizer_tokens": null,
+          "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 15755,
+              "characters": 15715,
+              "lines": 220,
+              "estimated_tokens": 3929,
+              "tokenizer_tokens": null,
+              "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 15755,
+              "characters": 15715,
+              "lines": 220,
+              "estimated_tokens": 3929,
+              "tokenizer_tokens": null,
+              "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 96158,
+          "uncompressed_bytes": 182703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "hypothetical_sparse_read": {
+          "file_count": 1,
+          "bytes": 15755,
+          "estimated_tokens": 3929,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 15755,
+              "characters": 15715,
+              "lines": 220,
+              "estimated_tokens": 3929,
+              "tokenizer_tokens": null,
+              "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+            }
+          }
+        },
+        "hypothetical_full_report_read": {
+          "file_count": 2,
+          "bytes": 17387,
+          "estimated_tokens": 4337,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 15755,
+              "characters": 15715,
+              "lines": 220,
+              "estimated_tokens": 3929,
+              "tokenizer_tokens": null,
+              "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            }
+          }
+        },
+        "actual_model_input": null
+      },
+      "claude": {
+        "repository_adapter": {
+          "bytes": 409,
+          "characters": 409,
+          "lines": 5,
+          "estimated_tokens": 103,
+          "tokenizer_tokens": null,
+          "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+        },
+        "same_portable_bytes_as_codex": true,
+        "core": {
+          "bytes": 15755,
+          "characters": 15715,
+          "lines": 220,
+          "estimated_tokens": 3929,
+          "tokenizer_tokens": null,
+          "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 15755,
+              "characters": 15715,
+              "lines": 220,
+              "estimated_tokens": 3929,
+              "tokenizer_tokens": null,
+              "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 70762,
+          "estimated_tokens": 17684,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 15755,
+              "characters": 15715,
+              "lines": 220,
+              "estimated_tokens": 3929,
+              "tokenizer_tokens": null,
+              "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 96158,
+          "uncompressed_bytes": 182703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "actual_model_input": null
+      },
+      "mcp": {
+        "explicit_inert_file_text": {
+          "file_count": 14,
+          "bytes": 62173,
+          "estimated_tokens": 15537,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 15755,
+              "characters": 15715,
+              "lines": 220,
+              "estimated_tokens": 3929,
+              "tokenizer_tokens": null,
+              "sha256": "ab356bf396a99665a16839f9db305a140f7e6acfcc15d1dfd00ba9534b2469fc"
+            },
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5261,
+              "characters": 5257,
+              "lines": 42,
+              "estimated_tokens": 1315,
+              "tokenizer_tokens": null,
+              "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            }
+          }
+        },
+        "legacy_get_skill": "Returns entire explicit bundle plus metadata; no conditional fallback mode.",
+        "actual_model_input": null
+      },
+      "rovo": {
+        "agent_prompt": {
+          "bytes": 50780,
+          "characters": 50727,
+          "lines": 881,
+          "estimated_tokens": 12682,
+          "tokenizer_tokens": null,
+          "sha256": "f6f1f6e9f6ed5ffef11dc89d87c16bf9a98c0aa6277faebb9034954c7693981d"
+        },
+        "declared_prompt_resources": {
+          "file_count": 1,
+          "bytes": 50780,
+          "estimated_tokens": 12682,
+          "tokenizer_tokens": null,
+          "files": {
+            "investigator.md": {
+              "bytes": 50780,
+              "characters": 50727,
+              "lines": 881,
+              "estimated_tokens": 12682,
+              "tokenizer_tokens": null,
+              "sha256": "f6f1f6e9f6ed5ffef11dc89d87c16bf9a98c0aa6277faebb9034954c7693981d"
+            }
+          }
+        },
+        "prepared_native_skill_body": {
+          "bytes": 5979,
+          "characters": 5979,
+          "lines": 78,
+          "estimated_tokens": 1495,
+          "tokenizer_tokens": null,
+          "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f"
+        },
+        "prepared_native_skill_resources": {
+          "file_count": 12,
+          "bytes": 47631,
+          "estimated_tokens": 11908,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 5979,
+              "characters": 5979,
+              "lines": 78,
+              "estimated_tokens": 1495,
+              "tokenizer_tokens": null,
+              "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5950,
+              "characters": 5946,
+              "lines": 53,
+              "estimated_tokens": 1487,
+              "tokenizer_tokens": null,
+              "sha256": "9a2f0e77b444a6a1ba43d887525ae8676c2f6ee68d83386e159d2d4b38fc4c21"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "256881bcc3743bc6480d74511d9941481034c3acd517de30e6f7d5229a692679"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 7869,
+              "characters": 7860,
+              "lines": 178,
+              "estimated_tokens": 1965,
+              "tokenizer_tokens": null,
+              "sha256": "d05aba1b94328b675c5f688aa68a898052e582753b7c848db11457bb4b1254c0"
+            },
+            "references/reporting.md": {
+              "bytes": 2391,
+              "characters": 2391,
+              "lines": 56,
+              "estimated_tokens": 598,
+              "tokenizer_tokens": null,
+              "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            }
+          }
+        },
+        "default_template_registers_native_skill": false,
+        "forge_deployment_archive_bytes": null,
+        "actual_model_input": null
+      }
+    },
+    "C": {
+      "generator_sha256": "94d7bc5481ffec31d637a91dcdc949d50cc2d08c66677862d4b6d225a69b41bc",
+      "codex": {
+        "repository_adapter": {
+          "bytes": 587,
+          "characters": 587,
+          "lines": 10,
+          "estimated_tokens": 147,
+          "tokenizer_tokens": null,
+          "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+        },
+        "core": {
+          "bytes": 16582,
+          "characters": 16538,
+          "lines": 228,
+          "estimated_tokens": 4135,
+          "tokenizer_tokens": null,
+          "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 16582,
+              "characters": 16538,
+              "lines": 228,
+              "estimated_tokens": 4135,
+              "tokenizer_tokens": null,
+              "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5934,
+              "characters": 5930,
+              "lines": 53,
+              "estimated_tokens": 1483,
+              "tokenizer_tokens": null,
+              "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 16582,
+              "characters": 16538,
+              "lines": 228,
+              "estimated_tokens": 4135,
+              "tokenizer_tokens": null,
+              "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5934,
+              "characters": 5930,
+              "lines": 53,
+              "estimated_tokens": 1483,
+              "tokenizer_tokens": null,
+              "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 97270,
+          "uncompressed_bytes": 185703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "hypothetical_sparse_read": {
+          "file_count": 1,
+          "bytes": 16582,
+          "estimated_tokens": 4135,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 16582,
+              "characters": 16538,
+              "lines": 228,
+              "estimated_tokens": 4135,
+              "tokenizer_tokens": null,
+              "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+            }
+          }
+        },
+        "hypothetical_full_report_read": {
+          "file_count": 2,
+          "bytes": 18214,
+          "estimated_tokens": 4543,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 16582,
+              "characters": 16538,
+              "lines": 228,
+              "estimated_tokens": 4135,
+              "tokenizer_tokens": null,
+              "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            }
+          }
+        },
+        "actual_model_input": null
+      },
+      "claude": {
+        "repository_adapter": {
+          "bytes": 409,
+          "characters": 409,
+          "lines": 5,
+          "estimated_tokens": 103,
+          "tokenizer_tokens": null,
+          "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+        },
+        "same_portable_bytes_as_codex": true,
+        "core": {
+          "bytes": 16582,
+          "characters": 16538,
+          "lines": 228,
+          "estimated_tokens": 4135,
+          "tokenizer_tokens": null,
+          "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+        },
+        "packaged_skill_resources": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 16582,
+              "characters": 16538,
+              "lines": 228,
+              "estimated_tokens": 4135,
+              "tokenizer_tokens": null,
+              "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5934,
+              "characters": 5930,
+              "lines": 53,
+              "estimated_tokens": 1483,
+              "tokenizer_tokens": null,
+              "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "potentially_loadable_skill_text": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 16582,
+              "characters": 16538,
+              "lines": 228,
+              "estimated_tokens": 4135,
+              "tokenizer_tokens": null,
+              "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5934,
+              "characters": 5930,
+              "lines": 53,
+              "estimated_tokens": 1483,
+              "tokenizer_tokens": null,
+              "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            }
+          }
+        },
+        "shared_plugin_archive": {
+          "zip_bytes": 97270,
+          "uncompressed_bytes": 185703,
+          "entries": 44,
+          "note": "Same shared archive serves Codex and Claude; includes root and generated copies plus the other skill. ZIP headers/timestamps are not model input."
+        },
+        "actual_model_input": null
+      },
+      "mcp": {
+        "explicit_inert_file_text": {
+          "file_count": 16,
+          "bytes": 72262,
+          "estimated_tokens": 18058,
+          "tokenizer_tokens": null,
+          "files": {
+            "SKILL.md": {
+              "bytes": 16582,
+              "characters": 16538,
+              "lines": 228,
+              "estimated_tokens": 4135,
+              "tokenizer_tokens": null,
+              "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+            },
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5934,
+              "characters": 5930,
+              "lines": 53,
+              "estimated_tokens": 1483,
+              "tokenizer_tokens": null,
+              "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "scripts/grafana_evidence.py": {
+              "bytes": 540,
+              "characters": 540,
+              "lines": 20,
+              "estimated_tokens": 135,
+              "tokenizer_tokens": null,
+              "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+            },
+            "providers/__init__.py": {
+              "bytes": 76,
+              "characters": 76,
+              "lines": 1,
+              "estimated_tokens": 19,
+              "tokenizer_tokens": null,
+              "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+            },
+            "providers/evidence.py": {
+              "bytes": 3391,
+              "characters": 3391,
+              "lines": 80,
+              "estimated_tokens": 848,
+              "tokenizer_tokens": null,
+              "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+            },
+            "providers/grafana.py": {
+              "bytes": 13337,
+              "characters": 13337,
+              "lines": 242,
+              "estimated_tokens": 3335,
+              "tokenizer_tokens": null,
+              "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+            }
+          }
+        },
+        "legacy_get_skill": "Returns entire explicit bundle plus metadata; no conditional fallback mode.",
+        "actual_model_input": null
+      },
+      "rovo": {
+        "agent_prompt": {
+          "bytes": 61643,
+          "characters": 61582,
+          "lines": 1018,
+          "estimated_tokens": 15396,
+          "tokenizer_tokens": null,
+          "sha256": "1f3a071b155885dd3444104258b2b17d517743b0d606238479c7abe377a1658f"
+        },
+        "declared_prompt_resources": {
+          "file_count": 1,
+          "bytes": 61643,
+          "estimated_tokens": 15396,
+          "tokenizer_tokens": null,
+          "files": {
+            "investigator.md": {
+              "bytes": 61643,
+              "characters": 61582,
+              "lines": 1018,
+              "estimated_tokens": 15396,
+              "tokenizer_tokens": null,
+              "sha256": "1f3a071b155885dd3444104258b2b17d517743b0d606238479c7abe377a1658f"
+            }
+          }
+        },
+        "prepared_native_skill_body": {
+          "bytes": 18319,
+          "characters": 18275,
+          "lines": 246,
+          "estimated_tokens": 4569,
+          "tokenizer_tokens": null,
+          "sha256": "9fe43f854cadf99a86efbaa2b27d234a990983221ef5ea7e378ffe4d5fc97859"
+        },
+        "prepared_native_skill_resources": {
+          "file_count": 12,
+          "bytes": 56655,
+          "estimated_tokens": 14155,
+          "tokenizer_tokens": null,
+          "files": {
+            "COMMUNITY.md": {
+              "bytes": 1807,
+              "characters": 1805,
+              "lines": 37,
+              "estimated_tokens": 452,
+              "tokenizer_tokens": null,
+              "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+            },
+            "SKILL.md": {
+              "bytes": 18319,
+              "characters": 18275,
+              "lines": 246,
+              "estimated_tokens": 4569,
+              "tokenizer_tokens": null,
+              "sha256": "9fe43f854cadf99a86efbaa2b27d234a990983221ef5ea7e378ffe4d5fc97859"
+            },
+            "references/api-error-investigation.md": {
+              "bytes": 5740,
+              "characters": 5740,
+              "lines": 124,
+              "estimated_tokens": 1435,
+              "tokenizer_tokens": null,
+              "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+            },
+            "references/authentication-investigation.md": {
+              "bytes": 1749,
+              "characters": 1749,
+              "lines": 68,
+              "estimated_tokens": 438,
+              "tokenizer_tokens": null,
+              "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+            },
+            "references/escalation-framework.md": {
+              "bytes": 1573,
+              "characters": 1573,
+              "lines": 49,
+              "estimated_tokens": 394,
+              "tokenizer_tokens": null,
+              "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+            },
+            "references/evidence-providers.md": {
+              "bytes": 5934,
+              "characters": 5930,
+              "lines": 53,
+              "estimated_tokens": 1483,
+              "tokenizer_tokens": null,
+              "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+            },
+            "references/github.md": {
+              "bytes": 3825,
+              "characters": 3825,
+              "lines": 24,
+              "estimated_tokens": 957,
+              "tokenizer_tokens": null,
+              "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+            },
+            "references/grafana.md": {
+              "bytes": 4229,
+              "characters": 4229,
+              "lines": 44,
+              "estimated_tokens": 1058,
+              "tokenizer_tokens": null,
+              "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+            },
+            "references/investigation-methodology.md": {
+              "bytes": 5328,
+              "characters": 5325,
+              "lines": 128,
+              "estimated_tokens": 1332,
+              "tokenizer_tokens": null,
+              "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+            },
+            "references/reporting.md": {
+              "bytes": 1632,
+              "characters": 1632,
+              "lines": 40,
+              "estimated_tokens": 408,
+              "tokenizer_tokens": null,
+              "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+            },
+            "references/webhook-investigation.md": {
+              "bytes": 1755,
+              "characters": 1755,
+              "lines": 70,
+              "estimated_tokens": 439,
+              "tokenizer_tokens": null,
+              "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+            },
+            "references/workflows.md": {
+              "bytes": 4764,
+              "characters": 4760,
+              "lines": 80,
+              "estimated_tokens": 1190,
+              "tokenizer_tokens": null,
+              "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+            }
+          }
+        },
+        "default_template_registers_native_skill": false,
+        "forge_deployment_archive_bytes": null,
+        "actual_model_input": null
+      }
+    }
+  },
+  "scripted_excerpts": [
+    {
+      "variant": "A",
+      "repeat": 1,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1324034,
+        "input_bytes": 1326146,
+        "input_estimated_tokens": 331095,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.865285
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "B",
+      "repeat": 1,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1275017,
+        "input_bytes": 1277129,
+        "input_estimated_tokens": 318834,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.78505
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "C",
+      "repeat": 1,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1276249,
+        "input_bytes": 1278361,
+        "input_estimated_tokens": 319143,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.778647
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "B",
+      "repeat": 2,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1275017,
+        "input_bytes": 1277129,
+        "input_estimated_tokens": 318834,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.745359
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "C",
+      "repeat": 2,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1276249,
+        "input_bytes": 1278361,
+        "input_estimated_tokens": 319143,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.756903
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "A",
+      "repeat": 2,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1324034,
+        "input_bytes": 1326146,
+        "input_estimated_tokens": 331095,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.726483
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "C",
+      "repeat": 3,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1276249,
+        "input_bytes": 1278361,
+        "input_estimated_tokens": 319143,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.957639
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "A",
+      "repeat": 3,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1324034,
+        "input_bytes": 1326146,
+        "input_estimated_tokens": 331095,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.777514
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    },
+    {
+      "variant": "B",
+      "repeat": 3,
+      "mode": "scripted-fixture-adapters; no model execution",
+      "dataset_sha256": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+      "totals": {
+        "tool_calls": 31,
+        "source_reads": 58,
+        "semantic_calls": 210,
+        "deterministic_critic_calls": 63,
+        "input_characters": 1275017,
+        "input_bytes": 1277129,
+        "input_estimated_tokens": 318834,
+        "output_characters": 35806,
+        "output_bytes": 35806,
+        "output_estimated_tokens": 9022,
+        "elapsed_seconds": 0.720212
+      },
+      "all_structural_checks_pass": true,
+      "cases_count": 36
+    }
+  ],
+  "limits": [
+    "Packaged bytes, potentially loadable text and actual model input are distinct.",
+    "Load profiles are hypothetical selections, not observed reference reads.",
+    "No provider input/output usage, complete native tool registry, host prompts, cache or live latency is available.",
+    "Rovo prepared resource bytes are not a measured Forge deployment archive.",
+    "A/B retain the baseline native skill; C generates a canonical native body. Do not attribute that coverage expansion to deduplication."
+  ],
+  "complete_scripted_stage_metrics": "/tmp/psi-validation-audit/final-replay/comparison.json",
+  "actual_model_context_observed": false
+}

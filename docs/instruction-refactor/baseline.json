@@ -1,0 +1,489 @@
+{
+  "baseline_revision": "fd988a88a8125117842dc62a1cb8f9911ea81321",
+  "branch": "main",
+  "user_date": "2026-11-06",
+  "tracked_changes": [],
+  "preexisting_untracked": {
+    "docs/optimization/baseline-inventory.json": "3ae2be110d28a5c99228ddca0b9a01833491166e96ca9d1027324f925375dfce",
+    "docs/optimization/benchmark-A.json": "3a574006211e3381980e63748466914be645e1e276df28b4a803df21a305fb3e",
+    "docs/optimization/benchmark-B.json": "a3bf30bf1e525e3998529bd2831e5ea540b9bccff1feab325f12cc872197cb46",
+    "docs/optimization/benchmark-C.json": "848b988cf418995aed2a015724a2080c0ac25aa7ef0e4fbad6f77d7dea257c8f",
+    "docs/optimization/benchmark-jira.json": "93e15c84a1125ba5b8028ec1654b3b1a86a3c3b2695ccd89aa98e916e803f6f1",
+    "docs/optimization/results/payload-profile-A.json": "36d4d6627493f15260b8c4fc4938ece6c226dbe9995667bc5b1f7ac7e4081d4a",
+    "docs/optimization/results/payload-profile-B.json": "76e0ec943c2f717d2d8fe40378c2aca3beb9af2a2bb2995e04ce612cb203ac2b",
+    "docs/optimization/results/payload-profile-C.json": "c5f9238325a049dd9ea857100261c8fee9b9888a46db9d03a84ecd5687605984",
+    "docs/optimization/results/public-source-inventory.json": "de63cb4809b7378b48f09e29df2f4c3b5bf034968e945f331161ad4f309529b4",
+    "docs/optimization/results/synthetic-provider-shapes.json": "8c26d77d6c3f80ae9b90f9b050e4dfeeeb0d0a2efbe3905814d5184c3c0dcee0",
+    "docs/optimization/results/validation.json": "428fa8e11db212134cb82cb01f79654972d5c56da921ac614f2615d9f715ca36",
+    "forge-app/forge-to-loki.sh": "c22188b2dddb69d45f6483dccb84bb01c1cbb505125c67314856f93259066c1f",
+    "forge-app/manifest.yml.backup": "debb7b8cec11108458d8c7fb90aadf0e359f2b65addd0c2df59c99cbb9dc8e07",
+    "gepa_demo.py": "36a564f670a7b836b3fa9176c7beaac577e37c8540029d9c8298d91f128cfddc",
+    "investigation_harness/evaluation_cases.v1.json": "ab652fb85553deca2552e6a7d876066965b48b290a540899f6f37472febc671f",
+    "package-lock.json": "9127b49b23d0f50aa1843e460a5e72568d9c4054a951418ee780c3351050fa8c"
+  },
+  "measurement": "Exact UTF-8 bytes, Unicode characters, splitlines(); estimated tokens=ceil(characters/4), no tokenizer. Not per-investigation usage.",
+  "files": {
+    "SKILL.md": {
+      "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+      "lines": 314,
+      "bytes": 18243,
+      "characters": 18197,
+      "estimated_tokens": 4550
+    },
+    "references/reporting.md": {
+      "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20",
+      "lines": 56,
+      "bytes": 2391,
+      "characters": 2391,
+      "estimated_tokens": 598
+    },
+    "references/workflows.md": {
+      "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124",
+      "lines": 80,
+      "bytes": 4764,
+      "characters": 4760,
+      "estimated_tokens": 1190
+    },
+    "references/investigation-methodology.md": {
+      "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93",
+      "lines": 128,
+      "bytes": 5328,
+      "characters": 5325,
+      "estimated_tokens": 1332
+    },
+    "references/escalation-framework.md": {
+      "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac",
+      "lines": 49,
+      "bytes": 1573,
+      "characters": 1573,
+      "estimated_tokens": 394
+    },
+    "references/evidence-providers.md": {
+      "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+      "lines": 42,
+      "bytes": 5261,
+      "characters": 5257,
+      "estimated_tokens": 1315
+    },
+    "scripts/sync_skill.py": {
+      "sha256": "b1d97efe398557565d261cdaedc894eddf4bdaa94dd967df60fa06ce7f85b6a6",
+      "lines": 71,
+      "bytes": 3158,
+      "characters": 3158,
+      "estimated_tokens": 790
+    },
+    "scripts/validate_skill.py": {
+      "sha256": "713d3c6e639e0ea79edf82dd62444a36f711019adabd45e111b27c7b94dcc6f6",
+      "lines": 53,
+      "bytes": 1738,
+      "characters": 1738,
+      "estimated_tokens": 435
+    },
+    "skill_adapter/bundle.py": {
+      "sha256": "1ac217a84666ca3886d68238613699affbd01c894baf47d1ec433dbb7d82a2f9",
+      "lines": 35,
+      "bytes": 1383,
+      "characters": 1383,
+      "estimated_tokens": 346
+    },
+    "atlassian/rovo-adapter.txt": {
+      "sha256": "666755ab1e69cf89b583ded5b3b67a914695e667b12ee3de6634b748fc0fe6f6",
+      "lines": 5,
+      "bytes": 954,
+      "characters": 954,
+      "estimated_tokens": 239
+    },
+    "atlassian/compliance-gate.txt": {
+      "sha256": "ed08048512b2d6bc8d92e0f122d32845268d303e960bc29b7d58de0a89e82037",
+      "lines": 28,
+      "bytes": 4839,
+      "characters": 4835,
+      "estimated_tokens": 1209
+    },
+    "codex/SKILL.md": {
+      "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40",
+      "lines": 10,
+      "bytes": 587,
+      "characters": 587,
+      "estimated_tokens": 147
+    },
+    "claude/CLAUDE.md": {
+      "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54",
+      "lines": 5,
+      "bytes": 409,
+      "characters": 409,
+      "estimated_tokens": 103
+    },
+    "forge-app/skills/product-support-investigation/SKILL.md": {
+      "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f",
+      "lines": 78,
+      "bytes": 5979,
+      "characters": 5979,
+      "estimated_tokens": 1495
+    },
+    "forge-app/prompts/investigator.md": {
+      "sha256": "9726a985163719381de280a7639e53b48c27260f813acbb8e7a6380a36e5ca25",
+      "lines": 937,
+      "bytes": 52076,
+      "characters": 52017,
+      "estimated_tokens": 13005
+    },
+    "forge-app/src/trace-contract.json": {
+      "sha256": "b5f3d646dffa815b4a149877122d1209152f801122e7014223051130144dd0f3",
+      "lines": 19,
+      "bytes": 792,
+      "characters": 792,
+      "estimated_tokens": 198
+    },
+    "forge-app/manifest.yml": {
+      "sha256": "421e0298185f8afadbb0eb778a0abeba052c8105796d6728fc6437075a448189",
+      "lines": 64,
+      "bytes": 1892,
+      "characters": 1892,
+      "estimated_tokens": 473
+    },
+    "forge-app/manifest.example.yml": {
+      "sha256": "debb7b8cec11108458d8c7fb90aadf0e359f2b65addd0c2df59c99cbb9dc8e07",
+      "lines": 47,
+      "bytes": 1408,
+      "characters": 1408,
+      "estimated_tokens": 352
+    },
+    "forge-app/manifest.yml.example": {
+      "sha256": "4c6915432ef1e8c8fc4d87e1e3bc1a97bba272678eec4811c5e7f3529447ed1d",
+      "lines": 43,
+      "bytes": 1365,
+      "characters": 1365,
+      "estimated_tokens": 342
+    },
+    "docs/OUTPUT_FORMAT.md": {
+      "sha256": "35450ec74db48c944c630a11a4ff365e0a616291a9aa857f9824a98bf9e47f23",
+      "lines": 36,
+      "bytes": 1005,
+      "characters": 1005,
+      "estimated_tokens": 252
+    },
+    "investigation_harness/engine.py": {
+      "sha256": "14076be0ef50fb3ba7c2ec25e053ec397c7fcbd4870312b7f5475290a60465b3",
+      "lines": 371,
+      "bytes": 23385,
+      "characters": 23385,
+      "estimated_tokens": 5847
+    },
+    "skills/product-support-investigator/COMMUNITY.md": {
+      "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c",
+      "lines": 37,
+      "bytes": 1807,
+      "characters": 1805,
+      "estimated_tokens": 452
+    },
+    "skills/product-support-investigator/SKILL.md": {
+      "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+      "lines": 314,
+      "bytes": 18243,
+      "characters": 18197,
+      "estimated_tokens": 4550
+    },
+    "skills/product-support-investigator/providers/__init__.py": {
+      "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd",
+      "lines": 1,
+      "bytes": 76,
+      "characters": 76,
+      "estimated_tokens": 19
+    },
+    "skills/product-support-investigator/providers/evidence.py": {
+      "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca",
+      "lines": 80,
+      "bytes": 3391,
+      "characters": 3391,
+      "estimated_tokens": 848
+    },
+    "skills/product-support-investigator/providers/grafana.py": {
+      "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec",
+      "lines": 242,
+      "bytes": 13337,
+      "characters": 13337,
+      "estimated_tokens": 3335
+    },
+    "skills/product-support-investigator/references/api-error-investigation.md": {
+      "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77",
+      "lines": 124,
+      "bytes": 5740,
+      "characters": 5740,
+      "estimated_tokens": 1435
+    },
+    "skills/product-support-investigator/references/authentication-investigation.md": {
+      "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3",
+      "lines": 68,
+      "bytes": 1749,
+      "characters": 1749,
+      "estimated_tokens": 438
+    },
+    "skills/product-support-investigator/references/escalation-framework.md": {
+      "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac",
+      "lines": 49,
+      "bytes": 1573,
+      "characters": 1573,
+      "estimated_tokens": 394
+    },
+    "skills/product-support-investigator/references/evidence-providers.md": {
+      "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+      "lines": 42,
+      "bytes": 5261,
+      "characters": 5257,
+      "estimated_tokens": 1315
+    },
+    "skills/product-support-investigator/references/github.md": {
+      "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23",
+      "lines": 24,
+      "bytes": 3825,
+      "characters": 3825,
+      "estimated_tokens": 957
+    },
+    "skills/product-support-investigator/references/grafana.md": {
+      "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199",
+      "lines": 44,
+      "bytes": 4229,
+      "characters": 4229,
+      "estimated_tokens": 1058
+    },
+    "skills/product-support-investigator/references/investigation-methodology.md": {
+      "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93",
+      "lines": 128,
+      "bytes": 5328,
+      "characters": 5325,
+      "estimated_tokens": 1332
+    },
+    "skills/product-support-investigator/references/reporting.md": {
+      "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20",
+      "lines": 56,
+      "bytes": 2391,
+      "characters": 2391,
+      "estimated_tokens": 598
+    },
+    "skills/product-support-investigator/references/webhook-investigation.md": {
+      "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1",
+      "lines": 70,
+      "bytes": 1755,
+      "characters": 1755,
+      "estimated_tokens": 439
+    },
+    "skills/product-support-investigator/references/workflows.md": {
+      "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124",
+      "lines": 80,
+      "bytes": 4764,
+      "characters": 4760,
+      "estimated_tokens": 1190
+    },
+    "skills/product-support-investigator/scripts/grafana_evidence.py": {
+      "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4",
+      "lines": 20,
+      "bytes": 540,
+      "characters": 540,
+      "estimated_tokens": 135
+    },
+    "forge-app/skills/product-support-investigation/COMMUNITY.md": {
+      "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c",
+      "lines": 37,
+      "bytes": 1807,
+      "characters": 1805,
+      "estimated_tokens": 452
+    },
+    "forge-app/skills/product-support-investigation/references/api-error-investigation.md": {
+      "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77",
+      "lines": 124,
+      "bytes": 5740,
+      "characters": 5740,
+      "estimated_tokens": 1435
+    },
+    "forge-app/skills/product-support-investigation/references/authentication-investigation.md": {
+      "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3",
+      "lines": 68,
+      "bytes": 1749,
+      "characters": 1749,
+      "estimated_tokens": 438
+    },
+    "forge-app/skills/product-support-investigation/references/escalation-framework.md": {
+      "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac",
+      "lines": 49,
+      "bytes": 1573,
+      "characters": 1573,
+      "estimated_tokens": 394
+    },
+    "forge-app/skills/product-support-investigation/references/evidence-providers.md": {
+      "sha256": "9a2f0e77b444a6a1ba43d887525ae8676c2f6ee68d83386e159d2d4b38fc4c21",
+      "lines": 53,
+      "bytes": 5950,
+      "characters": 5946,
+      "estimated_tokens": 1487
+    },
+    "forge-app/skills/product-support-investigation/references/github.md": {
+      "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23",
+      "lines": 24,
+      "bytes": 3825,
+      "characters": 3825,
+      "estimated_tokens": 957
+    },
+    "forge-app/skills/product-support-investigation/references/grafana.md": {
+      "sha256": "256881bcc3743bc6480d74511d9941481034c3acd517de30e6f7d5229a692679",
+      "lines": 44,
+      "bytes": 4229,
+      "characters": 4229,
+      "estimated_tokens": 1058
+    },
+    "forge-app/skills/product-support-investigation/references/investigation-methodology.md": {
+      "sha256": "d05aba1b94328b675c5f688aa68a898052e582753b7c848db11457bb4b1254c0",
+      "lines": 178,
+      "bytes": 7869,
+      "characters": 7860,
+      "estimated_tokens": 1965
+    },
+    "forge-app/skills/product-support-investigation/references/reporting.md": {
+      "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20",
+      "lines": 56,
+      "bytes": 2391,
+      "characters": 2391,
+      "estimated_tokens": 598
+    },
+    "forge-app/skills/product-support-investigation/references/webhook-investigation.md": {
+      "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1",
+      "lines": 70,
+      "bytes": 1755,
+      "characters": 1755,
+      "estimated_tokens": 439
+    },
+    "forge-app/skills/product-support-investigation/references/workflows.md": {
+      "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124",
+      "lines": 80,
+      "bytes": 4764,
+      "characters": 4760,
+      "estimated_tokens": 1190
+    },
+    "atlassian/AGENT.md": {
+      "sha256": "f4dda298c665dd7c3254c72a9f268cc7859e8e451fa21f16da776ced9abf31ba",
+      "lines": 3,
+      "bytes": 360,
+      "characters": 360,
+      "estimated_tokens": 90,
+      "tracked": true
+    },
+    "atlassian/prompts/investigator.md": {
+      "sha256": "b24e2cdc16d4470005e7603bc9b2d27531f919eceb0e3feeb85f349d794d074b",
+      "lines": 5,
+      "bytes": 469,
+      "characters": 469,
+      "estimated_tokens": 118,
+      "tracked": true
+    },
+    "docs/PUBLISHING.md": {
+      "sha256": "e18932e5474a3490bb7d47b7c9d0f2e79b86ca6f21146ed66826d15f2e8166f9",
+      "lines": 82,
+      "bytes": 6908,
+      "characters": 6906,
+      "estimated_tokens": 1727,
+      "tracked": true
+    },
+    "forge-app/README.md": {
+      "sha256": "aef76a7f9005e440e4db952e2440b90dd58aee8f0e85f444573d9475f47be569",
+      "lines": 219,
+      "bytes": 9195,
+      "characters": 9195,
+      "estimated_tokens": 2299,
+      "tracked": true
+    },
+    "references/api-error-investigation.md": {
+      "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77",
+      "lines": 124,
+      "bytes": 5740,
+      "characters": 5740,
+      "estimated_tokens": 1435,
+      "tracked": true
+    },
+    "references/authentication-investigation.md": {
+      "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3",
+      "lines": 68,
+      "bytes": 1749,
+      "characters": 1749,
+      "estimated_tokens": 438,
+      "tracked": true
+    },
+    "references/github.md": {
+      "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23",
+      "lines": 24,
+      "bytes": 3825,
+      "characters": 3825,
+      "estimated_tokens": 957,
+      "tracked": true
+    },
+    "references/grafana.md": {
+      "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199",
+      "lines": 44,
+      "bytes": 4229,
+      "characters": 4229,
+      "estimated_tokens": 1058,
+      "tracked": true
+    },
+    "references/webhook-investigation.md": {
+      "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1",
+      "lines": 70,
+      "bytes": 1755,
+      "characters": 1755,
+      "estimated_tokens": 439,
+      "tracked": true
+    },
+    "tests/EVALS.md": {
+      "sha256": "61d88fdb0a8d6c45f248027cb5bfed2b54aedd4cbf124fe91831e50903c9762c",
+      "lines": 33,
+      "bytes": 2072,
+      "characters": 2052,
+      "estimated_tokens": 513,
+      "tracked": true
+    },
+    "tests/cases.json": {
+      "sha256": "b773b54c58b6ec8465b3899b4a43864966f35f20d788e84e27e22d6308b3b7a0",
+      "lines": 160,
+      "bytes": 5129,
+      "characters": 5129,
+      "estimated_tokens": 1283,
+      "tracked": true
+    },
+    "tests/test_mcp_skills.py": {
+      "sha256": "07d751eadce4422c20fc2c189dc2dbebde911c7e6a45b1f43e033e8ef324126c",
+      "lines": 177,
+      "bytes": 9442,
+      "characters": 9442,
+      "estimated_tokens": 2361,
+      "tracked": true
+    },
+    "tests/harness/cases.v1.json": {
+      "sha256": "ab652fb85553deca2552e6a7d876066965b48b290a540899f6f37472febc671f",
+      "lines": 1411,
+      "bytes": 31913,
+      "characters": 31913,
+      "estimated_tokens": 7979,
+      "tracked": false
+    },
+    "tests/test_workflows.py": {
+      "sha256": "ea86d2b2cf569ad081876ef8a32792ef49139f6602b80d0a3eb05258dbc5abfb",
+      "lines": 379,
+      "bytes": 23242,
+      "characters": 23242,
+      "estimated_tokens": 5811,
+      "tracked": false
+    },
+    "COMMUNITY.md": {
+      "lines": 37,
+      "bytes": 1807,
+      "characters": 1805,
+      "estimated_tokens": 452,
+      "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+    }
+  },
+  "validation": {
+    "skill_validator": "FAIL: stale forge-app/prompts/investigator.md and forge-app/src/trace-contract.json",
+    "python_local_discovery": "74 entries, 69 passed; stale bundle check, 3 MCP initialization timeouts, ignored local test_workflows import error",
+    "fixture_evaluation": "36/36 across all eight structural dimensions; fixture-simulation only",
+    "node_tests": "2/2 test files passed",
+    "forge_lint_sandbox": "Blocked by OS secret-service access"
+  }
+}

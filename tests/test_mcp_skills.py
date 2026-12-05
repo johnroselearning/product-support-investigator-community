@@ -19,7 +19,7 @@ from mcp.client.stdio import StdioServerParameters
 from mcp.shared.exceptions import MCPError
 from mcp_types import CacheableResult, Request
 
-from skill_adapter.bundle import BASE_URI, FILES, ROOT, SKILL_URI, read_bundle
+from skill_adapter.bundle import BASE_URI, FILES, ROOT, SKILL_URI, read_bundle, reference_errors
 from skill_adapter.server import EXTENSION_ID, create_server
 
 
@@ -119,6 +119,49 @@ class ProtocolTests(unittest.IsolatedAsyncioTestCase):
 
 
 class BundleTests(unittest.TestCase):
+    def test_distributable_rovo_profiles_use_one_instruction_path(self):
+        for name in ('manifest.example.yml', 'manifest.yml.example'):
+            manifest = yaml.safe_load((ROOT / 'forge-app' / name).read_text())
+            self.assertNotIn('rovo:skill', manifest['modules'])
+            agent = manifest['modules']['rovo:agent'][0]
+            self.assertFalse(agent.get('skills'))
+            self.assertEqual(agent['prompt'], 'resource:agent-prompts;investigator.md')
+            action = manifest['modules']['action'][0]
+            self.assertEqual(action['actionVerb'], 'GET')
+            self.assertFalse(action['inputs']['support_reference']['required'])
+
+    def test_reference_validation_uses_only_shipped_files(self):
+        bundle = read_bundle()
+        self.assertEqual(reference_errors(bundle), [])
+        del bundle["references/reporting.md"]
+        self.assertTrue(any("references/reporting.md" in error for error in reference_errors(bundle)))
+        bundle = {"SKILL.md": b"[outside](../outside.md)\n[missing](missing.md)"}
+        self.assertEqual(len(reference_errors(bundle)), 2)
+
+    def test_generated_rovo_skill_and_self_contained_prompt(self):
+        from scripts.sync_skill import outputs
+        generated = outputs()
+        portable = read_bundle()
+        body = portable["SKILL.md"].split(b"---\n", 2)[2]
+        rovo = ROOT / "forge-app/skills/product-support-investigation"
+        self.assertTrue(generated[rovo / "SKILL.md"].endswith(body))
+        refs = {p.relative_to(rovo).as_posix(): data for p, data in generated.items()
+                if p.is_relative_to(rovo)}
+        self.assertEqual(reference_errors(refs, markdown_only=True), [])
+        self.assertTrue(all(p.endswith(".md") for p in refs))
+        prompt = generated[ROOT / "forge-app/prompts/investigator.md"]
+        for name, data in portable.items():
+            if name != "SKILL.md" and name.endswith(".md"):
+                self.assertEqual(refs[name], data)
+                normalized = b"\n".join(line.rstrip() for line in data.split(b"\n"))
+                self.assertIn(b"Supporting file: " + name.encode() + b"\n" + normalized, prompt)
+        # A single generation pass computes trace metadata from its outputs,
+        # rather than from the previous generated Rovo skill on disk.
+        import json
+        contract = json.loads(generated[ROOT / "forge-app/src/trace-contract.json"])
+        self.assertEqual(contract["skill_bytes"], len(refs["SKILL.md"]))
+        self.assertEqual(contract["instructions_bytes"], len(prompt))
+
     def test_portable_package_and_reference_closure(self):
         subprocess.run([sys.executable, "scripts/sync_skill.py", "--check"], cwd=ROOT, check=True)
         with tempfile.TemporaryDirectory() as directory:

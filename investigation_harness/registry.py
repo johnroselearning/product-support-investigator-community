@@ -87,5 +87,6 @@ def input_contract(capability):
     props.update({"limit": {"type": "integer", "minimum": 1, "maximum": 100},
                   "cursor": string(128)})
     if capability == "search_logs":
-        props["request_id"] = IDENTIFIER
+        props.update({"request_id": IDENTIFIER, "correlation_id": IDENTIFIER,
+                      "endpoint": IDENTIFIER, "error_text": IDENTIFIER})
     return obj(props, required + ["limit"])

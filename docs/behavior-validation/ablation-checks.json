@@ -1,0 +1,27 @@
+{
+  "mode": "static-source-ablation",
+  "status": "PASS",
+  "unchanged_sections": [
+    "Evidence Model",
+    "Optional Evidence Sources",
+    "Onset, Changes, Compatibility, and Known Issues",
+    "Hypotheses",
+    "Root Cause Assessment",
+    "Failure Scope and Severity",
+    "Customer Communication",
+    "Temporary and Signed URLs",
+    "Community Boundary",
+    "Final Quality Gate"
+  ],
+  "unchanged_A_B_sources": [
+    "atlassian/compliance-gate.txt",
+    "atlassian/rovo-adapter.txt",
+    "references/evidence-providers.md",
+    "references/workflows.md",
+    "references/github.md",
+    "forge-app/skills/product-support-investigation/SKILL.md"
+  ],
+  "report_menu_sections": 28,
+  "semantic_equivalence": "NOT PROVEN",
+  "actual_model_behavior": "NOT RUN"
+}

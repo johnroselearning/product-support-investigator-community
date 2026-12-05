@@ -14,6 +14,6 @@
     "disclose_missing_evidence": "validate_final_response"
   },
   "skill_bytes": 18319,
-  "instructions_bytes": 61643,
-  "prompt_hash": "sha256:1f3a071b155885dd3444104258b2b17d517743b0d606238479c7abe377a1658f"
+  "instructions_bytes": 62009,
+  "prompt_hash": "sha256:5026a3aecf9c978607252ff0e8b2ad95308b293535b4c94628908fbecd6a0cd1"
 }
