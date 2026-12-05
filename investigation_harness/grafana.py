@@ -41,7 +41,10 @@ def bind_grafana(registry, *, url, token, datasources, metrics=(), label_names=N
             request = {"evidence_id": "bounded-read", "purpose": "Inspect scoped incident evidence", "operation": operation,
                        "datasource_uid": inputs["datasource"], "scope": {
                            "start_time": inputs["start"], "end_time": inputs["end"], "labels": selected},
-                       "identifiers": {"request_id": inputs["request_id"]} if inputs.get("request_id") else {}}
+                       "identifiers": {key: inputs[key] for key in ("request_id", "correlation_id") if inputs.get(key)}}
+            for key in ("endpoint", "error_text"):
+                if inputs.get(key):
+                    request["scope"][key] = inputs[key]
             if operation == "metrics":
                 if inputs["metric"] not in metrics:
                     raise ValueError("Metric not approved")

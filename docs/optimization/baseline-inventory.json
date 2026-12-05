@@ -1,0 +1,498 @@
+[
+  {
+    "path": "CHANGELOG.md",
+    "lines": 34,
+    "bytes": 1459,
+    "characters": 1459,
+    "estimated_tokens": 365,
+    "sha256": "053a571cae11ff491ea2bbe69c84b2fb054e7d113bca4208720f854a68689199"
+  },
+  {
+    "path": "COMMUNITY.md",
+    "lines": 37,
+    "bytes": 1807,
+    "characters": 1805,
+    "estimated_tokens": 452,
+    "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "lines": 45,
+    "bytes": 2028,
+    "characters": 2028,
+    "estimated_tokens": 507,
+    "sha256": "11c97fd7558c42cd70c95ce42d74c1d5007fa93583a27bcfb6c5d4bec6b5ec48"
+  },
+  {
+    "path": "DATA_HANDLING.md",
+    "lines": 77,
+    "bytes": 4447,
+    "characters": 4445,
+    "estimated_tokens": 1112,
+    "sha256": "59539c825c3942f8f40a33046bc8f847cb0faec377363d97e0941a5820a2d4d2"
+  },
+  {
+    "path": "MARKETPLACE.md",
+    "lines": 148,
+    "bytes": 7484,
+    "characters": 7478,
+    "estimated_tokens": 1870,
+    "sha256": "795cf8ec7ee374e29cf563db47a8839537ef721b7daf322daa8ffbe2dc5652be"
+  },
+  {
+    "path": "PRIVACY.md",
+    "lines": 58,
+    "bytes": 3260,
+    "characters": 3258,
+    "estimated_tokens": 815,
+    "sha256": "5a60a45c1d955f325fe96719e20228691f9059d7f20f63e314195c8cd8e0fd7c"
+  },
+  {
+    "path": "README.md",
+    "lines": 561,
+    "bytes": 18990,
+    "characters": 18742,
+    "estimated_tokens": 4686,
+    "sha256": "55d16b2f47604b17ab0d4eb506fb17eaf4f01ca741f3fa0a4dbdafd499bc4533"
+  },
+  {
+    "path": "SECURITY.md",
+    "lines": 29,
+    "bytes": 1702,
+    "characters": 1698,
+    "estimated_tokens": 425,
+    "sha256": "8675524368587d21414b509aa0af27eb8072caeab27d6f5f0bd7978ecabc2fe6"
+  },
+  {
+    "path": "SKILL.md",
+    "lines": 328,
+    "bytes": 20606,
+    "characters": 20560,
+    "estimated_tokens": 5140,
+    "sha256": "7ec569bcf2026a548871d8d0f23900df3eeb1a25027f3047b1198484366f6ccb"
+  },
+  {
+    "path": "TERMS.md",
+    "lines": 53,
+    "bytes": 3409,
+    "characters": 3407,
+    "estimated_tokens": 852,
+    "sha256": "d819d51ec3c2a460bd8229a0be8d8ee711a029886dee1bbd0ba5b0a412fddb21"
+  },
+  {
+    "path": "atlassian/AGENT.md",
+    "lines": 3,
+    "bytes": 360,
+    "characters": 360,
+    "estimated_tokens": 90,
+    "sha256": "f4dda298c665dd7c3254c72a9f268cc7859e8e451fa21f16da776ced9abf31ba"
+  },
+  {
+    "path": "atlassian/compliance-gate.txt",
+    "lines": 28,
+    "bytes": 4839,
+    "characters": 4835,
+    "estimated_tokens": 1209,
+    "sha256": "ed08048512b2d6bc8d92e0f122d32845268d303e960bc29b7d58de0a89e82037"
+  },
+  {
+    "path": "atlassian/prompts/investigator.md",
+    "lines": 5,
+    "bytes": 469,
+    "characters": 469,
+    "estimated_tokens": 118,
+    "sha256": "b24e2cdc16d4470005e7603bc9b2d27531f919eceb0e3feeb85f349d794d074b"
+  },
+  {
+    "path": "atlassian/rovo-adapter.txt",
+    "lines": 11,
+    "bytes": 2053,
+    "characters": 2053,
+    "estimated_tokens": 514,
+    "sha256": "391b5ca93b7fab1d198928ee27c09c3a5c8f6b1ebec2d2be583250bd85755620"
+  },
+  {
+    "path": "claude/CLAUDE.md",
+    "lines": 5,
+    "bytes": 409,
+    "characters": 409,
+    "estimated_tokens": 103,
+    "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+  },
+  {
+    "path": "codex/SKILL.md",
+    "lines": 10,
+    "bytes": 587,
+    "characters": 587,
+    "estimated_tokens": 147,
+    "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+  },
+  {
+    "path": "docs/CONNECTORS.md",
+    "lines": 9,
+    "bytes": 1361,
+    "characters": 1361,
+    "estimated_tokens": 341,
+    "sha256": "187461d304ed3f5b1130d9f479a3dffd6377706d1586373c705b1ded548ec877"
+  },
+  {
+    "path": "docs/EXTENDING.md",
+    "lines": 7,
+    "bytes": 980,
+    "characters": 980,
+    "estimated_tokens": 245,
+    "sha256": "2fe1f1af48395d9da0b0d5e964dc4ba37354bc3031df50d1a261cb025ce09c21"
+  },
+  {
+    "path": "docs/GITHUB.md",
+    "lines": 20,
+    "bytes": 3715,
+    "characters": 3715,
+    "estimated_tokens": 929,
+    "sha256": "81b2fd7ae9c78c14484807f062595ff476dbf8a5973a2af14f16cca02226400c"
+  },
+  {
+    "path": "docs/GRAFANA.md",
+    "lines": 80,
+    "bytes": 4804,
+    "characters": 4792,
+    "estimated_tokens": 1198,
+    "sha256": "4b92eaa57e1bc4bef8ac1771150376b06f165144b33e67dca24b8b32eacf6395"
+  },
+  {
+    "path": "docs/HARNESS_EVALUATION.md",
+    "lines": 62,
+    "bytes": 5240,
+    "characters": 5240,
+    "estimated_tokens": 1310,
+    "sha256": "3936a213ff22eb6059561078aea3e782f3f9a1e137097d9105992d1962b54d1b"
+  },
+  {
+    "path": "docs/INVESTIGATION_HARNESS.md",
+    "lines": 186,
+    "bytes": 17904,
+    "characters": 17878,
+    "estimated_tokens": 4470,
+    "sha256": "d1cd479b3bcfa819c3aa0e0d820dc46c199376c5ef722da8822df0fea72bc7ee"
+  },
+  {
+    "path": "docs/INVESTIGATION_METHOD.md",
+    "lines": 105,
+    "bytes": 4843,
+    "characters": 4841,
+    "estimated_tokens": 1211,
+    "sha256": "5bdf018ef9758d10390cfac20ce8a0a5617a07f3b180671ddecc7b635905a117"
+  },
+  {
+    "path": "docs/MCP_SKILLS.md",
+    "lines": 83,
+    "bytes": 7722,
+    "characters": 7722,
+    "estimated_tokens": 1931,
+    "sha256": "815594bdc4607cc0f3ee3dfa8f4d1d4d8978de55b616d90cb245eb2169463901"
+  },
+  {
+    "path": "docs/OBSERVABILITY.md",
+    "lines": 27,
+    "bytes": 1622,
+    "characters": 1622,
+    "estimated_tokens": 406,
+    "sha256": "2203b1a5ac73e0994c9030993f0267e7ad108295bd79838aa7abcf36e33bd63a"
+  },
+  {
+    "path": "docs/OUTPUT_FORMAT.md",
+    "lines": 36,
+    "bytes": 1005,
+    "characters": 1005,
+    "estimated_tokens": 252,
+    "sha256": "35450ec74db48c944c630a11a4ff365e0a616291a9aa857f9824a98bf9e47f23"
+  },
+  {
+    "path": "docs/PUBLISHING.md",
+    "lines": 82,
+    "bytes": 6908,
+    "characters": 6906,
+    "estimated_tokens": 1727,
+    "sha256": "e18932e5474a3490bb7d47b7c9d0f2e79b86ca6f21146ed66826d15f2e8166f9"
+  },
+  {
+    "path": "docs/WORKFLOWS.md",
+    "lines": 164,
+    "bytes": 9252,
+    "characters": 9252,
+    "estimated_tokens": 2313,
+    "sha256": "a6647b155dfaf966e41e5f8ff56a045abca28d179014989e12f41553b6b219f9"
+  },
+  {
+    "path": "docs/execution-tracing-validation.md",
+    "lines": 97,
+    "bytes": 5694,
+    "characters": 5692,
+    "estimated_tokens": 1423,
+    "sha256": "f3f31b014baa660dbe981b12ba59285d7ac214c9a2fb66fac95927a41bb18cb5"
+  },
+  {
+    "path": "docs/execution-tracing.md",
+    "lines": 210,
+    "bytes": 11969,
+    "characters": 11969,
+    "estimated_tokens": 2993,
+    "sha256": "be0cf8f5cb46702bfdae2b3af878a372f3a15c3275ed7499c90f889ef9ae927c"
+  },
+  {
+    "path": "forge-app/prompts/investigator.md",
+    "lines": 1062,
+    "bytes": 63700,
+    "characters": 63637,
+    "estimated_tokens": 15910,
+    "sha256": "b34eeb9ec0204f836ec40e3b4664f7cfc442cc8c1c2c5fdb8ea894b14a7f10b8"
+  },
+  {
+    "path": "forge-app/skills/product-support-investigation/SKILL.md",
+    "lines": 78,
+    "bytes": 5979,
+    "characters": 5979,
+    "estimated_tokens": 1495,
+    "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f"
+  },
+  {
+    "path": "investigation_harness/routing.json",
+    "lines": 25,
+    "bytes": 2934,
+    "characters": 2934,
+    "estimated_tokens": 734,
+    "sha256": "9a1b3f11af7c477332135fb8bf6bccb7edbf8c950799f6542929ede6becb73b7"
+  },
+  {
+    "path": "providers/__init__.py",
+    "lines": 1,
+    "bytes": 76,
+    "characters": 76,
+    "estimated_tokens": 19,
+    "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+  },
+  {
+    "path": "providers/evidence.py",
+    "lines": 80,
+    "bytes": 3391,
+    "characters": 3391,
+    "estimated_tokens": 848,
+    "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+  },
+  {
+    "path": "providers/grafana.py",
+    "lines": 242,
+    "bytes": 13337,
+    "characters": 13337,
+    "estimated_tokens": 3335,
+    "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+  },
+  {
+    "path": "references/api-error-investigation.md",
+    "lines": 124,
+    "bytes": 5740,
+    "characters": 5740,
+    "estimated_tokens": 1435,
+    "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+  },
+  {
+    "path": "references/authentication-investigation.md",
+    "lines": 68,
+    "bytes": 1749,
+    "characters": 1749,
+    "estimated_tokens": 438,
+    "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+  },
+  {
+    "path": "references/escalation-framework.md",
+    "lines": 49,
+    "bytes": 1573,
+    "characters": 1573,
+    "estimated_tokens": 394,
+    "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+  },
+  {
+    "path": "references/evidence-providers.md",
+    "lines": 42,
+    "bytes": 5261,
+    "characters": 5257,
+    "estimated_tokens": 1315,
+    "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+  },
+  {
+    "path": "references/github.md",
+    "lines": 24,
+    "bytes": 3798,
+    "characters": 3798,
+    "estimated_tokens": 950,
+    "sha256": "e37b94cf1a7a8c5ac17f677b8801501ca05599b8853546868d664bd4c00d30ad"
+  },
+  {
+    "path": "references/grafana.md",
+    "lines": 44,
+    "bytes": 4229,
+    "characters": 4229,
+    "estimated_tokens": 1058,
+    "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+  },
+  {
+    "path": "references/investigation-methodology.md",
+    "lines": 128,
+    "bytes": 5328,
+    "characters": 5325,
+    "estimated_tokens": 1332,
+    "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+  },
+  {
+    "path": "references/webhook-investigation.md",
+    "lines": 70,
+    "bytes": 1755,
+    "characters": 1755,
+    "estimated_tokens": 439,
+    "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+  },
+  {
+    "path": "references/workflows.md",
+    "lines": 80,
+    "bytes": 4764,
+    "characters": 4760,
+    "estimated_tokens": 1190,
+    "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+  },
+  {
+    "path": "scripts/grafana_evidence.py",
+    "lines": 20,
+    "bytes": 540,
+    "characters": 540,
+    "estimated_tokens": 135,
+    "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+  },
+  {
+    "path": "skills/atlassian-forge/SKILL.md",
+    "lines": 84,
+    "bytes": 6903,
+    "characters": 6899,
+    "estimated_tokens": 1725,
+    "sha256": "90a2b92e67a82c21c5e5574a6169b34cfaeafea7a3925b333bfca70273c46487"
+  },
+  {
+    "path": "skills/product-support-investigator/COMMUNITY.md",
+    "lines": 37,
+    "bytes": 1807,
+    "characters": 1805,
+    "estimated_tokens": 452,
+    "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+  },
+  {
+    "path": "skills/product-support-investigator/SKILL.md",
+    "lines": 328,
+    "bytes": 20606,
+    "characters": 20560,
+    "estimated_tokens": 5140,
+    "sha256": "7ec569bcf2026a548871d8d0f23900df3eeb1a25027f3047b1198484366f6ccb"
+  },
+  {
+    "path": "skills/product-support-investigator/providers/__init__.py",
+    "lines": 1,
+    "bytes": 76,
+    "characters": 76,
+    "estimated_tokens": 19,
+    "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+  },
+  {
+    "path": "skills/product-support-investigator/providers/evidence.py",
+    "lines": 80,
+    "bytes": 3391,
+    "characters": 3391,
+    "estimated_tokens": 848,
+    "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+  },
+  {
+    "path": "skills/product-support-investigator/providers/grafana.py",
+    "lines": 242,
+    "bytes": 13337,
+    "characters": 13337,
+    "estimated_tokens": 3335,
+    "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+  },
+  {
+    "path": "skills/product-support-investigator/references/api-error-investigation.md",
+    "lines": 124,
+    "bytes": 5740,
+    "characters": 5740,
+    "estimated_tokens": 1435,
+    "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+  },
+  {
+    "path": "skills/product-support-investigator/references/authentication-investigation.md",
+    "lines": 68,
+    "bytes": 1749,
+    "characters": 1749,
+    "estimated_tokens": 438,
+    "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+  },
+  {
+    "path": "skills/product-support-investigator/references/escalation-framework.md",
+    "lines": 49,
+    "bytes": 1573,
+    "characters": 1573,
+    "estimated_tokens": 394,
+    "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+  },
+  {
+    "path": "skills/product-support-investigator/references/evidence-providers.md",
+    "lines": 42,
+    "bytes": 5261,
+    "characters": 5257,
+    "estimated_tokens": 1315,
+    "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54"
+  },
+  {
+    "path": "skills/product-support-investigator/references/github.md",
+    "lines": 24,
+    "bytes": 3798,
+    "characters": 3798,
+    "estimated_tokens": 950,
+    "sha256": "e37b94cf1a7a8c5ac17f677b8801501ca05599b8853546868d664bd4c00d30ad"
+  },
+  {
+    "path": "skills/product-support-investigator/references/grafana.md",
+    "lines": 44,
+    "bytes": 4229,
+    "characters": 4229,
+    "estimated_tokens": 1058,
+    "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+  },
+  {
+    "path": "skills/product-support-investigator/references/investigation-methodology.md",
+    "lines": 128,
+    "bytes": 5328,
+    "characters": 5325,
+    "estimated_tokens": 1332,
+    "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+  },
+  {
+    "path": "skills/product-support-investigator/references/webhook-investigation.md",
+    "lines": 70,
+    "bytes": 1755,
+    "characters": 1755,
+    "estimated_tokens": 439,
+    "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+  },
+  {
+    "path": "skills/product-support-investigator/references/workflows.md",
+    "lines": 80,
+    "bytes": 4764,
+    "characters": 4760,
+    "estimated_tokens": 1190,
+    "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+  },
+  {
+    "path": "skills/product-support-investigator/scripts/grafana_evidence.py",
+    "lines": 20,
+    "bytes": 540,
+    "characters": 540,
+    "estimated_tokens": 135,
+    "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+  }
+]

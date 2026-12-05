@@ -1,0 +1,13 @@
+{
+  "status": "NOT RUN",
+  "actual_model_calls": 0,
+  "actual_native_trials": 0,
+  "cases": 26,
+  "planned_trials": 666,
+  "repetitions_planned": 3,
+  "fixture_sha256": "641c95959e5987565201c924e48084a4294a0d9c5df4b57a1d8b138a7d00287f",
+  "plan_sha256": "e3b6f0ebaa59dfe237efb678586365ef3c09b0c9a16e35a9bd7670654291fb9e",
+  "plan_path": "/tmp/psi-validation-audit/final-replay/trial-plan.json",
+  "reason": "No configured model adapter; installed CLI rejects existing configuration before authentication can be determined. No fresh native-host trial interface was used.",
+  "expected_answers_in_inputs": false
+}

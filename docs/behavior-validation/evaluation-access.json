@@ -1,0 +1,14 @@
+{
+  "available_interface": "Existing CallbackAdapter/--adapter factory seam",
+  "configured_factory": false,
+  "provider_sdk_detected": false,
+  "configured_evaluation_credential_detected": false,
+  "scripted_demo": "Existing gepa_demo.py defines fake_agent; not a model evaluation capability",
+  "actual_model_behavior": "NOT RUN",
+  "tokenizer": {
+    "library": null,
+    "encoding": null,
+    "estimate_method": "ceil(Unicode characters / 4) per file/boundary"
+  },
+  "native_replay_interface_available": false
+}

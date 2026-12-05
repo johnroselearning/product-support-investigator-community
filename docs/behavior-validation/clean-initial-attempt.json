@@ -1,0 +1,95 @@
+{
+  "source_revision": "fd988a88a8125117842dc62a1cb8f9911ea81321",
+  "task_patch_applied": true,
+  "task_changes_staged_in_isolated_index": true,
+  "python": "Python 3.14.4",
+  "node": "v24.22.1",
+  "dependencies": "Fresh temporary virtual environment; pip install -r requirements-mcp.txt; pip check result below",
+  "unrelated_files_absent": {
+    "investigation_harness/evaluation_cases.v1.json": true,
+    "tests/test_workflows.py": true,
+    "forge-app/manifest.yml": true,
+    ".venv-mcp": true,
+    ".env": true
+  },
+  "checks": [
+    {
+      "check": "dependency_check",
+      "command": [
+        "/tmp/psi-behavior-validation/clean-venv/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.594,
+      "log_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09"
+    },
+    {
+      "check": "skill_validation",
+      "command": [
+        "/tmp/psi-behavior-validation/clean-venv/bin/python",
+        "scripts/validate_skill.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.323,
+      "log_sha256": "475f6272d63299b2c0946f2a1d8f3c46be1e2eade9be777a342e6f2b871b68db"
+    },
+    {
+      "check": "fixture_validation",
+      "command": [
+        "/tmp/psi-behavior-validation/clean-venv/bin/python",
+        "scripts/validate_evaluation_corpus.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.301,
+      "log_sha256": "0a57baca5dc72dbaf8d18f73c93c527676e34e566ccbec29c1049de85dfbe7ef"
+    },
+    {
+      "check": "python_suite",
+      "command": [
+        "/tmp/psi-behavior-validation/clean-venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.587,
+      "log_sha256": "403304b18a660b05abf2d99e0ba1c26bbf239b9edb1cd929aa8312edd2d6cb02"
+    },
+    {
+      "check": "runtime_simulation",
+      "command": [
+        "/tmp/psi-behavior-validation/clean-venv/bin/python",
+        "-m",
+        "investigation_harness.evaluate",
+        "--split",
+        "all",
+        "--output",
+        "/tmp/psi-behavior-validation/clean-run/runtime.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.908,
+      "log_sha256": "d32cfa99f64781dc7505768b3077b339b040becef44024e8055a471b39668b18"
+    },
+    {
+      "check": "node_tests",
+      "command": [
+        "node",
+        "--test",
+        "forge-app/src/trace.test.mjs",
+        "forge-app/src/response.test.mjs"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.133,
+      "log_sha256": "c2fac2aded5f14b812e404a4a2015ff593106f9e0408ab385547014606a2a61a"
+    }
+  ],
+  "all_checks_pass": false,
+  "model_execution": "NOT RUN",
+  "native_host_execution": "NOT RUN"
+}

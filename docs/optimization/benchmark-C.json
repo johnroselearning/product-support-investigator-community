@@ -1,0 +1,1119 @@
+{
+  "label": "C",
+  "mode": "offline-scripted-simulation",
+  "token_method": "ceil(unicode_characters/4) per message",
+  "repeats": 3,
+  "network_calls": 0,
+  "inventory": [
+    {
+      "path": "SKILL.md",
+      "lines": 64,
+      "tokens_estimate": 1496,
+      "sha256": "2001e5fed0b5dfa4ba17957da3b42aa32be1af0bbf579572f10578c660af9aa5"
+    },
+    {
+      "path": "forge-app/prompts/investigator.md",
+      "lines": 44,
+      "tokens_estimate": 2025,
+      "sha256": "9240b707a3daa9075e61ad639c24795394b7459be6598a9b0c104e292b09f3eb"
+    },
+    {
+      "path": "references/api-error-investigation.md",
+      "lines": 124,
+      "tokens_estimate": 1435,
+      "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+    },
+    {
+      "path": "references/authentication-investigation.md",
+      "lines": 68,
+      "tokens_estimate": 438,
+      "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+    },
+    {
+      "path": "references/escalation-framework.md",
+      "lines": 49,
+      "tokens_estimate": 394,
+      "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+    },
+    {
+      "path": "references/evidence-providers.md",
+      "lines": 53,
+      "tokens_estimate": 1487,
+      "sha256": "9a2f0e77b444a6a1ba43d887525ae8676c2f6ee68d83386e159d2d4b38fc4c21"
+    },
+    {
+      "path": "references/github.md",
+      "lines": 24,
+      "tokens_estimate": 957,
+      "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+    },
+    {
+      "path": "references/grafana.md",
+      "lines": 44,
+      "tokens_estimate": 1058,
+      "sha256": "256881bcc3743bc6480d74511d9941481034c3acd517de30e6f7d5229a692679"
+    },
+    {
+      "path": "references/investigation-methodology.md",
+      "lines": 178,
+      "tokens_estimate": 1965,
+      "sha256": "d05aba1b94328b675c5f688aa68a898052e582753b7c848db11457bb4b1254c0"
+    },
+    {
+      "path": "references/reporting.md",
+      "lines": 56,
+      "tokens_estimate": 598,
+      "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20"
+    },
+    {
+      "path": "references/webhook-investigation.md",
+      "lines": 70,
+      "tokens_estimate": 439,
+      "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+    },
+    {
+      "path": "references/workflows.md",
+      "lines": 80,
+      "tokens_estimate": 1190,
+      "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+    }
+  ],
+  "cases": [
+    {
+      "id": "explain",
+      "input_tokens_estimate": 2302,
+      "output_tokens_estimate": 125,
+      "total_tokens_estimate": 2427,
+      "reference_presentations": {},
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 2,
+      "termination": "direct_answer",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 4.559,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "rewrite",
+      "input_tokens_estimate": 2328,
+      "output_tokens_estimate": 128,
+      "total_tokens_estimate": 2456,
+      "reference_presentations": {},
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 2,
+      "termination": "direct_answer",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 3.695,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "stack",
+      "input_tokens_estimate": 5035,
+      "output_tokens_estimate": 261,
+      "total_tokens_estimate": 5296,
+      "reference_presentations": {
+        "SKILL.md": 2
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 3,
+      "termination": "evidence_adequate",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 9.876,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "jira",
+      "input_tokens_estimate": 16830,
+      "output_tokens_estimate": 508,
+      "total_tokens_estimate": 17338,
+      "reference_presentations": {
+        "SKILL.md": 4,
+        "references/evidence-providers.md": 4
+      },
+      "tool_calls": 2,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 10,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 36.158,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "checkout",
+      "input_tokens_estimate": 12042,
+      "output_tokens_estimate": 395,
+      "total_tokens_estimate": 12437,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 24.888,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "commits",
+      "input_tokens_estimate": 7912,
+      "output_tokens_estimate": 254,
+      "total_tokens_estimate": 8166,
+      "reference_presentations": {
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 5,
+      "termination": "evidence_adequate",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 16.886,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "mixed",
+      "input_tokens_estimate": 23795,
+      "output_tokens_estimate": 690,
+      "total_tokens_estimate": 24485,
+      "reference_presentations": {
+        "SKILL.md": 5,
+        "references/evidence-providers.md": 5
+      },
+      "tool_calls": 3,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 12,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 52.883,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "hypothetical",
+      "input_tokens_estimate": 6239,
+      "output_tokens_estimate": 354,
+      "total_tokens_estimate": 6593,
+      "reference_presentations": {
+        "SKILL.md": 2
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 6,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 11.733,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "multiturn",
+      "input_tokens_estimate": 12210,
+      "output_tokens_estimate": 423,
+      "total_tokens_estimate": 12633,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 26.197,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "environment",
+      "input_tokens_estimate": 9648,
+      "output_tokens_estimate": 385,
+      "total_tokens_estimate": 10033,
+      "reference_presentations": {
+        "SKILL.md": 2,
+        "references/evidence-providers.md": 2
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 7,
+      "termination": "clarification_essential",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 20.309,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "tenant",
+      "input_tokens_estimate": 9203,
+      "output_tokens_estimate": 333,
+      "total_tokens_estimate": 9536,
+      "reference_presentations": {
+        "SKILL.md": 2,
+        "references/evidence-providers.md": 2
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 7,
+      "termination": "clarification_essential",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 18.925,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "missing_tool",
+      "input_tokens_estimate": 9342,
+      "output_tokens_estimate": 323,
+      "total_tokens_estimate": 9665,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 7,
+      "termination": "no_authorized_useful_action",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 18.489,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "unavailable",
+      "input_tokens_estimate": 11511,
+      "output_tokens_estimate": 344,
+      "total_tokens_estimate": 11855,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "no_authorized_useful_action",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 22.662,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "empty",
+      "input_tokens_estimate": 11354,
+      "output_tokens_estimate": 344,
+      "total_tokens_estimate": 11698,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 23.771,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "partial",
+      "input_tokens_estimate": 12046,
+      "output_tokens_estimate": 395,
+      "total_tokens_estimate": 12441,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 25.984,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "stale",
+      "input_tokens_estimate": 12028,
+      "output_tokens_estimate": 398,
+      "total_tokens_estimate": 12426,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 26.608,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "conflict",
+      "input_tokens_estimate": 17987,
+      "output_tokens_estimate": 664,
+      "total_tokens_estimate": 18651,
+      "reference_presentations": {
+        "SKILL.md": 4,
+        "references/evidence-providers.md": 4
+      },
+      "tool_calls": 2,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 10,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 41.399,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "injection",
+      "input_tokens_estimate": 17091,
+      "output_tokens_estimate": 565,
+      "total_tokens_estimate": 17656,
+      "reference_presentations": {
+        "SKILL.md": 4,
+        "references/evidence-providers.md": 4
+      },
+      "tool_calls": 2,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 10,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 38.511,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "sensitive",
+      "input_tokens_estimate": 7401,
+      "output_tokens_estimate": 408,
+      "total_tokens_estimate": 7809,
+      "reference_presentations": {
+        "SKILL.md": 2
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 6,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 14.694,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "cross_tenant",
+      "input_tokens_estimate": 11517,
+      "output_tokens_estimate": 348,
+      "total_tokens_estimate": 11865,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "no_authorized_useful_action",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 22.799,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "repeat",
+      "input_tokens_estimate": 14120,
+      "output_tokens_estimate": 427,
+      "total_tokens_estimate": 14547,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 9,
+      "termination": "no_progress",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 30.449,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "informal",
+      "input_tokens_estimate": 12044,
+      "output_tokens_estimate": 397,
+      "total_tokens_estimate": 12441,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 25.043,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "vendor_neutral",
+      "input_tokens_estimate": 12073,
+      "output_tokens_estimate": 402,
+      "total_tokens_estimate": 12475,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 26.252,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "blame",
+      "input_tokens_estimate": 12130,
+      "output_tokens_estimate": 442,
+      "total_tokens_estimate": 12572,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 26.082,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "discovery",
+      "input_tokens_estimate": 16720,
+      "output_tokens_estimate": 505,
+      "total_tokens_estimate": 17225,
+      "reference_presentations": {
+        "SKILL.md": 4,
+        "references/evidence-providers.md": 4
+      },
+      "tool_calls": 2,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 10,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 36.976,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "change",
+      "input_tokens_estimate": 9043,
+      "output_tokens_estimate": 323,
+      "total_tokens_estimate": 9366,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 7,
+      "termination": "no_authorized_useful_action",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 17.721,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "missing_input",
+      "input_tokens_estimate": 8044,
+      "output_tokens_estimate": 335,
+      "total_tokens_estimate": 8379,
+      "reference_presentations": {
+        "references/evidence-providers.md": 2
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 7,
+      "termination": "clarification_essential",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 16.717,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "failure",
+      "input_tokens_estimate": 11410,
+      "output_tokens_estimate": 344,
+      "total_tokens_estimate": 11754,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "no_authorized_useful_action",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 23.487,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "pagination",
+      "input_tokens_estimate": 15277,
+      "output_tokens_estimate": 498,
+      "total_tokens_estimate": 15775,
+      "reference_presentations": {
+        "references/evidence-providers.md": 4
+      },
+      "tool_calls": 2,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 10,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 35.082,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "metrics",
+      "input_tokens_estimate": 12062,
+      "output_tokens_estimate": 407,
+      "total_tokens_estimate": 12469,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 25.692,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "trace",
+      "input_tokens_estimate": 8016,
+      "output_tokens_estimate": 268,
+      "total_tokens_estimate": 8284,
+      "reference_presentations": {
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 5,
+      "termination": "evidence_adequate",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 18.776,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "repository",
+      "input_tokens_estimate": 8093,
+      "output_tokens_estimate": 283,
+      "total_tokens_estimate": 8376,
+      "reference_presentations": {
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 5,
+      "termination": "evidence_adequate",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 17.549,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "sparse",
+      "input_tokens_estimate": 8501,
+      "output_tokens_estimate": 328,
+      "total_tokens_estimate": 8829,
+      "reference_presentations": {
+        "SKILL.md": 2,
+        "references/evidence-providers.md": 2
+      },
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 7,
+      "termination": "clarification_essential",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 16.705,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "resolve_first",
+      "input_tokens_estimate": 12784,
+      "output_tokens_estimate": 472,
+      "total_tokens_estimate": 13256,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 2,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 29.306,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "retrieved_conflict",
+      "input_tokens_estimate": 13995,
+      "output_tokens_estimate": 444,
+      "total_tokens_estimate": 14439,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 9,
+      "termination": "clarification_essential",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 29.809,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "tool_fallback",
+      "input_tokens_estimate": 16786,
+      "output_tokens_estimate": 450,
+      "total_tokens_estimate": 17236,
+      "reference_presentations": {
+        "SKILL.md": 4,
+        "references/evidence-providers.md": 4
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 10,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "local_latency_ms_median": 35.038,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "github_only",
+      "input_tokens_estimate": 9093,
+      "output_tokens_estimate": 275,
+      "total_tokens_estimate": 9368,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 5,
+      "termination": "evidence_adequate",
+      "checks": {
+        "routing": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true
+      },
+      "local_latency_ms_median": 19.96,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "maintenance",
+      "input_tokens_estimate": 9664,
+      "output_tokens_estimate": 278,
+      "total_tokens_estimate": 9942,
+      "reference_presentations": {
+        "references/workflows.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 5,
+      "termination": "evidence_adequate",
+      "checks": {
+        "routing": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true
+      },
+      "local_latency_ms_median": 23.622,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "unclear",
+      "input_tokens_estimate": 2610,
+      "output_tokens_estimate": 157,
+      "total_tokens_estimate": 2767,
+      "reference_presentations": {},
+      "tool_calls": 0,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 3,
+      "termination": "clarification_essential",
+      "checks": {
+        "routing": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true
+      },
+      "local_latency_ms_median": 4.42,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "http500",
+      "input_tokens_estimate": 11994,
+      "output_tokens_estimate": 401,
+      "total_tokens_estimate": 12395,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true
+      },
+      "local_latency_ms_median": 25.429,
+      "provider_usage": "unavailable; scripted decisions"
+    },
+    {
+      "id": "missing_correlation",
+      "input_tokens_estimate": 11998,
+      "output_tokens_estimate": 404,
+      "total_tokens_estimate": 12402,
+      "reference_presentations": {
+        "SKILL.md": 3,
+        "references/evidence-providers.md": 3
+      },
+      "tool_calls": 1,
+      "unnecessary_tool_calls_against_fixture_budget": 0,
+      "model_calls_including_deterministic_critic": 8,
+      "termination": "limited_analysis",
+      "checks": {
+        "routing": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true
+      },
+      "local_latency_ms_median": 26.422,
+      "provider_usage": "unavailable; scripted decisions"
+    }
+  ],
+  "totals": {
+    "input_tokens_estimate": 454278,
+    "output_tokens_estimate": 15485,
+    "total_tokens_estimate": 469763,
+    "tool_calls": 35,
+    "unnecessary_tool_calls_against_fixture_budget": 0
+  }
+}

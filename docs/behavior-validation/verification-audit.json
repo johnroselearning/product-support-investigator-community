@@ -1,0 +1,370 @@
+{
+  "source_revision": "fd988a88a8125117842dc62a1cb8f9911ea81321",
+  "task_patch_sha256": "a33cc2d5481261fe23bc664d450e750b09b6024585b5a80960ce20323893f7a7",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "clean_checkout": "/tmp/psi-validation-audit/final/source",
+  "unrelated_files_absent": {
+    "investigation_harness/evaluation_cases.v1.json": true,
+    "tests/test_workflows.py": true,
+    "forge-app/manifest.yml": true,
+    ".venv-mcp": true,
+    ".env": true
+  },
+  "checks": [
+    {
+      "name": "dependencies",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.695,
+      "log_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "log_path": "/tmp/psi-validation-audit/final-replay/dependencies.log"
+    },
+    {
+      "name": "skill",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "scripts/validate_skill.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.317,
+      "log_sha256": "4d209dbadc64df9b9370b9a12398a3228cd7eb208e4316472500e156127bca0c",
+      "log_path": "/tmp/psi-validation-audit/final-replay/skill.log"
+    },
+    {
+      "name": "corpus",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "scripts/validate_evaluation_corpus.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.255,
+      "log_sha256": "0a57baca5dc72dbaf8d18f73c93c527676e34e566ccbec29c1049de85dfbe7ef",
+      "log_path": "/tmp/psi-validation-audit/final-replay/corpus.log"
+    },
+    {
+      "name": "python_tests",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "seconds": 9.811,
+      "log_sha256": "be29139bced0046490ba91d8d238f7229a29541655db34f84e0cea9b0600f7d6",
+      "log_path": "/tmp/psi-validation-audit/final-replay/python_tests.log"
+    },
+    {
+      "name": "runtime",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "investigation_harness.evaluate",
+        "--split",
+        "all",
+        "--output",
+        "/tmp/psi-validation-audit/final-replay/runtime.json"
+      ],
+      "exit_code": 0,
+      "seconds": 1.077,
+      "log_sha256": "480c72b8004fc13bf73ebf0b898aa406a3291a7f3f78d4fa0119db5c16ab6a15",
+      "log_path": "/tmp/psi-validation-audit/final-replay/runtime.log"
+    },
+    {
+      "name": "node_tests",
+      "command": [
+        "node",
+        "--test",
+        "forge-app/src/trace.test.mjs",
+        "forge-app/src/response.test.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.365,
+      "log_sha256": "abaac25cbda8990082fdcc11079a237ae77c631451e2878aff37b52da8887d45",
+      "log_path": "/tmp/psi-validation-audit/final-replay/node_tests.log"
+    },
+    {
+      "name": "package",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "scripts/package_plugin.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.365,
+      "log_sha256": "6d6bef7fdd4bf928fb57af48ad825566b050e86242cae15f0c9313b2e47fa6c0",
+      "log_path": "/tmp/psi-validation-audit/final-replay/package.log"
+    },
+    {
+      "name": "snapshots",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "scripts/prepare_instruction_comparison.py",
+        "--output",
+        "/tmp/psi-validation-audit/final-replay/snapshots"
+      ],
+      "exit_code": 0,
+      "seconds": 2.951,
+      "log_sha256": "8796c2db904ab52b9a948b9a130b0f58a17f22f7fb817d535cd106d61c79b5f1",
+      "log_path": "/tmp/psi-validation-audit/final-replay/snapshots.log"
+    },
+    {
+      "name": "ablation",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "scripts/check_instruction_comparison.py",
+        "--snapshots",
+        "/tmp/psi-validation-audit/final-replay/snapshots",
+        "--output",
+        "/tmp/psi-validation-audit/final-replay/ablation.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.086,
+      "log_sha256": "f1f57678f63ff91b53838c4448990b63434425472997a3c0cbddb87bed45475c",
+      "log_path": "/tmp/psi-validation-audit/final-replay/ablation.log"
+    },
+    {
+      "name": "comparison",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "scripts/measure_instruction_comparison.py",
+        "--snapshots",
+        "/tmp/psi-validation-audit/final-replay/snapshots",
+        "--repeats",
+        "3",
+        "--output",
+        "/tmp/psi-validation-audit/final-replay/comparison.json"
+      ],
+      "exit_code": 0,
+      "seconds": 9.073,
+      "log_sha256": "768ad24567247976ba724e28b43c125ead97ca920f81cab315c2e8153b50a6d0",
+      "log_path": "/tmp/psi-validation-audit/final-replay/comparison.log"
+    },
+    {
+      "name": "sparse_input",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "investigation_harness.behavior_trials",
+        "input",
+        "--case",
+        "R01"
+      ],
+      "exit_code": 0,
+      "seconds": 0.068,
+      "log_sha256": "e614a72900a6a5d5523f3f536ff1bba1188ae23dc2ac5daa06de8cd92a46ddf9",
+      "log_path": "/tmp/psi-validation-audit/final-replay/sparse_input.log"
+    },
+    {
+      "name": "metrics_input",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "investigation_harness.behavior_trials",
+        "input",
+        "--case",
+        "R04"
+      ],
+      "exit_code": 0,
+      "seconds": 0.068,
+      "log_sha256": "b8cc77f53948238c82a9239c12e7e3d666bbb1b65263233e5e89afd8e18ba794",
+      "log_path": "/tmp/psi-validation-audit/final-replay/metrics_input.log"
+    },
+    {
+      "name": "provider_fixture",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "investigation_harness.behavior_trials",
+        "call",
+        "--case",
+        "G02",
+        "--tool",
+        "search_logs",
+        "--arguments",
+        "{\"tenant\": \"acme\", \"environment\": \"production\", \"service\": \"checkout\", \"datasource\": \"loki-checkout\", \"start\": \"2026-11-04T10:31:00Z\", \"end\": \"2026-11-04T10:33:00Z\", \"limit\": 10}"
+      ],
+      "exit_code": 0,
+      "seconds": 0.074,
+      "log_sha256": "c8cf85ef5b54ef12c9b77129762b8534544618036b4a3471cb399fca6b869698",
+      "log_path": "/tmp/psi-validation-audit/final-replay/provider_fixture.log"
+    },
+    {
+      "name": "rovo_fixture",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "investigation_harness.behavior_trials",
+        "call",
+        "--case",
+        "R09",
+        "--tool",
+        "investigate-jira-issue",
+        "--arguments",
+        "{\"issueKey\":\"SUP-17\"}"
+      ],
+      "exit_code": 0,
+      "seconds": 0.067,
+      "log_sha256": "5b47646c644728ac2c7cbe5bfbdd759e2df79b38fc478467e11f63f8f22fc176",
+      "log_path": "/tmp/psi-validation-audit/final-replay/rovo_fixture.log"
+    },
+    {
+      "name": "psi_fixture",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "investigation_harness.behavior_trials",
+        "call",
+        "--case",
+        "R06",
+        "--tool",
+        "read_repository_file",
+        "--arguments",
+        "{\"workflow\":\"psi_maintenance\",\"repository\":\"psi/project\",\"path\":\"investigation_harness/routing.json\",\"revision\":\"synthetic-baseline\"}"
+      ],
+      "exit_code": 0,
+      "seconds": 0.068,
+      "log_sha256": "16bb835eeb85710616b5989e2b41123919b984dba0b2d00a3a2a4f579d2bd777",
+      "log_path": "/tmp/psi-validation-audit/final-replay/psi_fixture.log"
+    },
+    {
+      "name": "trial_plan",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "-m",
+        "investigation_harness.behavior_trials",
+        "plan",
+        "--snapshots",
+        "/tmp/psi-validation-audit/final-replay/snapshots",
+        "--repeats",
+        "3",
+        "--output",
+        "/tmp/psi-validation-audit/final-replay/trial-plan.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.189,
+      "log_sha256": "0be76f8afbb2d234f7f8638a418ede5ed2050590d179452d097466a1d1510aef",
+      "log_path": "/tmp/psi-validation-audit/final-replay/trial_plan.log"
+    },
+    {
+      "name": "development_probe",
+      "command": [
+        "/tmp/psi-validation-audit/venv/bin/python",
+        "scripts/prepare_rovo_loading_probe.py",
+        "--snapshot",
+        "/tmp/psi-validation-audit/final-replay/snapshots/C",
+        "--output",
+        "/tmp/psi-validation-audit/final-replay/rovo-development-probe"
+      ],
+      "exit_code": 0,
+      "seconds": 0.098,
+      "log_sha256": "30aa6f73b785fcfea28cbecca98a1d58a3ff96f8d2803de12d49561b82e66418",
+      "log_path": "/tmp/psi-validation-audit/final-replay/development_probe.log"
+    },
+    {
+      "name": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "seconds": 0.022,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log_path": "/tmp/psi-validation-audit/final-replay/whitespace.log"
+    }
+  ],
+  "actual_model_execution": "NOT RUN",
+  "native_host_execution": "NOT RUN",
+  "setup_attempts": [
+    {
+      "name": "node_tests",
+      "command": [
+        "node",
+        "--test",
+        "forge-app/src/trace.test.mjs",
+        "forge-app/src/response.test.mjs"
+      ],
+      "exit_code": 1,
+      "seconds": 0.173,
+      "log_sha256": "19ce5359a0ea4023b73e95fcf5c8e64f6d01cc31810ef259c08fef8f95728586",
+      "log_path": "/tmp/psi-validation-audit/final-replay/node_tests.log"
+    }
+  ],
+  "setup_correction": "Installed locked @forge/api with documented npm ci in this second clone; no code change.",
+  "all_checks_pass": true,
+  "source_files_sha256": {
+    "tests/test_mcp_skills.py": "65e0286ce9a58f01f1ec8f3eba21420b7f15dfadd30127f80462c9e90a207b3f",
+    "tests/test_harness_milestone.py": "5640ce434beb6b3ed34157798bd5f3b6825d9ca08fd2240fc419c2a20e3e3b75",
+    "tests/test_trace.py": "21ac98c42ba877eb9a2074e67ef5189a0fa96a435ad7f174fd8c5f2399ca44cb",
+    "tests/test_observability.py": "26ef7b31c6c30d638f36e664e372d493e5a4ae8f4d5bc48e9687b7d711746bbf",
+    "tests/test_harness_integration.py": "6a686dfcb11a3b16181c421d2545f5698ba48f67ccc97d9e81c99b9e39b6ae6f",
+    "tests/test_harness_grafana.py": "0b39f411a42a99b4a94710d9294bf477c11795c532a2234edba7c157a79850e8",
+    "tests/test_harness_contracts.py": "99016c1eac777028fafc0e3caf80b7966f5b8c61c049eff0c48bcb3249b523cc",
+    "tests/test_grafana.py": "27bba4234b94a55198a6db23bcb57314b0ac9cb275691c593b365d32fdf0d45c",
+    "scripts/validate_evaluation_corpus.py": "17854e5a188e27d6871f566c6da567be93ecdc40007da6d5096149860523d348",
+    "scripts/prepare_rovo_loading_probe.py": "3e1d0d73d6cb846537da1911e8016372273e1dc86959a95508787264fa7e9f6e",
+    "scripts/prepare_instruction_comparison.py": "78ada5f5a865a9ce0d9035e0106d905b551a55225a3b76af8f937010ae9e54e7",
+    "scripts/measure_instruction_refactor.py": "3574dccfc85c24cec5810eab21493c5369dba1c265caf8599e812ccdd48f5059",
+    "scripts/measure_instruction_comparison.py": "bc33ecd317a7d2353cc964c291c7d28df69f16f5cab884eee046f9c0c6fffb71",
+    "scripts/check_instruction_comparison.py": "80e0cfb0f5438cd875831ff9b4a8c005fb27871d5f385d5ee4db17f89fa07c69",
+    "scripts/validate_skill.py": "737c7959d7b2460c2c1e66de6b9bea0bb43427a850c6ad424eb928f04064b5da",
+    "scripts/sync_skill.py": "94d7bc5481ffec31d637a91dcdc949d50cc2d08c66677862d4b6d225a69b41bc",
+    "scripts/serve_skills.py": "d5600c94ce8097304b8683bccccc3104e9026c48cf73502df19a102e856846b4",
+    "scripts/package_plugin.py": "30301a03bfe280bd6b33bd6782822a0833c81dd21c90071f0c648aa09d97eb1b",
+    "scripts/grafana_evidence.py": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4",
+    "investigation_harness/corpus.py": "35a904e737c68b9dde9e2b4b90ffee55ce9a3f028e3954797d05d6dc7b1a147a",
+    "investigation_harness/behavior_trials.py": "2a64a66c86ebe3e15fedea580074d56e2c203a4a86344000161e72a6a92c66ef",
+    "investigation_harness/evaluate.py": "be08c0bc9bfba47b24b5dad05dea2cf9b0a02b62a596478b9afeb36d45deb05f",
+    "investigation_harness/state.py": "cad7c324eafab873b2072c99eb1c111f3242ffc748265d7410fc842332eba7d9",
+    "investigation_harness/service_map.py": "87bbe81659165a9cac1ae60673f978543b45117db84d79b39fc5feef9a10dde8",
+    "investigation_harness/semantic.py": "0a63442889ba1c8fdda981c7210db6df2104326a7ac2fa9a10fecd9bfe0e0627",
+    "investigation_harness/routing.json": "30b9ef4d055a2f9867ca1e7ea6e05a5d16ad21d5d80ef310b692cd848bf4cdf5",
+    "investigation_harness/reports.py": "7fd3d508ad16e68e2098fa9b059f13bce58da294446f6c2328b2d5ef68295b18",
+    "investigation_harness/regressions.py": "6f85eef697addf6a267b032a684cacc62418e7376078b74a0041dd6a0dbcd1d7",
+    "investigation_harness/registry.py": "dc104a3ecd66f37d33e7108cce932eb7f6525f62f38bd6466c8ba9b251ff73be",
+    "investigation_harness/policy.py": "18e9fccee8329e3137a6597fcdf9685e0e4d90f37f55058ac870df49d1fd1868",
+    "investigation_harness/maintenance.py": "ce2a2a34fffa16df31852c7cfa38e1da309629b7586030d218cae0ebfe0558f1",
+    "investigation_harness/grafana_worker.py": "58a01c07a54c555ac564f920f09a40c8a4a5e8dbd5506e43e9cf983ec367957c",
+    "investigation_harness/grafana.py": "e014564df116f415ac2f5531cfa74991a91a048a69374d088232f75aa58e9766",
+    "investigation_harness/fixtures.py": "c2436ee65b4f75cf8295802a8deffc2903010e8013e140dfda09088b1e6a8cf8",
+    "investigation_harness/engine.py": "14076be0ef50fb3ba7c2ec25e053ec397c7fcbd4870312b7f5475290a60465b3",
+    "investigation_harness/contracts.py": "8bd64316e60c096c6b6694a463095d2ac955d410bd2d3919fe369b56e3911060",
+    "investigation_harness/__main__.py": "aa8e9ab808ce9b6eb39d4721655890d25e0f395e6042d3c368c6486a0a866a1d",
+    "investigation_harness/__init__.py": "0e67c4f76631e6adc4d39a2527b8a834550c35087ea0aeecd21ef94b4821655f",
+    "investigation_harness/data/runtime-inputs.v1.json": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3",
+    "investigation_harness/data/runtime-expectations.v1.json": "d4ca36e9989d05d287d865fc10b91a6e50b7fd8af6be09fbe83ca6190cb98b8a",
+    "investigation_harness/data/behavior-inputs.v1.json": "641c95959e5987565201c924e48084a4294a0d9c5df4b57a1d8b138a7d00287f",
+    "investigation_harness/data/behavior-expectations.v1.json": "4ca8fafbccdc0bf90be929d69d57fc29eb467dbd96cfebe7c6c0e82e4d887e73"
+  },
+  "python_tests": 81,
+  "node_tests": 8,
+  "declared_dependencies": {
+    "python_requirements_sha256": "03b475358a1c761eef850a71483aaa31ee70d1fc757419a45cec85750b03193e",
+    "forge_lock_sha256": "c2f3795c351f5a2f6556381e515e5fe4b8b502916024482d65779da309340089",
+    "python_install_log_sha256": "29ffd754084ea4bd0cd22aa815aca2919e98b02efa6d080a4f90d9a381321ba9",
+    "node_install_log_sha256": "c866e5006fb6fd468aae527ff7da2a19c2c96834b502cdf3038a512560d0d0b3"
+  },
+  "local_forge_lint": {
+    "exit_code": 0,
+    "issues": 0,
+    "deployment_or_installation": false,
+    "log_sha256": "013db9b47e22243932a176f7d8ef3cf5e76e18677c93d050264e9e5e65825d71"
+  },
+  "unrelated_ignored_test": {
+    "path": "tests/test_workflows.py",
+    "exit_code": 1,
+    "cause": "Missing GITHUB_OPERATIONS in current runtime; no source change made.",
+    "log_sha256": "f19ee28fbe2e2ae181a491d06240f4673c34b49a1ea0f3e27bd33cc119019987"
+  },
+  "tested_patch_copy": "/tmp/psi-validation-audit/task-changes-tested.patch"
+}

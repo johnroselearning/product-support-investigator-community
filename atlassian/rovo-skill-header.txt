@@ -1,0 +1,5 @@
+---
+name: product-support-investigation
+description: Investigate Jira product-support incidents using an evidence-first workflow. Use when a user asks to investigate an incident, analyze an error, identify likely causes, assess available evidence, determine missing information, or recommend the next diagnostic step.
+allowed-tools: investigate-jira-issue
+---

@@ -1,0 +1,36 @@
+{
+  "mode": "offline-synthetic-simulation",
+  "token_method": "ceil(JSON Unicode characters/4)",
+  "live_calls": 0,
+  "latency": "not measured",
+  "A_legacy_acquisition_model": {
+    "tool_calls": 4,
+    "response_tokens_estimate": 6443,
+    "returned_comments": 100,
+    "returned_changes": 100
+  },
+  "C_issue_only": {
+    "tool_calls": 1,
+    "response_tokens_estimate": 277,
+    "returned_comments": 0,
+    "returned_changes": 0
+  },
+  "C_explicit_first_pages": {
+    "tool_calls": 4,
+    "response_tokens_estimate": 1844,
+    "returned_comments": 20,
+    "returned_changes": 20
+  },
+  "C_explicit_original_limits": {
+    "tool_calls": 4,
+    "response_tokens_estimate": 7586,
+    "returned_comments": 100,
+    "returned_changes": 100
+  },
+  "limitations": [
+    "Legacy response is a reconstruction, not execution of the old adapter.",
+    "Payload shapes differ; figures illustrate synthetic context budgets, not billing savings.",
+    "Issue-only and first-page modes intentionally cover less evidence; sources/coverage remain explicit.",
+    "Further pages can increase call counts. No semantic completion or production speed claim."
+  ]
+}

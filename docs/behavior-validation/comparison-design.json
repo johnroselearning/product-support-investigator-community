@@ -1,0 +1,28 @@
+{
+  "baseline_revision": "fd988a88a8125117842dc62a1cb8f9911ea81321",
+  "A": "Unmodified baseline source and baseline generator executed in isolation.",
+  "B": "Consolidated core and extracted report menu; baseline adapter, references, native Rovo skill and bundle set retained except reporting resource needed for moved menu.",
+  "C": "Frozen entry candidate instruction source overlay, with its own generator.",
+  "B_excludes_C_expansion": [
+    "Request Scope core section",
+    "workflows/GitHub core routes and additions to explicit MCP bundle",
+    "promotion of retrieval-efficiency rules to canonical provider reference",
+    "support-reference rule added to agent adapter",
+    "replacement of independent native Rovo core with canonical body",
+    "new reference validation helper (non-model code)"
+  ],
+  "B_retains_existing_meanings": [
+    "Unknown-stage prohibition moved from baseline workflow",
+    "Telemetry comparability already present in baseline provider contract",
+    "Repeated-search stop rule already present in baseline methodology",
+    "Report-menu extraction requires adding one resource to baseline explicit bundle"
+  ],
+  "fairness_limits": [
+    "B is a source-controlled ablation constructed now, not a previously deployed version.",
+    "Equivalent behavioral coverage is an instruction audit, not measured semantic equivalence.",
+    "A/B old generator does not regenerate native Rovo skill; C does. Native body growth is coverage/consistency redistribution, not consolidation.",
+    "Baseline stored prompt was stale; A is measured after true regeneration.",
+    "Both old physical plugin packages already contain workflow/GitHub/reporting files via recursive packaging, even when explicit MCP allowlist omits them.",
+    "Current default Rovo packaging fix is measured separately from instruction text; no runtime context inference."
+  ]
+}

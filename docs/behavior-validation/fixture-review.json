@@ -1,0 +1,20 @@
+{
+  "original_untracked_sha256": "ab652fb85553deca2552e6a7d876066965b48b290a540899f6f37472febc671f",
+  "original_unchanged": true,
+  "cases": 36,
+  "request_provenance_verified": "Every request equals existing fixture scenario output after excluding timestamps; tracked requests regenerated with fixed synthetic timestamp.",
+  "grading_data": "Enums, counts and fixture paths only; separate from investigator inputs.",
+  "privacy_review": "Scopes are fixed fictional acme/globex tenants, acme/shop repository and fixture datasource IDs from source; .invalid domains and nonfunctional synthetic-secret/signature canaries are deliberate security fixtures. No external reads, customer imports or production excerpts.",
+  "behavioral_evaluation": "NOT RUN",
+  "full_skill_fixture_review": {
+    "cases": 26,
+    "origin": "24 existing authored behavioral prompts plus two fictional response/replay cases; no external import",
+    "results": "Only fictional/reserved IDs, .invalid domains and explicitly nonfunctional security canaries. Tool results use raw synthetic observations, with expectations in a separate grader file.",
+    "tracked_files": [
+      "investigation_harness/data/behavior-expectations.v1.json",
+      "investigation_harness/data/behavior-inputs.v1.json",
+      "investigation_harness/data/runtime-expectations.v1.json",
+      "investigation_harness/data/runtime-inputs.v1.json"
+    ]
+  }
+}

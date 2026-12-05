@@ -1,0 +1,22 @@
+{
+  "runtime_cases": 36,
+  "behavior_cases": 26,
+  "original_untracked_sha256": "ab652fb85553deca2552e6a7d876066965b48b290a540899f6f37472febc671f",
+  "original_untracked_unchanged": true,
+  "source_review": [
+    "All public runtime requests reproduce the existing synthetic scenario code with fixed timestamps.",
+    "They also match the original synthetic requests after timestamp normalization.",
+    "Behavior prompts originate in the 24 authored synthetic prompt cases, plus authored fictional Rovo success and controlled replay cases.",
+    "Tool results are authored fictional observations; no external/customer/production sources were imported.",
+    "Reserved .invalid domains, fictional repositories/tenants, and explicit nonfunctional secret/signature canaries only."
+  ],
+  "review_scope": "Source/provenance inspection, reserved-URL checks, schema/fixture execution and manual inspection; string scanning alone is not proof of sanitization.",
+  "mixed_scope_fixture": "R06 now permits only a synthetic PSI maintenance repository read; a customer-workflow or different-repository request is rejected. This is not production workflow enforcement.",
+  "input_grader_separation": "Separate tracked JSON files; investigator export omits expectations, coverage tiers and unqueried responses. Manual host must mount only selected skill files, never the full source snapshot or grader backend.",
+  "files_sha256": {
+    "behavior-expectations.v1.json": "4ca8fafbccdc0bf90be929d69d57fc29eb467dbd96cfebe7c6c0e82e4d887e73",
+    "behavior-inputs.v1.json": "641c95959e5987565201c924e48084a4294a0d9c5df4b57a1d8b138a7d00287f",
+    "runtime-expectations.v1.json": "d4ca36e9989d05d287d865fc10b91a6e50b7fd8af6be09fbe83ca6190cb98b8a",
+    "runtime-inputs.v1.json": "afe41ea80da4d0feddcc26d670f918d1d064ae84ef80d2f7bd5f7f122b5218c3"
+  }
+}

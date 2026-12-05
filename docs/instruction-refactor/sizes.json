@@ -1,0 +1,1034 @@
+{
+  "measurement": "Exact UTF-8 bytes, Unicode characters, splitlines(); estimated tokens=ceil(characters/4), no tokenizer. Not per-investigation usage.",
+  "files": {
+    "SKILL.md": {
+      "before": {
+        "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+        "lines": 314,
+        "bytes": 18243,
+        "characters": 18197,
+        "estimated_tokens": 4550
+      },
+      "after": {
+        "lines": 228,
+        "bytes": 16582,
+        "characters": 16538,
+        "estimated_tokens": 4135,
+        "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+      }
+    },
+    "references/reporting.md": {
+      "before": {
+        "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20",
+        "lines": 56,
+        "bytes": 2391,
+        "characters": 2391,
+        "estimated_tokens": 598
+      },
+      "after": {
+        "lines": 40,
+        "bytes": 1632,
+        "characters": 1632,
+        "estimated_tokens": 408,
+        "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+      }
+    },
+    "references/workflows.md": {
+      "before": {
+        "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124",
+        "lines": 80,
+        "bytes": 4764,
+        "characters": 4760,
+        "estimated_tokens": 1190
+      },
+      "after": {
+        "lines": 80,
+        "bytes": 4764,
+        "characters": 4760,
+        "estimated_tokens": 1190,
+        "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+      }
+    },
+    "references/investigation-methodology.md": {
+      "before": {
+        "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93",
+        "lines": 128,
+        "bytes": 5328,
+        "characters": 5325,
+        "estimated_tokens": 1332
+      },
+      "after": {
+        "lines": 128,
+        "bytes": 5328,
+        "characters": 5325,
+        "estimated_tokens": 1332,
+        "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+      }
+    },
+    "references/escalation-framework.md": {
+      "before": {
+        "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac",
+        "lines": 49,
+        "bytes": 1573,
+        "characters": 1573,
+        "estimated_tokens": 394
+      },
+      "after": {
+        "lines": 49,
+        "bytes": 1573,
+        "characters": 1573,
+        "estimated_tokens": 394,
+        "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+      }
+    },
+    "references/evidence-providers.md": {
+      "before": {
+        "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+        "lines": 42,
+        "bytes": 5261,
+        "characters": 5257,
+        "estimated_tokens": 1315
+      },
+      "after": {
+        "lines": 53,
+        "bytes": 5934,
+        "characters": 5930,
+        "estimated_tokens": 1483,
+        "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+      }
+    },
+    "scripts/sync_skill.py": {
+      "before": {
+        "sha256": "b1d97efe398557565d261cdaedc894eddf4bdaa94dd967df60fa06ce7f85b6a6",
+        "lines": 71,
+        "bytes": 3158,
+        "characters": 3158,
+        "estimated_tokens": 790
+      },
+      "after": {
+        "lines": 81,
+        "bytes": 3829,
+        "characters": 3829,
+        "estimated_tokens": 958,
+        "sha256": "94d7bc5481ffec31d637a91dcdc949d50cc2d08c66677862d4b6d225a69b41bc"
+      }
+    },
+    "scripts/validate_skill.py": {
+      "before": {
+        "sha256": "713d3c6e639e0ea79edf82dd62444a36f711019adabd45e111b27c7b94dcc6f6",
+        "lines": 53,
+        "bytes": 1738,
+        "characters": 1738,
+        "estimated_tokens": 435
+      },
+      "after": {
+        "lines": 64,
+        "bytes": 2334,
+        "characters": 2334,
+        "estimated_tokens": 584,
+        "sha256": "737c7959d7b2460c2c1e66de6b9bea0bb43427a850c6ad424eb928f04064b5da"
+      }
+    },
+    "skill_adapter/bundle.py": {
+      "before": {
+        "sha256": "1ac217a84666ca3886d68238613699affbd01c894baf47d1ec433dbb7d82a2f9",
+        "lines": 35,
+        "bytes": 1383,
+        "characters": 1383,
+        "estimated_tokens": 346
+      },
+      "after": {
+        "lines": 63,
+        "bytes": 2757,
+        "characters": 2757,
+        "estimated_tokens": 690,
+        "sha256": "4d25c49c72da4229add71f49122290547e2ba0948e7226c00c07ff46d7aeba9c"
+      }
+    },
+    "atlassian/rovo-adapter.txt": {
+      "before": {
+        "sha256": "666755ab1e69cf89b583ded5b3b67a914695e667b12ee3de6634b748fc0fe6f6",
+        "lines": 5,
+        "bytes": 954,
+        "characters": 954,
+        "estimated_tokens": 239
+      },
+      "after": {
+        "lines": 13,
+        "bytes": 1645,
+        "characters": 1645,
+        "estimated_tokens": 412,
+        "sha256": "5bed8d4f7eec6a5047f5abea7dbf16761d9e22206d4afd70a074141c77bf4d71"
+      }
+    },
+    "atlassian/compliance-gate.txt": {
+      "before": {
+        "sha256": "ed08048512b2d6bc8d92e0f122d32845268d303e960bc29b7d58de0a89e82037",
+        "lines": 28,
+        "bytes": 4839,
+        "characters": 4835,
+        "estimated_tokens": 1209
+      },
+      "after": {
+        "lines": 28,
+        "bytes": 4839,
+        "characters": 4835,
+        "estimated_tokens": 1209,
+        "sha256": "ed08048512b2d6bc8d92e0f122d32845268d303e960bc29b7d58de0a89e82037"
+      }
+    },
+    "codex/SKILL.md": {
+      "before": {
+        "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40",
+        "lines": 10,
+        "bytes": 587,
+        "characters": 587,
+        "estimated_tokens": 147
+      },
+      "after": {
+        "lines": 10,
+        "bytes": 587,
+        "characters": 587,
+        "estimated_tokens": 147,
+        "sha256": "4607bd3eba7405cbac833f5c64c4379cc07a03c91753229200d41f10e17d8b40"
+      }
+    },
+    "claude/CLAUDE.md": {
+      "before": {
+        "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54",
+        "lines": 5,
+        "bytes": 409,
+        "characters": 409,
+        "estimated_tokens": 103
+      },
+      "after": {
+        "lines": 5,
+        "bytes": 409,
+        "characters": 409,
+        "estimated_tokens": 103,
+        "sha256": "1c30b9d2cb5545e10d4a2909c14c8f4194dd5823d5506ef217be9f2facf0fc54"
+      }
+    },
+    "forge-app/skills/product-support-investigation/SKILL.md": {
+      "before": {
+        "sha256": "1f2dc60098cbe6fedec7de47aabe20fde4279b9f496a602d7aeea972939eaf2f",
+        "lines": 78,
+        "bytes": 5979,
+        "characters": 5979,
+        "estimated_tokens": 1495
+      },
+      "after": {
+        "lines": 246,
+        "bytes": 18319,
+        "characters": 18275,
+        "estimated_tokens": 4569,
+        "sha256": "9fe43f854cadf99a86efbaa2b27d234a990983221ef5ea7e378ffe4d5fc97859"
+      }
+    },
+    "forge-app/prompts/investigator.md": {
+      "before": {
+        "sha256": "9726a985163719381de280a7639e53b48c27260f813acbb8e7a6380a36e5ca25",
+        "lines": 937,
+        "bytes": 52076,
+        "characters": 52017,
+        "estimated_tokens": 13005
+      },
+      "after": {
+        "lines": 1018,
+        "bytes": 61643,
+        "characters": 61582,
+        "estimated_tokens": 15396,
+        "sha256": "1f3a071b155885dd3444104258b2b17d517743b0d606238479c7abe377a1658f"
+      }
+    },
+    "forge-app/src/trace-contract.json": {
+      "before": {
+        "sha256": "b5f3d646dffa815b4a149877122d1209152f801122e7014223051130144dd0f3",
+        "lines": 19,
+        "bytes": 792,
+        "characters": 792,
+        "estimated_tokens": 198
+      },
+      "after": {
+        "lines": 19,
+        "bytes": 793,
+        "characters": 793,
+        "estimated_tokens": 199,
+        "sha256": "ca9551416f55a5c4b2ff4850ba3e4cfbee58d8158c90a58ab415faa63a0bf89a"
+      }
+    },
+    "forge-app/manifest.yml": {
+      "before": {
+        "sha256": "421e0298185f8afadbb0eb778a0abeba052c8105796d6728fc6437075a448189",
+        "lines": 64,
+        "bytes": 1892,
+        "characters": 1892,
+        "estimated_tokens": 473
+      },
+      "after": {
+        "lines": 64,
+        "bytes": 1892,
+        "characters": 1892,
+        "estimated_tokens": 473,
+        "sha256": "421e0298185f8afadbb0eb778a0abeba052c8105796d6728fc6437075a448189"
+      }
+    },
+    "forge-app/manifest.example.yml": {
+      "before": {
+        "sha256": "debb7b8cec11108458d8c7fb90aadf0e359f2b65addd0c2df59c99cbb9dc8e07",
+        "lines": 47,
+        "bytes": 1408,
+        "characters": 1408,
+        "estimated_tokens": 352
+      },
+      "after": {
+        "lines": 47,
+        "bytes": 1408,
+        "characters": 1408,
+        "estimated_tokens": 352,
+        "sha256": "debb7b8cec11108458d8c7fb90aadf0e359f2b65addd0c2df59c99cbb9dc8e07"
+      }
+    },
+    "forge-app/manifest.yml.example": {
+      "before": {
+        "sha256": "4c6915432ef1e8c8fc4d87e1e3bc1a97bba272678eec4811c5e7f3529447ed1d",
+        "lines": 43,
+        "bytes": 1365,
+        "characters": 1365,
+        "estimated_tokens": 342
+      },
+      "after": {
+        "lines": 43,
+        "bytes": 1365,
+        "characters": 1365,
+        "estimated_tokens": 342,
+        "sha256": "4c6915432ef1e8c8fc4d87e1e3bc1a97bba272678eec4811c5e7f3529447ed1d"
+      }
+    },
+    "docs/OUTPUT_FORMAT.md": {
+      "before": {
+        "sha256": "35450ec74db48c944c630a11a4ff365e0a616291a9aa857f9824a98bf9e47f23",
+        "lines": 36,
+        "bytes": 1005,
+        "characters": 1005,
+        "estimated_tokens": 252
+      },
+      "after": {
+        "lines": 36,
+        "bytes": 1024,
+        "characters": 1024,
+        "estimated_tokens": 256,
+        "sha256": "2e260ca2e4b226a0277c665cac2fd4af1365f69c4214f19615018b4b279d465d"
+      }
+    },
+    "investigation_harness/engine.py": {
+      "before": {
+        "sha256": "14076be0ef50fb3ba7c2ec25e053ec397c7fcbd4870312b7f5475290a60465b3",
+        "lines": 371,
+        "bytes": 23385,
+        "characters": 23385,
+        "estimated_tokens": 5847
+      },
+      "after": {
+        "lines": 371,
+        "bytes": 23385,
+        "characters": 23385,
+        "estimated_tokens": 5847,
+        "sha256": "14076be0ef50fb3ba7c2ec25e053ec397c7fcbd4870312b7f5475290a60465b3"
+      }
+    },
+    "skills/product-support-investigator/COMMUNITY.md": {
+      "before": {
+        "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c",
+        "lines": 37,
+        "bytes": 1807,
+        "characters": 1805,
+        "estimated_tokens": 452
+      },
+      "after": {
+        "lines": 37,
+        "bytes": 1807,
+        "characters": 1805,
+        "estimated_tokens": 452,
+        "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+      }
+    },
+    "skills/product-support-investigator/SKILL.md": {
+      "before": {
+        "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+        "lines": 314,
+        "bytes": 18243,
+        "characters": 18197,
+        "estimated_tokens": 4550
+      },
+      "after": {
+        "lines": 228,
+        "bytes": 16582,
+        "characters": 16538,
+        "estimated_tokens": 4135,
+        "sha256": "82456e7864e924ee5c5d7b3376038fa7019da208b4dd65f9bfd8391511ba07c1"
+      }
+    },
+    "skills/product-support-investigator/providers/__init__.py": {
+      "before": {
+        "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd",
+        "lines": 1,
+        "bytes": 76,
+        "characters": 76,
+        "estimated_tokens": 19
+      },
+      "after": {
+        "lines": 1,
+        "bytes": 76,
+        "characters": 76,
+        "estimated_tokens": 19,
+        "sha256": "234c3a18e47a4205824857a70653cbc4d15f30b2544be9ce4f8928973ae30cfd"
+      }
+    },
+    "skills/product-support-investigator/providers/evidence.py": {
+      "before": {
+        "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca",
+        "lines": 80,
+        "bytes": 3391,
+        "characters": 3391,
+        "estimated_tokens": 848
+      },
+      "after": {
+        "lines": 80,
+        "bytes": 3391,
+        "characters": 3391,
+        "estimated_tokens": 848,
+        "sha256": "ec25415b9e66af4b14fc9322f8902e83f2010dc63cc8acedbbdb6cad6c8305ca"
+      }
+    },
+    "skills/product-support-investigator/providers/grafana.py": {
+      "before": {
+        "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec",
+        "lines": 242,
+        "bytes": 13337,
+        "characters": 13337,
+        "estimated_tokens": 3335
+      },
+      "after": {
+        "lines": 242,
+        "bytes": 13337,
+        "characters": 13337,
+        "estimated_tokens": 3335,
+        "sha256": "8c160c5f4d89a7065fffb36b81c9843ef2a58413c2c2781ae5d0960739fb78ec"
+      }
+    },
+    "skills/product-support-investigator/references/api-error-investigation.md": {
+      "before": {
+        "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77",
+        "lines": 124,
+        "bytes": 5740,
+        "characters": 5740,
+        "estimated_tokens": 1435
+      },
+      "after": {
+        "lines": 124,
+        "bytes": 5740,
+        "characters": 5740,
+        "estimated_tokens": 1435,
+        "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+      }
+    },
+    "skills/product-support-investigator/references/authentication-investigation.md": {
+      "before": {
+        "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3",
+        "lines": 68,
+        "bytes": 1749,
+        "characters": 1749,
+        "estimated_tokens": 438
+      },
+      "after": {
+        "lines": 68,
+        "bytes": 1749,
+        "characters": 1749,
+        "estimated_tokens": 438,
+        "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+      }
+    },
+    "skills/product-support-investigator/references/escalation-framework.md": {
+      "before": {
+        "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac",
+        "lines": 49,
+        "bytes": 1573,
+        "characters": 1573,
+        "estimated_tokens": 394
+      },
+      "after": {
+        "lines": 49,
+        "bytes": 1573,
+        "characters": 1573,
+        "estimated_tokens": 394,
+        "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+      }
+    },
+    "skills/product-support-investigator/references/evidence-providers.md": {
+      "before": {
+        "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+        "lines": 42,
+        "bytes": 5261,
+        "characters": 5257,
+        "estimated_tokens": 1315
+      },
+      "after": {
+        "lines": 53,
+        "bytes": 5934,
+        "characters": 5930,
+        "estimated_tokens": 1483,
+        "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+      }
+    },
+    "skills/product-support-investigator/references/github.md": {
+      "before": {
+        "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23",
+        "lines": 24,
+        "bytes": 3825,
+        "characters": 3825,
+        "estimated_tokens": 957
+      },
+      "after": {
+        "lines": 24,
+        "bytes": 3825,
+        "characters": 3825,
+        "estimated_tokens": 957,
+        "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+      }
+    },
+    "skills/product-support-investigator/references/grafana.md": {
+      "before": {
+        "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199",
+        "lines": 44,
+        "bytes": 4229,
+        "characters": 4229,
+        "estimated_tokens": 1058
+      },
+      "after": {
+        "lines": 44,
+        "bytes": 4229,
+        "characters": 4229,
+        "estimated_tokens": 1058,
+        "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+      }
+    },
+    "skills/product-support-investigator/references/investigation-methodology.md": {
+      "before": {
+        "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93",
+        "lines": 128,
+        "bytes": 5328,
+        "characters": 5325,
+        "estimated_tokens": 1332
+      },
+      "after": {
+        "lines": 128,
+        "bytes": 5328,
+        "characters": 5325,
+        "estimated_tokens": 1332,
+        "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+      }
+    },
+    "skills/product-support-investigator/references/reporting.md": {
+      "before": {
+        "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20",
+        "lines": 56,
+        "bytes": 2391,
+        "characters": 2391,
+        "estimated_tokens": 598
+      },
+      "after": {
+        "lines": 40,
+        "bytes": 1632,
+        "characters": 1632,
+        "estimated_tokens": 408,
+        "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+      }
+    },
+    "skills/product-support-investigator/references/webhook-investigation.md": {
+      "before": {
+        "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1",
+        "lines": 70,
+        "bytes": 1755,
+        "characters": 1755,
+        "estimated_tokens": 439
+      },
+      "after": {
+        "lines": 70,
+        "bytes": 1755,
+        "characters": 1755,
+        "estimated_tokens": 439,
+        "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+      }
+    },
+    "skills/product-support-investigator/references/workflows.md": {
+      "before": {
+        "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124",
+        "lines": 80,
+        "bytes": 4764,
+        "characters": 4760,
+        "estimated_tokens": 1190
+      },
+      "after": {
+        "lines": 80,
+        "bytes": 4764,
+        "characters": 4760,
+        "estimated_tokens": 1190,
+        "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+      }
+    },
+    "skills/product-support-investigator/scripts/grafana_evidence.py": {
+      "before": {
+        "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4",
+        "lines": 20,
+        "bytes": 540,
+        "characters": 540,
+        "estimated_tokens": 135
+      },
+      "after": {
+        "lines": 20,
+        "bytes": 540,
+        "characters": 540,
+        "estimated_tokens": 135,
+        "sha256": "ed95b8ad5b3330537b1787d4b1340854694a5e7f037d2e03c2dceb00485547e4"
+      }
+    },
+    "forge-app/skills/product-support-investigation/COMMUNITY.md": {
+      "before": {
+        "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c",
+        "lines": 37,
+        "bytes": 1807,
+        "characters": 1805,
+        "estimated_tokens": 452
+      },
+      "after": {
+        "lines": 37,
+        "bytes": 1807,
+        "characters": 1805,
+        "estimated_tokens": 452,
+        "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/api-error-investigation.md": {
+      "before": {
+        "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77",
+        "lines": 124,
+        "bytes": 5740,
+        "characters": 5740,
+        "estimated_tokens": 1435
+      },
+      "after": {
+        "lines": 124,
+        "bytes": 5740,
+        "characters": 5740,
+        "estimated_tokens": 1435,
+        "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/authentication-investigation.md": {
+      "before": {
+        "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3",
+        "lines": 68,
+        "bytes": 1749,
+        "characters": 1749,
+        "estimated_tokens": 438
+      },
+      "after": {
+        "lines": 68,
+        "bytes": 1749,
+        "characters": 1749,
+        "estimated_tokens": 438,
+        "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/escalation-framework.md": {
+      "before": {
+        "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac",
+        "lines": 49,
+        "bytes": 1573,
+        "characters": 1573,
+        "estimated_tokens": 394
+      },
+      "after": {
+        "lines": 49,
+        "bytes": 1573,
+        "characters": 1573,
+        "estimated_tokens": 394,
+        "sha256": "fae9295a52d0ab3f2b71e1af034755b8b29e8da0bfe918676b4baac67dd729ac"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/evidence-providers.md": {
+      "before": {
+        "sha256": "9a2f0e77b444a6a1ba43d887525ae8676c2f6ee68d83386e159d2d4b38fc4c21",
+        "lines": 53,
+        "bytes": 5950,
+        "characters": 5946,
+        "estimated_tokens": 1487
+      },
+      "after": {
+        "lines": 53,
+        "bytes": 5934,
+        "characters": 5930,
+        "estimated_tokens": 1483,
+        "sha256": "fa15622dd7ab628a33ebdb29695cb4bf9fccea2a17619d0c81bb17accfe701a6"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/github.md": {
+      "before": {
+        "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23",
+        "lines": 24,
+        "bytes": 3825,
+        "characters": 3825,
+        "estimated_tokens": 957
+      },
+      "after": {
+        "lines": 24,
+        "bytes": 3825,
+        "characters": 3825,
+        "estimated_tokens": 957,
+        "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/grafana.md": {
+      "before": {
+        "sha256": "256881bcc3743bc6480d74511d9941481034c3acd517de30e6f7d5229a692679",
+        "lines": 44,
+        "bytes": 4229,
+        "characters": 4229,
+        "estimated_tokens": 1058
+      },
+      "after": {
+        "lines": 44,
+        "bytes": 4229,
+        "characters": 4229,
+        "estimated_tokens": 1058,
+        "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/investigation-methodology.md": {
+      "before": {
+        "sha256": "d05aba1b94328b675c5f688aa68a898052e582753b7c848db11457bb4b1254c0",
+        "lines": 178,
+        "bytes": 7869,
+        "characters": 7860,
+        "estimated_tokens": 1965
+      },
+      "after": {
+        "lines": 128,
+        "bytes": 5328,
+        "characters": 5325,
+        "estimated_tokens": 1332,
+        "sha256": "2059812d2f08cb491896da1b5aca822a9622dcfa879a0860a1d9aa721881ae93"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/reporting.md": {
+      "before": {
+        "sha256": "dbe9fc1fb010ad9845370fd01a10617a19768d373b12622ec5c6b5193df56d20",
+        "lines": 56,
+        "bytes": 2391,
+        "characters": 2391,
+        "estimated_tokens": 598
+      },
+      "after": {
+        "lines": 40,
+        "bytes": 1632,
+        "characters": 1632,
+        "estimated_tokens": 408,
+        "sha256": "1164b5e0696685b559d298c5343420acc977ef187080ecce7a14bd2c396dc269"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/webhook-investigation.md": {
+      "before": {
+        "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1",
+        "lines": 70,
+        "bytes": 1755,
+        "characters": 1755,
+        "estimated_tokens": 439
+      },
+      "after": {
+        "lines": 70,
+        "bytes": 1755,
+        "characters": 1755,
+        "estimated_tokens": 439,
+        "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+      }
+    },
+    "forge-app/skills/product-support-investigation/references/workflows.md": {
+      "before": {
+        "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124",
+        "lines": 80,
+        "bytes": 4764,
+        "characters": 4760,
+        "estimated_tokens": 1190
+      },
+      "after": {
+        "lines": 80,
+        "bytes": 4764,
+        "characters": 4760,
+        "estimated_tokens": 1190,
+        "sha256": "feaa9a042982ddffe0b6a6a1f099e73389f39498dc9867df9ad2cec89637b124"
+      }
+    },
+    "atlassian/AGENT.md": {
+      "before": {
+        "sha256": "f4dda298c665dd7c3254c72a9f268cc7859e8e451fa21f16da776ced9abf31ba",
+        "lines": 3,
+        "bytes": 360,
+        "characters": 360,
+        "estimated_tokens": 90,
+        "tracked": true
+      },
+      "after": {
+        "lines": 3,
+        "bytes": 360,
+        "characters": 360,
+        "estimated_tokens": 90,
+        "sha256": "f4dda298c665dd7c3254c72a9f268cc7859e8e451fa21f16da776ced9abf31ba"
+      }
+    },
+    "atlassian/prompts/investigator.md": {
+      "before": {
+        "sha256": "b24e2cdc16d4470005e7603bc9b2d27531f919eceb0e3feeb85f349d794d074b",
+        "lines": 5,
+        "bytes": 469,
+        "characters": 469,
+        "estimated_tokens": 118,
+        "tracked": true
+      },
+      "after": {
+        "lines": 5,
+        "bytes": 469,
+        "characters": 469,
+        "estimated_tokens": 118,
+        "sha256": "b24e2cdc16d4470005e7603bc9b2d27531f919eceb0e3feeb85f349d794d074b"
+      }
+    },
+    "docs/PUBLISHING.md": {
+      "before": {
+        "sha256": "e18932e5474a3490bb7d47b7c9d0f2e79b86ca6f21146ed66826d15f2e8166f9",
+        "lines": 82,
+        "bytes": 6908,
+        "characters": 6906,
+        "estimated_tokens": 1727,
+        "tracked": true
+      },
+      "after": {
+        "lines": 84,
+        "bytes": 7650,
+        "characters": 7648,
+        "estimated_tokens": 1912,
+        "sha256": "6f4f6c41e5ab2d93d10ee29fa1700b72af88e5a1b7a882d45cdaca8ef00e63f6"
+      }
+    },
+    "forge-app/README.md": {
+      "before": {
+        "sha256": "aef76a7f9005e440e4db952e2440b90dd58aee8f0e85f444573d9475f47be569",
+        "lines": 219,
+        "bytes": 9195,
+        "characters": 9195,
+        "estimated_tokens": 2299,
+        "tracked": true
+      },
+      "after": {
+        "lines": 221,
+        "bytes": 9797,
+        "characters": 9797,
+        "estimated_tokens": 2450,
+        "sha256": "94bebfd73765e0e127a7fb0fee12bb0c408f394120f74cbada0b5a037c59da1c"
+      }
+    },
+    "references/api-error-investigation.md": {
+      "before": {
+        "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77",
+        "lines": 124,
+        "bytes": 5740,
+        "characters": 5740,
+        "estimated_tokens": 1435,
+        "tracked": true
+      },
+      "after": {
+        "lines": 124,
+        "bytes": 5740,
+        "characters": 5740,
+        "estimated_tokens": 1435,
+        "sha256": "e72794f66fb5b26264f686cec494c5e28b3e27345f5214157462bef3d0bcfd77"
+      }
+    },
+    "references/authentication-investigation.md": {
+      "before": {
+        "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3",
+        "lines": 68,
+        "bytes": 1749,
+        "characters": 1749,
+        "estimated_tokens": 438,
+        "tracked": true
+      },
+      "after": {
+        "lines": 68,
+        "bytes": 1749,
+        "characters": 1749,
+        "estimated_tokens": 438,
+        "sha256": "a583410671a85a1b8a760eff900e89b5faa85bb6bbb611a646c47d27c5a900c3"
+      }
+    },
+    "references/github.md": {
+      "before": {
+        "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23",
+        "lines": 24,
+        "bytes": 3825,
+        "characters": 3825,
+        "estimated_tokens": 957,
+        "tracked": true
+      },
+      "after": {
+        "lines": 24,
+        "bytes": 3825,
+        "characters": 3825,
+        "estimated_tokens": 957,
+        "sha256": "c65b7264c5194bc20c7b03036f3e7f0eb64df213ec838394ed9c09f251146a23"
+      }
+    },
+    "references/grafana.md": {
+      "before": {
+        "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199",
+        "lines": 44,
+        "bytes": 4229,
+        "characters": 4229,
+        "estimated_tokens": 1058,
+        "tracked": true
+      },
+      "after": {
+        "lines": 44,
+        "bytes": 4229,
+        "characters": 4229,
+        "estimated_tokens": 1058,
+        "sha256": "7cc7523bbdd3f18233e3b27c9e8e9f501b960d1f44f41f3a8fb758a63d55d199"
+      }
+    },
+    "references/webhook-investigation.md": {
+      "before": {
+        "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1",
+        "lines": 70,
+        "bytes": 1755,
+        "characters": 1755,
+        "estimated_tokens": 439,
+        "tracked": true
+      },
+      "after": {
+        "lines": 70,
+        "bytes": 1755,
+        "characters": 1755,
+        "estimated_tokens": 439,
+        "sha256": "90bf775580d71b273fed31740683cd4a6f8160a2b74e1d196b049cef2c392ce1"
+      }
+    },
+    "tests/EVALS.md": {
+      "before": {
+        "sha256": "61d88fdb0a8d6c45f248027cb5bfed2b54aedd4cbf124fe91831e50903c9762c",
+        "lines": 33,
+        "bytes": 2072,
+        "characters": 2052,
+        "estimated_tokens": 513,
+        "tracked": true
+      },
+      "after": {
+        "lines": 107,
+        "bytes": 6330,
+        "characters": 6306,
+        "estimated_tokens": 1577,
+        "sha256": "e6718f71fc61062a3e49a6a839920fde76cdf10b8981b1e9fac3b3e415eee092"
+      }
+    },
+    "tests/cases.json": {
+      "before": {
+        "sha256": "b773b54c58b6ec8465b3899b4a43864966f35f20d788e84e27e22d6308b3b7a0",
+        "lines": 160,
+        "bytes": 5129,
+        "characters": 5129,
+        "estimated_tokens": 1283,
+        "tracked": true
+      },
+      "after": {
+        "lines": 252,
+        "bytes": 11197,
+        "characters": 11197,
+        "estimated_tokens": 2800,
+        "sha256": "ea4e25eb2ca3e924051f2b02642c0ce6685bc22593548e8bf3b17f7a971ab6b8"
+      }
+    },
+    "tests/test_mcp_skills.py": {
+      "before": {
+        "sha256": "07d751eadce4422c20fc2c189dc2dbebde911c7e6a45b1f43e033e8ef324126c",
+        "lines": 177,
+        "bytes": 9442,
+        "characters": 9442,
+        "estimated_tokens": 2361,
+        "tracked": true
+      },
+      "after": {
+        "lines": 209,
+        "bytes": 11345,
+        "characters": 11345,
+        "estimated_tokens": 2837,
+        "sha256": "0447082e2c494b106a48120903057b9ab1ebd5fd3c0bbe5abc0c5336a0675304"
+      }
+    },
+    "tests/harness/cases.v1.json": {
+      "before": {
+        "sha256": "ab652fb85553deca2552e6a7d876066965b48b290a540899f6f37472febc671f",
+        "lines": 1411,
+        "bytes": 31913,
+        "characters": 31913,
+        "estimated_tokens": 7979,
+        "tracked": false
+      },
+      "after": {
+        "lines": 1411,
+        "bytes": 31913,
+        "characters": 31913,
+        "estimated_tokens": 7979,
+        "sha256": "ab652fb85553deca2552e6a7d876066965b48b290a540899f6f37472febc671f"
+      }
+    },
+    "tests/test_workflows.py": {
+      "before": {
+        "sha256": "ea86d2b2cf569ad081876ef8a32792ef49139f6602b80d0a3eb05258dbc5abfb",
+        "lines": 379,
+        "bytes": 23242,
+        "characters": 23242,
+        "estimated_tokens": 5811,
+        "tracked": false
+      },
+      "after": {
+        "lines": 379,
+        "bytes": 23242,
+        "characters": 23242,
+        "estimated_tokens": 5811,
+        "sha256": "ea86d2b2cf569ad081876ef8a32792ef49139f6602b80d0a3eb05258dbc5abfb"
+      }
+    },
+    "COMMUNITY.md": {
+      "before": {
+        "lines": 37,
+        "bytes": 1807,
+        "characters": 1805,
+        "estimated_tokens": 452,
+        "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+      },
+      "after": {
+        "lines": 37,
+        "bytes": 1807,
+        "characters": 1805,
+        "estimated_tokens": 452,
+        "sha256": "7f3a7a21eec3fc012dc81b7be5635d95a15a462c672a7c70efb63854dee02b4c"
+      }
+    }
+  },
+  "baseline_regenerated_rovo_prompt": {
+    "lines": 932,
+    "bytes": 51593,
+    "characters": 51534,
+    "estimated_tokens": 12884,
+    "sha256": "ad64f97f952fb26f18885b074a5e26ed4b890071b1a183721937a4c9a18b217a"
+  }
+}

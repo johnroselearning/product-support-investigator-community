@@ -1,6 +1,6 @@
 # Grafana provider
 
-Apply the common provider contract selected by the core. The optional adapter in `providers/grafana.py` supports Grafana instances exposing the datasource UID proxy API, Loki streams, and Prometheus-compatible range-query matrices. Other datasource plugins are unsupported, not failures of the investigated application. There is no dashboard, alert, datasource, user, organization, or configuration write capability.
+Read [the common contract](evidence-providers.md) first. The optional adapter in `providers/grafana.py` supports Grafana instances exposing the datasource UID proxy API, Loki streams, and Prometheus-compatible range-query matrices. Other datasource plugins are unsupported, not failures of the investigated application. There is no dashboard, alert, datasource, user, organization, or configuration write capability.
 
 ## Local request example (synthetic)
 
@@ -22,6 +22,8 @@ Apply the common provider contract selected by the core. The optional adapter in
 ```
 
 Label names and values are installation-specific: confirm them from authorized configuration or existing evidence. The adapter builds escaped exact-label LogQL selectors, followed by a literal line filter for the strongest identifier (request, correlation, trace). Without an identifier it uses supplied endpoint/error text. Filters are substring matches; verify the actual identifier field before attributing the log. It does not silently expand a search. A request ID stored only in structured metadata may require an available MCP tool with an appropriate selector; absence from a line search is not evidence of absence.
+
+For a Hotel API investigation, use `service=hotel-api` only when that exact value is verified in the target Loki labels, provide the environment and UTC start/end window, and optionally provide `request_id`, `correlation_id`, `endpoint`, or `error_text`. This is a PSI-side scope convention, not proof that the target installation uses that service label or value.
 
 For metrics use `operation: metrics`, a discovered Prometheus UID, the same time scope, a supplied `query` (PromQL), and optional `step_seconds` (default 30). PromQL must explicitly enforce the relevant scope. Metric names, units, labels, and aggregation semantics must come from real evidence/documentation. The adapter does not generate PromQL or infer causes.
 

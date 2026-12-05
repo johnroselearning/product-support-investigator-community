@@ -112,6 +112,18 @@ class ContractTests(unittest.TestCase):
         self.assertNotIn("synthetic-secret", json.dumps(contract))
         self.assertEqual(contract["destination"], "https://grafana.invalid")
 
+    def test_hotel_api_log_scope_uses_existing_provider_contract(self):
+        registry = Registry()
+        bind_grafana(registry, url="https://grafana.invalid", token="synthetic-secret",
+                     datasources={"hotel-loki": "loki"},
+                     label_names={"tenant": "tenant_id", "environment": "env", "service": "service"})
+        contract = registry.contract("search_logs")["inputs"]["properties"]
+        for field in ("service", "environment", "start", "end", "datasource", "request_id",
+                      "correlation_id", "endpoint", "error_text"):
+            self.assertIn(field, contract)
+        self.assertNotIn("query", contract)
+        self.assertNotIn("synthetic-secret", json.dumps(registry.contract("search_logs")))
+
 
 class RuntimeSecurityTests(unittest.IsolatedAsyncioTestCase):
     async def run_case(self, name="checkout", *, limits=None, registry=None, model=None, request=None, critic=None, config=None):

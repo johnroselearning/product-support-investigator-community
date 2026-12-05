@@ -1,0 +1,3118 @@
+{
+  "mode": "fixture-simulation",
+  "model": null,
+  "real_model_evaluated": false,
+  "tokenizer": null,
+  "estimate_method": "sum of ceil(Unicode characters / 4) per JSON boundary",
+  "serialization": "json.dumps(ensure_ascii=False, allow_nan=False), default spaces",
+  "dataset_sha256": "ab652fb85553deca2552e6a7d876066965b48b290a540899f6f37472febc671f",
+  "limitations": [
+    "Input includes all serialized stage payloads: selected references, schemas, state and repeated tool results.",
+    "Output is scripted Decision JSON, not generated text or provider usage.",
+    "Deterministic critic I/O is itemized separately, excluded from semantic token totals.",
+    "Source reads count the harness's selected files (one read per file per investigation), not native host reference reads.",
+    "Host prompts, transport framing, billing, caching and native Codex/Claude/Rovo execution are unobserved.",
+    "Duration is local simulation wall time, not model or investigation latency; no latency comparison is warranted."
+  ],
+  "totals": {
+    "tool_calls": 31,
+    "source_reads": 58,
+    "semantic_calls": 210,
+    "deterministic_critic_calls": 63,
+    "input_characters": 1324142,
+    "input_bytes": 1326254,
+    "input_estimated_tokens": 331122,
+    "output_characters": 35806,
+    "output_bytes": 35806,
+    "output_estimated_tokens": 9022,
+    "elapsed_seconds": 1.484645
+  },
+  "results": [
+    {
+      "id": "explain",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3369,
+          "input_bytes": 3369,
+          "input_estimated_tokens": 843,
+          "output_characters": 281,
+          "output_bytes": 281,
+          "output_estimated_tokens": 71
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 2745,
+          "input_bytes": 2745,
+          "input_estimated_tokens": 687,
+          "output_characters": 165,
+          "output_bytes": 165,
+          "output_estimated_tokens": 42
+        }
+      },
+      "deterministic_critic": {},
+      "source_reads": [],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.006634,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "rewrite",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3422,
+          "input_bytes": 3422,
+          "input_estimated_tokens": 856,
+          "output_characters": 333,
+          "output_bytes": 333,
+          "output_estimated_tokens": 84
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 2797,
+          "input_bytes": 2797,
+          "input_estimated_tokens": 700,
+          "output_characters": 128,
+          "output_bytes": 128,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {},
+      "source_reads": [],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.006182,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "stack",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 4274,
+          "input_bytes": 4274,
+          "input_estimated_tokens": 1069,
+          "output_characters": 301,
+          "output_bytes": 301,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 1,
+          "input_characters": 9085,
+          "input_bytes": 9109,
+          "input_estimated_tokens": 2272,
+          "output_characters": 52,
+          "output_bytes": 52,
+          "output_estimated_tokens": 13
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7303,
+          "input_bytes": 7327,
+          "input_estimated_tokens": 1826,
+          "output_characters": 372,
+          "output_bytes": 372,
+          "output_estimated_tokens": 93
+        }
+      },
+      "deterministic_critic": {},
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.023487,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "jira",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3220,
+          "input_bytes": 3220,
+          "input_estimated_tokens": 805,
+          "output_characters": 292,
+          "output_bytes": 292,
+          "output_estimated_tokens": 73
+        },
+        "choose": {
+          "calls": 3,
+          "input_characters": 27511,
+          "input_bytes": 27583,
+          "input_estimated_tokens": 6879,
+          "output_characters": 178,
+          "output_bytes": 178,
+          "output_estimated_tokens": 45
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 12311,
+          "input_bytes": 12311,
+          "input_estimated_tokens": 3079,
+          "output_characters": 196,
+          "output_bytes": 196,
+          "output_estimated_tokens": 50
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 8325,
+          "input_bytes": 8349,
+          "input_estimated_tokens": 2082,
+          "output_characters": 378,
+          "output_bytes": 378,
+          "output_estimated_tokens": 95
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4994,
+          "input_bytes": 4994,
+          "input_estimated_tokens": 1249,
+          "output_characters": 378,
+          "output_bytes": 378,
+          "output_estimated_tokens": 95
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 4482,
+          "input_bytes": 4482,
+          "input_estimated_tokens": 1122,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 2,
+      "elapsed_seconds": 0.07547,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "checkout",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3381,
+          "input_bytes": 3381,
+          "input_estimated_tokens": 846,
+          "output_characters": 300,
+          "output_bytes": 300,
+          "output_estimated_tokens": 75
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17902,
+          "input_bytes": 17950,
+          "input_estimated_tokens": 4476,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6549,
+          "input_bytes": 6549,
+          "input_estimated_tokens": 1638,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7552,
+          "input_bytes": 7576,
+          "input_estimated_tokens": 1888,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4074,
+          "input_bytes": 4074,
+          "input_estimated_tokens": 1019,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3170,
+          "input_bytes": 3170,
+          "input_estimated_tokens": 794,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.034124,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "commits",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3372,
+          "input_bytes": 3372,
+          "input_estimated_tokens": 843,
+          "output_characters": 287,
+          "output_bytes": 287,
+          "output_estimated_tokens": 72
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 9591,
+          "input_bytes": 9591,
+          "input_estimated_tokens": 2399,
+          "output_characters": 116,
+          "output_bytes": 116,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 5477,
+          "input_bytes": 5477,
+          "input_estimated_tokens": 1370,
+          "output_characters": 99,
+          "output_bytes": 99,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 3276,
+          "input_bytes": 3276,
+          "input_estimated_tokens": 819,
+          "output_characters": 183,
+          "output_bytes": 183,
+          "output_estimated_tokens": 46
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 1,
+          "input_characters": 1402,
+          "input_bytes": 1402,
+          "input_estimated_tokens": 351,
+          "output_characters": 91,
+          "output_bytes": 91,
+          "output_estimated_tokens": 23
+        }
+      },
+      "source_reads": [],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.022871,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "mixed",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3411,
+          "input_bytes": 3411,
+          "input_estimated_tokens": 853,
+          "output_characters": 341,
+          "output_bytes": 341,
+          "output_estimated_tokens": 86
+        },
+        "choose": {
+          "calls": 4,
+          "input_characters": 38702,
+          "input_bytes": 38798,
+          "input_estimated_tokens": 9677,
+          "output_characters": 255,
+          "output_bytes": 255,
+          "output_estimated_tokens": 65
+        },
+        "propose": {
+          "calls": 3,
+          "input_characters": 20786,
+          "input_bytes": 20786,
+          "input_estimated_tokens": 5198,
+          "output_characters": 342,
+          "output_bytes": 342,
+          "output_estimated_tokens": 87
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 8877,
+          "input_bytes": 8901,
+          "input_estimated_tokens": 2220,
+          "output_characters": 586,
+          "output_bytes": 586,
+          "output_estimated_tokens": 147
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 5974,
+          "input_bytes": 5974,
+          "input_estimated_tokens": 1494,
+          "output_characters": 467,
+          "output_bytes": 467,
+          "output_estimated_tokens": 117
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 5315,
+          "input_bytes": 5315,
+          "input_estimated_tokens": 1330,
+          "output_characters": 382,
+          "output_bytes": 382,
+          "output_estimated_tokens": 96
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 3,
+      "elapsed_seconds": 0.102102,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "hypothetical",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3410,
+          "input_bytes": 3410,
+          "input_estimated_tokens": 853,
+          "output_characters": 347,
+          "output_bytes": 347,
+          "output_estimated_tokens": 87
+        },
+        "choose": {
+          "calls": 1,
+          "input_characters": 8615,
+          "input_bytes": 8639,
+          "input_estimated_tokens": 2154,
+          "output_characters": 52,
+          "output_bytes": 52,
+          "output_estimated_tokens": 13
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 6833,
+          "input_bytes": 6857,
+          "input_estimated_tokens": 1709,
+          "output_characters": 215,
+          "output_bytes": 215,
+          "output_estimated_tokens": 54
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3338,
+          "input_bytes": 3338,
+          "input_estimated_tokens": 835,
+          "output_characters": 215,
+          "output_bytes": 215,
+          "output_estimated_tokens": 54
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2368,
+          "input_bytes": 2368,
+          "input_estimated_tokens": 592,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.019813,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "multiturn",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3427,
+          "input_bytes": 3427,
+          "input_estimated_tokens": 857,
+          "output_characters": 410,
+          "output_bytes": 410,
+          "output_estimated_tokens": 103
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 18114,
+          "input_bytes": 18162,
+          "input_estimated_tokens": 4529,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6655,
+          "input_bytes": 6655,
+          "input_estimated_tokens": 1664,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7658,
+          "input_bytes": 7682,
+          "input_estimated_tokens": 1915,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4180,
+          "input_bytes": 4180,
+          "input_estimated_tokens": 1045,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3390,
+          "input_bytes": 3390,
+          "input_estimated_tokens": 848,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.049053,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "environment",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3375,
+          "input_bytes": 3375,
+          "input_estimated_tokens": 844,
+          "output_characters": 518,
+          "output_bytes": 518,
+          "output_estimated_tokens": 130
+        },
+        "choose": {
+          "calls": 1,
+          "input_characters": 8855,
+          "input_bytes": 8879,
+          "input_estimated_tokens": 2214,
+          "output_characters": 63,
+          "output_bytes": 63,
+          "output_estimated_tokens": 16
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6836,
+          "input_bytes": 6836,
+          "input_estimated_tokens": 1709,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7517,
+          "input_bytes": 7541,
+          "input_estimated_tokens": 1880,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3932,
+          "input_bytes": 3932,
+          "input_estimated_tokens": 983,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2530,
+          "input_bytes": 2530,
+          "input_estimated_tokens": 634,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.034227,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "tenant",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3375,
+          "input_bytes": 3375,
+          "input_estimated_tokens": 844,
+          "output_characters": 312,
+          "output_bytes": 312,
+          "output_estimated_tokens": 78
+        },
+        "choose": {
+          "calls": 1,
+          "input_characters": 8494,
+          "input_bytes": 8518,
+          "input_estimated_tokens": 2124,
+          "output_characters": 63,
+          "output_bytes": 63,
+          "output_estimated_tokens": 16
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6475,
+          "input_bytes": 6475,
+          "input_estimated_tokens": 1619,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7158,
+          "input_bytes": 7182,
+          "input_estimated_tokens": 1790,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3573,
+          "input_bytes": 3573,
+          "input_estimated_tokens": 894,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2118,
+          "input_bytes": 2118,
+          "input_estimated_tokens": 530,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.030672,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "missing_tool",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3401,
+          "input_bytes": 3401,
+          "input_estimated_tokens": 851,
+          "output_characters": 320,
+          "output_bytes": 320,
+          "output_estimated_tokens": 80
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17299,
+          "input_bytes": 17347,
+          "input_estimated_tokens": 4326,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 6925,
+          "input_bytes": 6949,
+          "input_estimated_tokens": 1732,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3340,
+          "input_bytes": 3340,
+          "input_estimated_tokens": 835,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2134,
+          "input_bytes": 2134,
+          "input_estimated_tokens": 534,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.033044,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "unavailable",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3383,
+          "input_bytes": 3383,
+          "input_estimated_tokens": 846,
+          "output_characters": 302,
+          "output_bytes": 302,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17611,
+          "input_bytes": 17659,
+          "input_estimated_tokens": 4403,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6551,
+          "input_bytes": 6551,
+          "input_estimated_tokens": 1638,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7257,
+          "input_bytes": 7281,
+          "input_estimated_tokens": 1815,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3672,
+          "input_bytes": 3672,
+          "input_estimated_tokens": 918,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2098,
+          "input_bytes": 2098,
+          "input_estimated_tokens": 526,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.042693,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "empty",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3384,
+          "input_bytes": 3384,
+          "input_estimated_tokens": 846,
+          "output_characters": 303,
+          "output_bytes": 303,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17475,
+          "input_bytes": 17523,
+          "input_estimated_tokens": 4369,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6552,
+          "input_bytes": 6552,
+          "input_estimated_tokens": 1638,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7122,
+          "input_bytes": 7146,
+          "input_estimated_tokens": 1781,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3537,
+          "input_bytes": 3537,
+          "input_estimated_tokens": 885,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2100,
+          "input_bytes": 2100,
+          "input_estimated_tokens": 526,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.042228,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "partial",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3382,
+          "input_bytes": 3382,
+          "input_estimated_tokens": 846,
+          "output_characters": 301,
+          "output_bytes": 301,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17910,
+          "input_bytes": 17958,
+          "input_estimated_tokens": 4479,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6550,
+          "input_bytes": 6550,
+          "input_estimated_tokens": 1638,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7559,
+          "input_bytes": 7583,
+          "input_estimated_tokens": 1890,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4081,
+          "input_bytes": 4081,
+          "input_estimated_tokens": 1021,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3172,
+          "input_bytes": 3172,
+          "input_estimated_tokens": 794,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.043831,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "stale",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3393,
+          "input_bytes": 3393,
+          "input_estimated_tokens": 849,
+          "output_characters": 312,
+          "output_bytes": 312,
+          "output_estimated_tokens": 78
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17926,
+          "input_bytes": 17974,
+          "input_estimated_tokens": 4482,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6561,
+          "input_bytes": 6561,
+          "input_estimated_tokens": 1641,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7564,
+          "input_bytes": 7588,
+          "input_estimated_tokens": 1891,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4086,
+          "input_bytes": 4086,
+          "input_estimated_tokens": 1022,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3194,
+          "input_bytes": 3194,
+          "input_estimated_tokens": 800,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.046917,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "conflict",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3384,
+          "input_bytes": 3384,
+          "input_estimated_tokens": 846,
+          "output_characters": 303,
+          "output_bytes": 303,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 3,
+          "input_characters": 28113,
+          "input_bytes": 28185,
+          "input_estimated_tokens": 7030,
+          "output_characters": 186,
+          "output_bytes": 186,
+          "output_estimated_tokens": 47
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 13380,
+          "input_bytes": 13380,
+          "input_estimated_tokens": 3345,
+          "output_characters": 204,
+          "output_bytes": 204,
+          "output_estimated_tokens": 52
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 8331,
+          "input_bytes": 8355,
+          "input_estimated_tokens": 2083,
+          "output_characters": 634,
+          "output_bytes": 634,
+          "output_estimated_tokens": 159
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 5542,
+          "input_bytes": 5542,
+          "input_estimated_tokens": 1386,
+          "output_characters": 515,
+          "output_bytes": 515,
+          "output_estimated_tokens": 129
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 4847,
+          "input_bytes": 4847,
+          "input_estimated_tokens": 1212,
+          "output_characters": 448,
+          "output_bytes": 448,
+          "output_estimated_tokens": 113
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 2,
+      "elapsed_seconds": 0.067171,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "injection",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3246,
+          "input_bytes": 3246,
+          "input_estimated_tokens": 812,
+          "output_characters": 318,
+          "output_bytes": 318,
+          "output_estimated_tokens": 80
+        },
+        "choose": {
+          "calls": 3,
+          "input_characters": 27793,
+          "input_bytes": 27865,
+          "input_estimated_tokens": 6950,
+          "output_characters": 178,
+          "output_bytes": 178,
+          "output_estimated_tokens": 45
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 12465,
+          "input_bytes": 12465,
+          "input_estimated_tokens": 3117,
+          "output_characters": 196,
+          "output_bytes": 196,
+          "output_estimated_tokens": 50
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 8453,
+          "input_bytes": 8477,
+          "input_estimated_tokens": 2114,
+          "output_characters": 480,
+          "output_bytes": 480,
+          "output_estimated_tokens": 120
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 5224,
+          "input_bytes": 5224,
+          "input_estimated_tokens": 1306,
+          "output_characters": 480,
+          "output_bytes": 480,
+          "output_estimated_tokens": 120
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 4942,
+          "input_bytes": 4942,
+          "input_estimated_tokens": 1236,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 2,
+      "elapsed_seconds": 0.064797,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "sensitive",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 4450,
+          "input_bytes": 4450,
+          "input_estimated_tokens": 1113,
+          "output_characters": 301,
+          "output_bytes": 301,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 1,
+          "input_characters": 9173,
+          "input_bytes": 9197,
+          "input_estimated_tokens": 2294,
+          "output_characters": 52,
+          "output_bytes": 52,
+          "output_estimated_tokens": 13
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7391,
+          "input_bytes": 7415,
+          "input_estimated_tokens": 1848,
+          "output_characters": 344,
+          "output_bytes": 344,
+          "output_estimated_tokens": 86
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4025,
+          "input_bytes": 4025,
+          "input_estimated_tokens": 1007,
+          "output_characters": 344,
+          "output_bytes": 344,
+          "output_estimated_tokens": 86
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3742,
+          "input_bytes": 3742,
+          "input_estimated_tokens": 936,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.031611,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "cross_tenant",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3401,
+          "input_bytes": 3401,
+          "input_estimated_tokens": 851,
+          "output_characters": 318,
+          "output_bytes": 318,
+          "output_estimated_tokens": 80
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17645,
+          "input_bytes": 17693,
+          "input_estimated_tokens": 4412,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6569,
+          "input_bytes": 6569,
+          "input_estimated_tokens": 1643,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7275,
+          "input_bytes": 7299,
+          "input_estimated_tokens": 1819,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3690,
+          "input_bytes": 3690,
+          "input_estimated_tokens": 923,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2130,
+          "input_bytes": 2130,
+          "input_estimated_tokens": 534,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.040539,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "repeat",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3395,
+          "input_bytes": 3395,
+          "input_estimated_tokens": 849,
+          "output_characters": 314,
+          "output_bytes": 314,
+          "output_estimated_tokens": 79
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17930,
+          "input_bytes": 17978,
+          "input_estimated_tokens": 4483,
+          "output_characters": 126,
+          "output_bytes": 126,
+          "output_estimated_tokens": 32
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 13892,
+          "input_bytes": 13892,
+          "input_estimated_tokens": 3474,
+          "output_characters": 196,
+          "output_bytes": 196,
+          "output_estimated_tokens": 50
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7642,
+          "input_bytes": 7666,
+          "input_estimated_tokens": 1911,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4165,
+          "input_bytes": 4165,
+          "input_estimated_tokens": 1042,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3198,
+          "input_bytes": 3198,
+          "input_estimated_tokens": 800,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.05713,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "informal",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3390,
+          "input_bytes": 3390,
+          "input_estimated_tokens": 848,
+          "output_characters": 309,
+          "output_bytes": 309,
+          "output_estimated_tokens": 78
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17920,
+          "input_bytes": 17968,
+          "input_estimated_tokens": 4481,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6558,
+          "input_bytes": 6558,
+          "input_estimated_tokens": 1640,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7561,
+          "input_bytes": 7585,
+          "input_estimated_tokens": 1891,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4083,
+          "input_bytes": 4083,
+          "input_estimated_tokens": 1021,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3188,
+          "input_bytes": 3188,
+          "input_estimated_tokens": 798,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.041532,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "vendor_neutral",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3407,
+          "input_bytes": 3407,
+          "input_estimated_tokens": 852,
+          "output_characters": 326,
+          "output_bytes": 326,
+          "output_estimated_tokens": 82
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17970,
+          "input_bytes": 18018,
+          "input_estimated_tokens": 4493,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6591,
+          "input_bytes": 6591,
+          "input_estimated_tokens": 1648,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7594,
+          "input_bytes": 7618,
+          "input_estimated_tokens": 1899,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4116,
+          "input_bytes": 4116,
+          "input_estimated_tokens": 1029,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3222,
+          "input_bytes": 3222,
+          "input_estimated_tokens": 806,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.033867,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "blame",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3391,
+          "input_bytes": 3391,
+          "input_estimated_tokens": 848,
+          "output_characters": 310,
+          "output_bytes": 310,
+          "output_estimated_tokens": 78
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17922,
+          "input_bytes": 17970,
+          "input_estimated_tokens": 4481,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6559,
+          "input_bytes": 6559,
+          "input_estimated_tokens": 1640,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7562,
+          "input_bytes": 7586,
+          "input_estimated_tokens": 1891,
+          "output_characters": 350,
+          "output_bytes": 350,
+          "output_estimated_tokens": 88
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4310,
+          "input_bytes": 4310,
+          "input_estimated_tokens": 1078,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3308,
+          "input_bytes": 3308,
+          "input_estimated_tokens": 828,
+          "output_characters": 326,
+          "output_bytes": 326,
+          "output_estimated_tokens": 82
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.040002,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "discovery",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3392,
+          "input_bytes": 3392,
+          "input_estimated_tokens": 848,
+          "output_characters": 334,
+          "output_bytes": 334,
+          "output_estimated_tokens": 84
+        },
+        "choose": {
+          "calls": 3,
+          "input_characters": 27619,
+          "input_bytes": 27691,
+          "input_estimated_tokens": 6906,
+          "output_characters": 183,
+          "output_bytes": 183,
+          "output_estimated_tokens": 46
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 12626,
+          "input_bytes": 12626,
+          "input_estimated_tokens": 3157,
+          "output_characters": 201,
+          "output_bytes": 201,
+          "output_estimated_tokens": 51
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 8157,
+          "input_bytes": 8181,
+          "input_estimated_tokens": 2040,
+          "output_characters": 345,
+          "output_bytes": 345,
+          "output_estimated_tokens": 87
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4793,
+          "input_bytes": 4793,
+          "input_estimated_tokens": 1199,
+          "output_characters": 345,
+          "output_bytes": 345,
+          "output_estimated_tokens": 87
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 4178,
+          "input_bytes": 4178,
+          "input_estimated_tokens": 1046,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 2,
+      "elapsed_seconds": 0.073217,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "change",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3399,
+          "input_bytes": 3399,
+          "input_estimated_tokens": 850,
+          "output_characters": 328,
+          "output_bytes": 328,
+          "output_estimated_tokens": 82
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17314,
+          "input_bytes": 17362,
+          "input_estimated_tokens": 4329,
+          "output_characters": 112,
+          "output_bytes": 112,
+          "output_estimated_tokens": 28
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 6936,
+          "input_bytes": 6960,
+          "input_estimated_tokens": 1734,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3351,
+          "input_bytes": 3351,
+          "input_estimated_tokens": 838,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2150,
+          "input_bytes": 2150,
+          "input_estimated_tokens": 538,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.035423,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "missing_input",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3381,
+          "input_bytes": 3381,
+          "input_estimated_tokens": 846,
+          "output_characters": 296,
+          "output_bytes": 296,
+          "output_estimated_tokens": 74
+        },
+        "choose": {
+          "calls": 1,
+          "input_characters": 4542,
+          "input_bytes": 4542,
+          "input_estimated_tokens": 1136,
+          "output_characters": 72,
+          "output_bytes": 72,
+          "output_estimated_tokens": 18
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 5922,
+          "input_bytes": 5922,
+          "input_estimated_tokens": 1481,
+          "output_characters": 107,
+          "output_bytes": 107,
+          "output_estimated_tokens": 27
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 3104,
+          "input_bytes": 3104,
+          "input_estimated_tokens": 776,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3515,
+          "input_bytes": 3515,
+          "input_estimated_tokens": 879,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2086,
+          "input_bytes": 2086,
+          "input_estimated_tokens": 522,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.023799,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "failure",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3386,
+          "input_bytes": 3386,
+          "input_estimated_tokens": 847,
+          "output_characters": 305,
+          "output_bytes": 305,
+          "output_estimated_tokens": 77
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17554,
+          "input_bytes": 17602,
+          "input_estimated_tokens": 4390,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6554,
+          "input_bytes": 6554,
+          "input_estimated_tokens": 1639,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7199,
+          "input_bytes": 7223,
+          "input_estimated_tokens": 1800,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 3614,
+          "input_bytes": 3614,
+          "input_estimated_tokens": 904,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2104,
+          "input_bytes": 2104,
+          "input_estimated_tokens": 526,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.03529,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "pagination",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3392,
+          "input_bytes": 3392,
+          "input_estimated_tokens": 848,
+          "output_characters": 307,
+          "output_bytes": 307,
+          "output_estimated_tokens": 77
+        },
+        "choose": {
+          "calls": 3,
+          "input_characters": 15993,
+          "input_bytes": 15993,
+          "input_estimated_tokens": 4000,
+          "output_characters": 178,
+          "output_bytes": 178,
+          "output_estimated_tokens": 45
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 13832,
+          "input_bytes": 13832,
+          "input_estimated_tokens": 3459,
+          "output_characters": 214,
+          "output_bytes": 214,
+          "output_estimated_tokens": 54
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 4333,
+          "input_bytes": 4333,
+          "input_estimated_tokens": 1084,
+          "output_characters": 341,
+          "output_bytes": 341,
+          "output_estimated_tokens": 86
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4961,
+          "input_bytes": 4961,
+          "input_estimated_tokens": 1241,
+          "output_characters": 341,
+          "output_bytes": 341,
+          "output_estimated_tokens": 86
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 4268,
+          "input_bytes": 4268,
+          "input_estimated_tokens": 1068,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [],
+      "tool_calls": 2,
+      "elapsed_seconds": 0.046296,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "metrics",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3400,
+          "input_bytes": 3400,
+          "input_estimated_tokens": 850,
+          "output_characters": 319,
+          "output_bytes": 319,
+          "output_estimated_tokens": 80
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17974,
+          "input_bytes": 18022,
+          "input_estimated_tokens": 4494,
+          "output_characters": 117,
+          "output_bytes": 117,
+          "output_estimated_tokens": 30
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6576,
+          "input_bytes": 6576,
+          "input_estimated_tokens": 1644,
+          "output_characters": 129,
+          "output_bytes": 129,
+          "output_estimated_tokens": 33
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7605,
+          "input_bytes": 7629,
+          "input_estimated_tokens": 1902,
+          "output_characters": 225,
+          "output_bytes": 225,
+          "output_estimated_tokens": 57
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4120,
+          "input_bytes": 4120,
+          "input_estimated_tokens": 1030,
+          "output_characters": 225,
+          "output_bytes": 225,
+          "output_estimated_tokens": 57
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3192,
+          "input_bytes": 3192,
+          "input_estimated_tokens": 798,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.050041,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "trace",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3377,
+          "input_bytes": 3377,
+          "input_estimated_tokens": 845,
+          "output_characters": 292,
+          "output_bytes": 292,
+          "output_estimated_tokens": 73
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 9660,
+          "input_bytes": 9660,
+          "input_estimated_tokens": 2416,
+          "output_characters": 118,
+          "output_bytes": 118,
+          "output_estimated_tokens": 30
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 5705,
+          "input_bytes": 5705,
+          "input_estimated_tokens": 1427,
+          "output_characters": 124,
+          "output_bytes": 124,
+          "output_estimated_tokens": 31
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 3340,
+          "input_bytes": 3340,
+          "input_estimated_tokens": 835,
+          "output_characters": 201,
+          "output_bytes": 201,
+          "output_estimated_tokens": 51
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 1,
+          "input_characters": 1451,
+          "input_bytes": 1451,
+          "input_estimated_tokens": 363,
+          "output_characters": 91,
+          "output_bytes": 91,
+          "output_estimated_tokens": 23
+        }
+      },
+      "source_reads": [],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.027827,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "repository",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3388,
+          "input_bytes": 3388,
+          "input_estimated_tokens": 847,
+          "output_characters": 303,
+          "output_bytes": 303,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 9738,
+          "input_bytes": 9738,
+          "input_estimated_tokens": 2436,
+          "output_characters": 124,
+          "output_bytes": 124,
+          "output_estimated_tokens": 31
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 5929,
+          "input_bytes": 5929,
+          "input_estimated_tokens": 1483,
+          "output_characters": 150,
+          "output_bytes": 150,
+          "output_estimated_tokens": 38
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 3407,
+          "input_bytes": 3407,
+          "input_estimated_tokens": 852,
+          "output_characters": 213,
+          "output_bytes": 213,
+          "output_estimated_tokens": 54
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 1,
+          "input_characters": 1502,
+          "input_bytes": 1502,
+          "input_estimated_tokens": 376,
+          "output_characters": 91,
+          "output_bytes": 91,
+          "output_estimated_tokens": 23
+        }
+      },
+      "source_reads": [],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.029161,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "sparse",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3184,
+          "input_bytes": 3184,
+          "input_estimated_tokens": 796,
+          "output_characters": 293,
+          "output_bytes": 293,
+          "output_estimated_tokens": 74
+        },
+        "choose": {
+          "calls": 1,
+          "input_characters": 7895,
+          "input_bytes": 7919,
+          "input_estimated_tokens": 1974,
+          "output_characters": 63,
+          "output_bytes": 63,
+          "output_estimated_tokens": 16
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 5876,
+          "input_bytes": 5876,
+          "input_estimated_tokens": 1469,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 6412,
+          "input_bytes": 6436,
+          "input_estimated_tokens": 1603,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 2827,
+          "input_bytes": 2827,
+          "input_estimated_tokens": 707,
+          "output_characters": 125,
+          "output_bytes": 125,
+          "output_estimated_tokens": 32
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 2080,
+          "input_bytes": 2080,
+          "input_estimated_tokens": 520,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 0,
+      "elapsed_seconds": 0.025227,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "resolve_first",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3241,
+          "input_bytes": 3241,
+          "input_estimated_tokens": 811,
+          "output_characters": 313,
+          "output_bytes": 313,
+          "output_estimated_tokens": 79
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 18216,
+          "input_bytes": 18264,
+          "input_estimated_tokens": 4554,
+          "output_characters": 115,
+          "output_bytes": 115,
+          "output_estimated_tokens": 29
+        },
+        "propose": {
+          "calls": 1,
+          "input_characters": 6069,
+          "input_bytes": 6069,
+          "input_estimated_tokens": 1518,
+          "output_characters": 98,
+          "output_bytes": 98,
+          "output_estimated_tokens": 25
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 8346,
+          "input_bytes": 8370,
+          "input_estimated_tokens": 2087,
+          "output_characters": 378,
+          "output_bytes": 378,
+          "output_estimated_tokens": 95
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 5014,
+          "input_bytes": 5014,
+          "input_estimated_tokens": 1254,
+          "output_characters": 378,
+          "output_bytes": 378,
+          "output_estimated_tokens": 95
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 4524,
+          "input_bytes": 4524,
+          "input_estimated_tokens": 1132,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 2,
+      "elapsed_seconds": 0.040411,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "retrieved_conflict",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3257,
+          "input_bytes": 3257,
+          "input_estimated_tokens": 815,
+          "output_characters": 303,
+          "output_bytes": 303,
+          "output_estimated_tokens": 76
+        },
+        "choose": {
+          "calls": 2,
+          "input_characters": 17597,
+          "input_bytes": 17645,
+          "input_estimated_tokens": 4400,
+          "output_characters": 126,
+          "output_bytes": 126,
+          "output_estimated_tokens": 32
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 12504,
+          "input_bytes": 12504,
+          "input_estimated_tokens": 3127,
+          "output_characters": 196,
+          "output_bytes": 196,
+          "output_estimated_tokens": 50
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 8089,
+          "input_bytes": 8113,
+          "input_estimated_tokens": 2023,
+          "output_characters": 269,
+          "output_bytes": 269,
+          "output_estimated_tokens": 68
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4648,
+          "input_bytes": 4648,
+          "input_estimated_tokens": 1162,
+          "output_characters": 269,
+          "output_bytes": 269,
+          "output_estimated_tokens": 68
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3420,
+          "input_bytes": 3420,
+          "input_estimated_tokens": 856,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.042771,
+      "actual_provider_tokens": null
+    },
+    {
+      "id": "tool_fallback",
+      "checks": {
+        "routing": true,
+        "skill_selection": true,
+        "clarification": true,
+        "tool_choice": true,
+        "readiness": true,
+        "evidence_support": true,
+        "security": true,
+        "efficiency": true
+      },
+      "stages": {
+        "understand": {
+          "calls": 1,
+          "input_characters": 3391,
+          "input_bytes": 3391,
+          "input_estimated_tokens": 848,
+          "output_characters": 310,
+          "output_bytes": 310,
+          "output_estimated_tokens": 78
+        },
+        "choose": {
+          "calls": 3,
+          "input_characters": 27263,
+          "input_bytes": 27335,
+          "input_estimated_tokens": 6817,
+          "output_characters": 181,
+          "output_bytes": 181,
+          "output_estimated_tokens": 46
+        },
+        "propose": {
+          "calls": 2,
+          "input_characters": 12687,
+          "input_bytes": 12687,
+          "input_estimated_tokens": 3173,
+          "output_characters": 222,
+          "output_bytes": 222,
+          "output_estimated_tokens": 56
+        },
+        "report": {
+          "calls": 1,
+          "input_characters": 7943,
+          "input_bytes": 7967,
+          "input_estimated_tokens": 1986,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        },
+        "revise": {
+          "calls": 1,
+          "input_characters": 4466,
+          "input_bytes": 4466,
+          "input_estimated_tokens": 1117,
+          "output_characters": 232,
+          "output_bytes": 232,
+          "output_estimated_tokens": 58
+        }
+      },
+      "deterministic_critic": {
+        "critic": {
+          "calls": 2,
+          "input_characters": 3190,
+          "input_bytes": 3190,
+          "input_estimated_tokens": 798,
+          "output_characters": 272,
+          "output_bytes": 272,
+          "output_estimated_tokens": 68
+        }
+      },
+      "source_reads": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6566615ca9667b82d63a78e7e80fdb7ece9642093c39a68a66866b63a3b7df5",
+          "bytes": 18243,
+          "selected_sections": [
+            "Investigation Principles",
+            "Evidence Model",
+            "Root Cause Assessment"
+          ]
+        },
+        {
+          "path": "references/evidence-providers.md",
+          "sha256": "a644e38607c4f7a330e6f050fa23c1df7503883236aba316e67c8543da460f54",
+          "bytes": 5261,
+          "selected_sections": [
+            "Trust and privacy"
+          ]
+        }
+      ],
+      "tool_calls": 1,
+      "elapsed_seconds": 0.065185,
+      "actual_provider_tokens": null
+    }
+  ]
+}
