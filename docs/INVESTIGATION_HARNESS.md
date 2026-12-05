@@ -114,37 +114,33 @@ A known service, alias, route, or component in the established service scope mat
 
 ## Optional live Grafana binding
 
-Live execution is opt-in host code. The demo never turns live when it finds environment variables. The repository's existing `GrafanaProvider` is the only supported real provider bridge. GitHub and Jira examples remain fixtures; native Forge/Jira access is unchanged and not invoked by this Python harness.
+Live execution is opt-in host code. The simulated demo never turns live when it finds environment variables. The repository's existing `GrafanaProvider` is the only supported HTTP provider bridge; Forge/Rovo and native Codex/Claude calls are unchanged.
+
+For Hotel API logs already shipped to Loki by Alloy, use the ready-made local profile:
 
 ```python
-import os
-from investigation_harness.grafana import bind_grafana
-from investigation_harness.registry import Registry
-from investigation_harness.state import Policy
+from investigation_harness.hotel_api import configure_hotel_api_loki
 
-registry = Registry()
-url = "https://grafana.your-approved-domain.example"
-bind_grafana(
-    registry,
-    url=url,
-    token=os.environ["GRAFANA_TOKEN"],
-    datasources={"approved-loki-uid": "loki", "approved-prom-uid": "prometheus"},
-    label_names={"tenant": "tenant_id", "environment": "environment", "service": "service"},
-    metrics=["http_errors_total"],
-)
-policy = Policy(
-    tenants=frozenset({"your-tenant"}), environments=frozenset({"production"}),
-    datasources=frozenset({"approved-loki-uid", "approved-prom-uid"}),
-    capabilities=frozenset({"search_logs", "query_metrics"}),
-    user_capabilities=frozenset({"search_logs", "query_metrics"}),
-    user_scope=(("tenant", "your-tenant"),),
-    destinations=frozenset({"local", url}),
-)
+# Returns a registry with only search_logs bound and a policy limited to the
+# configured Hotel API service/environment and Loki datasource.
+registry, policy = configure_hotel_api_loki()
 ```
 
-Replace sample values only from trusted operator configuration. The actual datasource must enforce the configured tenant/environment/service labels and least-privilege service-account access. Grafana is not assumed to store application logs: an approved Loki UID is required for logs, and Prometheus for metrics. The existing provider verifies datasource type before querying. The bridge supports exact fixed metric names plus mandatory scope selectors; no arbitrary PromQL, URLs, queries, or cursors. Returned labels are checked again. The bridge records sanitized provider failure categories in limitations; timeout and transport failure are combined by the underlying provider as unavailable. Zero matches remain inconclusive. The existing provider reads at most 100 observations / 1 MiB on the wire; this bridge applies tighter model-visible limits and marks incomplete coverage. No live service discovery is exposed.
+Set these in the trusted process environment before constructing the PSI host. Never put secrets in prompts, JSON requests, repository files, or logs:
 
-Each live call runs the existing synchronous provider in a child process with only its required environment, fixed GET paths, redirect rejection, and bounded output. Harness cancellation kills and reaps the child. Tokens stay outside prompts and events. Pass additional known sensitive values in `Harness(..., secrets=(... ,))` for explicit redaction if needed. Enforce network egress and endpoint/DNS trust at the host as well. The bridge has only mocked verification here; no production credentials or live calls were used.
+- `GRAFANA_URL`
+- `GRAFANA_TOKEN` (read-only service-account token)
+- `HOTEL_API_LOKI_DATASOURCE_UID`
+
+The profile defaults to the known Hotel API stream labels `app=hotel-api`, `environment=local`, and `service=hotel-api`. The `app` label also acts as the local tenant boundary. If the actual stream labels differ, set `HOTEL_API_TENANT`, `HOTEL_API_ENVIRONMENT`, `HOTEL_API_SERVICE` and `HOTEL_API_TENANT_LABEL`, `HOTEL_API_ENVIRONMENT_LABEL`, `HOTEL_API_SERVICE_LABEL` from verified Loki metadata.
+
+Grafana HTTPS is required by default. For a local Grafana at `http://localhost:3000`, set `GRAFANA_ALLOW_INSECURE_LOCAL_HTTP=true`; the provider accepts this only for `localhost`, `127.0.0.1`, or `[::1]`. Do not enable this for remote Grafana. A PSI process inside a container cannot use localhost to reach Grafana on the host; use a secured reachable endpoint.
+
+The host still needs its own approved model/semantic adapter and must pass the returned registry and policy into `Harness(adapter, registry, policy)`. The local fixture CLI remains simulated, and this helper does not create a model adapter or intercept native Codex, Claude, or Rovo calls. The Forge/Rovo agent still requires a separately authenticated backend bridge before it can query Grafana.
+
+The capability runs a bounded, read-only Loki query only when an investigation selects `search_logs`. It does not run a second collector or continuously copy logs. Results are normalized into PSI's evidence ledger, checked against configured labels and policy, and treated as untrusted telemetry. Empty results are inconclusive. No live Grafana credentials or Hotel API logs were used to verify this profile.
+
+For other HTTPS Grafana installations, call `bind_grafana` with exact operator-approved datasource UIDs, label mappings, metric allowlist, and policy. The existing bridge permits only fixed GET operations, bounded query windows/results, one exact datasource per capability, and minimal child-process credentials. Enforce network egress and endpoint trust at the host as well.
 
 ## Budgets, critic, and reporting
 
