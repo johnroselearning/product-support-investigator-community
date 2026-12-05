@@ -134,7 +134,12 @@ class GrafanaProvider:
             if not self.url or not self._token:
                 raise ProviderError('not_configured')
             parsed = urlsplit(self.url)
-            if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
+            local_http = (
+                os.environ.get("GRAFANA_ALLOW_INSECURE_LOCAL_HTTP", "").lower() == "true"
+                and parsed.scheme == "http"
+                and parsed.hostname in {"localhost", "127.0.0.1", "::1"}
+            )
+            if (parsed.scheme != "https" and not local_http) or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
                 raise ProviderError('invalid_configuration')
             op = request['operation']
             result['provenance'] = {'transport': 'grafana_http', 'source_host': parsed.hostname,
