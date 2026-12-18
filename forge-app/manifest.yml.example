@@ -1,8 +1,15 @@
-# Default: self-contained agent prompt; native skill is prepared but not registered.
+# The Rovo agent uses its existing prompt and can select the native investigation skill.
 app:
   id: ari:cloud:ecosystem::app/REPLACE_WITH_FORGE_APP_ID
   runtime:
     name: nodejs24.x
+  rovo:
+    tag: psi
+    description: Investigate Jira support incidents using evidence-first analysis
+    keywords:
+      - support
+      - investigation
+      - jira
 
 modules:
   rovo:agent:
@@ -16,6 +23,16 @@ modules:
         - What information is missing from this incident?
       actions:
         - investigate-jira-issue
+      skills:
+        - product-support-investigation
+
+  rovo:skill:
+    - key: product-support-investigation
+      source:
+        dir: skills/product-support-investigation
+      dependencies:
+        tools:
+          - investigate-jira-issue
 
   action:
     - key: investigate-jira-issue
